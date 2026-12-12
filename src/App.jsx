@@ -6,10 +6,16 @@ import {
   RefreshCw,
   RotateCcw,
   Search,
+  Snowflake,
   Sparkles,
   X,
 } from 'lucide-react';
 import FilmCard from './components/FilmCard';
+import {
+  BottomSnowDrift,
+  SnowfallOverlay,
+  StickyBarSnowCap,
+} from './components/ChristmasSnow';
 import { getCinemaStyle } from './cinemaTheme';
 
 function getRomeTodayAndTime() {
@@ -64,6 +70,25 @@ export default function App() {
   const [onlyEvents, setOnlyEvents] = useState(false);
 
   const [installPrompt, setInstallPrompt] = useState(null);
+  const [snowEnabled, setSnowEnabled] = useState(() => {
+    try {
+      return localStorage.getItem('cinemhub_snow') !== 'off';
+    } catch {
+      return true;
+    }
+  });
+
+  function toggleSnow() {
+    setSnowEnabled((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem('cinemhub_snow', next ? 'on' : 'off');
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  }
 
   const { date: romeToday, time: romeTime } = useMemo(() => getRomeTodayAndTime(), []);
 
@@ -182,18 +207,29 @@ export default function App() {
 
   return (
     <div className="min-h-dvh bg-[#090b10] pb-12 text-slate-100">
-      <div className="pointer-events-none fixed inset-x-0 top-0 h-64 bg-gradient-to-b from-blue-600/[0.07] via-purple-600/[0.03] to-transparent" />
+      {snowEnabled && <SnowfallOverlay />}
+      {snowEnabled && <BottomSnowDrift />}
+
+      <div className="pointer-events-none fixed inset-x-0 top-0 h-64 bg-gradient-to-b from-sky-500/[0.08] via-blue-600/[0.04] to-transparent" />
 
       {/* Top Header */}
       <header className="relative z-20 mx-auto flex max-w-3xl items-center justify-between px-4 pt-4 pb-2">
         <div className="flex items-center gap-2.5">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-gradient-to-br from-[#1b2133] to-[#0e111a] shadow-inner">
+          <div className="relative flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-gradient-to-br from-[#1b2133] to-[#0e111a] shadow-inner">
             <Clapperboard className="h-5 w-5 text-white" />
+            {snowEnabled && (
+              <span
+                aria-hidden="true"
+                className="absolute -top-1.5 -right-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-red-500/90 text-[9px] shadow"
+              >
+                🎄
+              </span>
+            )}
           </div>
           <div>
             <div className="flex items-center gap-2">
               <h1 className="text-lg font-extrabold tracking-tight text-white">CinemHub</h1>
-              <span className="rounded-full border border-white/10 bg-white/[0.05] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-slate-300">
+              <span className="rounded-full border border-sky-300/20 bg-sky-400/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-sky-200">
                 Abruzzo
               </span>
             </div>
@@ -218,6 +254,19 @@ export default function App() {
           )}
           <button
             type="button"
+            onClick={toggleSnow}
+            aria-label={snowEnabled ? 'Disattiva neve natalizia' : 'Attiva neve natalizia'}
+            title={snowEnabled ? 'Disattiva neve natalizia' : 'Attiva neve natalizia'}
+            className={`flex h-9 w-9 items-center justify-center rounded-xl border transition ${
+              snowEnabled
+                ? 'border-sky-400/40 bg-sky-400/15 text-sky-200 hover:bg-sky-400/25'
+                : 'border-white/10 bg-white/[0.04] text-slate-400 hover:bg-white/10 hover:text-white'
+            }`}
+          >
+            <Snowflake className="h-4 w-4" />
+          </button>
+          <button
+            type="button"
             onClick={loadSchedule}
             aria-label="Ricarica programmazione"
             className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-slate-300 transition hover:bg-white/10 hover:text-white"
@@ -229,9 +278,10 @@ export default function App() {
 
       {/* Sticky Search & Filter Bar */}
       <div className="sticky top-0 z-30 border-b border-white/[0.08] bg-[#090b10]/90 backdrop-blur-xl">
-        <div className="mx-auto max-w-3xl space-y-2.5 px-4 py-3">
+        <div className="mx-auto max-w-3xl space-y-2.5 px-4 pt-3.5 pb-3">
           {/* Quick Title Search */}
           <div className="relative">
+            {snowEnabled && <StickyBarSnowCap />}
             <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
               type="search"

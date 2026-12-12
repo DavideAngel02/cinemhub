@@ -22,3 +22,29 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+@keyframes cinemhub-snowfall {
+  0% {
+    transform: translate3d(0, -16px, 0);
+  }
+  50% {
+    transform: translate3d(var(--flake-drift, 12px), 52vh, 0);
+  }
+  100% {
+    transform: translate3d(0, 105vh, 0);
+  }
+}
+
+.cinemhub-flake {
+  animation-name: cinemhub-snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cinemhub-flake {
+    animation: none;
+    display: none;
+  }
+}
