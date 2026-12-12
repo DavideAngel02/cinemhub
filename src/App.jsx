@@ -1,0 +1,462 @@
+import { useEffect, useMemo, useState } from 'react';
+import {
+  Calendar,
+  Clapperboard,
+  Download,
+  RefreshCw,
+  RotateCcw,
+  Search,
+  Sparkles,
+  X,
+} from 'lucide-react';
+import FilmCard from './components/FilmCard';
+import { getCinemaStyle } from './cinemaTheme';
+
+function getRomeTodayAndTime() {
+  const now = new Date();
+  const date = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Europe/Rome',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(now);
+  const time = new Intl.DateTimeFormat('it-IT', {
+    timeZone: 'Europe/Rome',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false,
+  }).format(now);
+  return { date, time };
+}
+
+function formatUpdatedAt(iso) {
+  if (!iso) return '';
+  try {
+    const dt = new Date(iso);
+    return new Intl.DateTimeFormat('it-IT', {
+      timeZone: 'Europe/Rome',
+      day: '2-digit',
+      month: 'short',
+      hour: '2-digit',
+      minute: '2-digit',
+    }).format(dt);
+  } catch {
+    return '';
+  }
+}
+
+function filmPlaysInCinemaOnDate(film, date, selectedCinema) {
+  const daySlots = film.showtimesByDate?.[date] || {};
+  if (selectedCinema === 'all') {
+    return Object.values(daySlots).some((arr) => arr?.length > 0);
+  }
+  return (daySlots[selectedCinema]?.length || 0) > 0;
+}
+
+export default function App() {
+  const [data, setData] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
+
+  const [searchQuery, setSearchQuery] = useState('');
+  const [selectedDate, setSelectedDate] = useState('');
+  const [selectedCinema, setSelectedCinema] = useState('all');
+  const [onlyEvents, setOnlyEvents] = useState(false);
+
+  const [installPrompt, setInstallPrompt] = useState(null);
+
+  const { date: romeToday, time: romeTime } = useMemo(() => getRomeTodayAndTime(), []);
+
+  async function loadSchedule() {
+    setLoading(true);
+    setError('');
+    try {
+      const res = await fetch(`./programmazione.json?v=${Date.now()}`);
+      if (!res.ok) throw new Error(`Errore HTTP ${res.status}`);
+      const json = await res.json();
+      setData(json);
+      if (json.dates?.length) {
+        const todayMatch = json.dates.find((d) => d.date === romeToday);
+        setSelectedDate((prev) => {
+          if (prev === 'all') return 'all';
+          if (prev && json.dates.some((d) => d.date === prev)) return prev;
+          return (todayMatch || json.dates[0]).date;
+        });
+      }
+    } catch (err) {
+      setError(err.message || 'Impossibile caricare la programmazione.');
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  useEffect(() => {
+    loadSchedule();
+  }, []);
+
+  useEffect(() => {
+    function handleBeforeInstall(e) {
+      e.preventDefault();
+      setInstallPrompt(e);
+    }
+    window.addEventListener('beforeinstallprompt', handleBeforeInstall);
+    return () => window.removeEventListener('beforeinstallprompt', handleBeforeInstall);
+  }, []);
+
+  async function handleInstallClick() {
+    if (!installPrompt) return;
+    await installPrompt.prompt();
+    await installPrompt.userChoice;
+    setInstallPrompt(null);
+  }
+
+  const cinemaOrder = useMemo(
+    () => (data?.cinemas?.length ? data.cinemas.map((c) => c.id) : ['arca', 'uci-megalo', 'the-space']),
+    [data]
+  );
+
+  // Count events available for the current day (or all days) & cinema filter
+  const eventCountForView = useMemo(() => {
+    if (!data?.films || !selectedDate) return 0;
+    return data.films.filter((film) => {
+      const plays =
+        selectedDate === 'all'
+          ? (data.dates || []).some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
+          : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema);
+      if (!plays) return false;
+      return (film.events || []).some((ev) => {
+        if (selectedCinema !== 'all' && ev.cinemaId !== selectedCinema) return false;
+        if (selectedDate !== 'all' && ev.dates?.length && !ev.dates.includes(selectedDate)) return false;
+        return true;
+      });
+    }).length;
+  }, [data, selectedDate, selectedCinema]);
+
+  const filteredFilms = useMemo(() => {
+    if (!data?.films || !selectedDate) return [];
+    const q = searchQuery.trim().toLowerCase();
+
+    return data.films.filter((film) => {
+      const plays =
+        selectedDate === 'all'
+          ? (data.dates || []).some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
+          : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema);
+      if (!plays) return false;
+
+      if (onlyEvents) {
+        const hasMatchingEvent = (film.events || []).some((ev) => {
+          if (selectedCinema !== 'all' && ev.cinemaId !== selectedCinema) return false;
+          if (selectedDate !== 'all' && ev.dates?.length && !ev.dates.includes(selectedDate)) {
+            return false;
+          }
+          return true;
+        });
+        if (!hasMatchingEvent) return false;
+      }
+
+      if (q) {
+        const titleMatch = film.title.toLowerCase().includes(q);
+        const genreMatch = (film.genres || []).some((g) => g.toLowerCase().includes(q));
+        const eventMatch = (film.events || []).some((e) =>
+          `${e.badge} ${e.validity || ''} ${e.description || ''}`.toLowerCase().includes(q)
+        );
+        if (!titleMatch && !genreMatch && !eventMatch) return false;
+      }
+
+      return true;
+    });
+  }, [data, selectedDate, selectedCinema, onlyEvents, searchQuery]);
+
+  const selectedDateMeta = useMemo(
+    () => (selectedDate === 'all' ? null : data?.dates?.find((d) => d.date === selectedDate)),
+    [data, selectedDate]
+  );
+
+  const hasActiveFilters = searchQuery.trim() !== '' || selectedCinema !== 'all' || onlyEvents;
+
+  function resetFilters() {
+    setSearchQuery('');
+    setSelectedCinema('all');
+    setOnlyEvents(false);
+  }
+
+  return (
+    <div className="min-h-dvh bg-[#090b10] pb-12 text-slate-100">
+      <div className="pointer-events-none fixed inset-x-0 top-0 h-64 bg-gradient-to-b from-blue-600/[0.07] via-purple-600/[0.03] to-transparent" />
+
+      {/* Top Header */}
+      <header className="relative z-20 mx-auto flex max-w-3xl items-center justify-between px-4 pt-4 pb-2">
+        <div className="flex items-center gap-2.5">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-gradient-to-br from-[#1b2133] to-[#0e111a] shadow-inner">
+            <Clapperboard className="h-5 w-5 text-white" />
+          </div>
+          <div>
+            <div className="flex items-center gap-2">
+              <h1 className="text-lg font-extrabold tracking-tight text-white">CinemHub</h1>
+              <span className="rounded-full border border-white/10 bg-white/[0.05] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-slate-300">
+                Abruzzo
+              </span>
+            </div>
+            {data?.generatedAt && (
+              <p className="text-[11px] text-slate-400">
+                Aggiornato: {formatUpdatedAt(data.generatedAt)}
+              </p>
+            )}
+          </div>
+        </div>
+
+        <div className="flex items-center gap-2">
+          {installPrompt && (
+            <button
+              type="button"
+              onClick={handleInstallClick}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-blue-400/40 bg-blue-500/20 px-3 py-2 text-xs font-semibold text-blue-200 transition hover:bg-blue-500/30"
+            >
+              <Download className="h-3.5 w-3.5" />
+              Installa
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={loadSchedule}
+            aria-label="Ricarica programmazione"
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-slate-300 transition hover:bg-white/10 hover:text-white"
+          >
+            <RefreshCw className={`h-4 w-4 ${loading ? 'animate-spin' : ''}`} />
+          </button>
+        </div>
+      </header>
+
+      {/* Sticky Search & Filter Bar */}
+      <div className="sticky top-0 z-30 border-b border-white/[0.08] bg-[#090b10]/90 backdrop-blur-xl">
+        <div className="mx-auto max-w-3xl space-y-2.5 px-4 py-3">
+          {/* Quick Title Search */}
+          <div className="relative">
+            <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
+            <input
+              type="search"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Cerca film, genere, gadget o evento..."
+              className="h-11 w-full rounded-xl border border-white/10 bg-[#131724] pr-10 pl-10 text-sm text-white placeholder:text-slate-500 focus:border-blue-400/60 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            />
+            {searchQuery && (
+              <button
+                type="button"
+                onClick={() => setSearchQuery('')}
+                aria-label="Cancella ricerca"
+                className="absolute top-1/2 right-2.5 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-lg text-slate-400 hover:bg-white/10 hover:text-white"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            )}
+          </div>
+
+          {/* Day Selector: "Tutti i giorni" first, then Oggi, Domani, ... */}
+          {data?.dates?.length > 0 && (
+            <div className="no-scrollbar -mx-4 flex items-center gap-1.5 overflow-x-auto px-4">
+              <button
+                type="button"
+                onClick={() => setSelectedDate('all')}
+                className={`shrink-0 rounded-xl border px-3 py-1.5 text-left transition ${
+                  selectedDate === 'all'
+                    ? 'border-white/80 bg-white text-slate-950 shadow-sm'
+                    : 'border-white/10 bg-[#131724] text-slate-300 hover:border-white/25 hover:text-white'
+                }`}
+              >
+                <div className="text-xs font-bold leading-tight">Tutti i giorni</div>
+                <div
+                  className={`text-[10px] leading-tight ${
+                    selectedDate === 'all' ? 'text-slate-600' : 'text-slate-500'
+                  }`}
+                >
+                  Prossimi {data.dates.length} gg
+                </div>
+              </button>
+
+              {data.dates.map((d) => {
+                const active = d.date === selectedDate;
+                const isTodayOrTomorrow = d.label === 'Oggi' || d.label === 'Domani';
+                return (
+                  <button
+                    key={d.date}
+                    type="button"
+                    onClick={() => setSelectedDate(d.date)}
+                    className={`shrink-0 rounded-xl border px-3 py-1.5 text-left transition ${
+                      active
+                        ? 'border-white/80 bg-white text-slate-950 shadow-sm'
+                        : 'border-white/10 bg-[#131724] text-slate-300 hover:border-white/25 hover:text-white'
+                    }`}
+                  >
+                    <div className="text-xs font-bold leading-tight">{d.label}</div>
+                    {isTodayOrTomorrow && (
+                      <div
+                        className={`text-[10px] leading-tight ${
+                          active ? 'text-slate-600' : 'text-slate-500'
+                        }`}
+                      >
+                        {d.shortLabel}
+                      </div>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+
+          {/* Cinema Filter Pills + Events Toggle */}
+          <div className="no-scrollbar -mx-4 flex items-center gap-2 overflow-x-auto px-4 pt-0.5">
+            <button
+              type="button"
+              onClick={() => setSelectedCinema('all')}
+              className={`shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
+                selectedCinema === 'all'
+                  ? 'border-white/50 bg-white/15 text-white'
+                  : 'border-white/10 bg-[#131724] text-slate-400 hover:text-slate-200'
+              }`}
+            >
+              Tutti i cinema
+            </button>
+
+            {cinemaOrder.map((cid) => {
+              const st = getCinemaStyle(cid);
+              const active = selectedCinema === cid;
+              return (
+                <button
+                  key={cid}
+                  type="button"
+                  onClick={() => setSelectedCinema(active ? 'all' : cid)}
+                  className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
+                    active
+                      ? st.filterActiveClass
+                      : 'border-white/10 bg-[#131724] text-slate-300 hover:border-white/25'
+                  }`}
+                >
+                  <span className={`h-2.5 w-2.5 rounded-full ${st.dotClass}`} />
+                  <span>{st.shortLabel}</span>
+                </button>
+              );
+            })}
+
+            <button
+              type="button"
+              onClick={() => setOnlyEvents((v) => !v)}
+              className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
+                onlyEvents
+                  ? 'border-amber-400 bg-amber-400/20 text-amber-200 shadow-[0_0_16px_-4px_rgba(251,191,36,0.5)]'
+                  : 'border-white/10 bg-[#131724] text-slate-300 hover:border-amber-400/40'
+              }`}
+            >
+              <Sparkles className="h-3.5 w-3.5 text-amber-300" />
+              <span>Solo Eventi/Promo</span>
+              {eventCountForView > 0 && (
+                <span
+                  className={`rounded-full px-1.5 py-0.2 text-[10px] font-bold ${
+                    onlyEvents ? 'bg-amber-300 text-slate-950' : 'bg-white/10 text-amber-200'
+                  }`}
+                >
+                  {eventCountForView}
+                </span>
+              )}
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Main Content */}
+      <main className="relative z-10 mx-auto max-w-3xl px-4 pt-4">
+        {loading && !data ? (
+          <div className="space-y-3">
+            {[1, 2, 3, 4].map((n) => (
+              <div
+                key={n}
+                className="h-44 animate-pulse rounded-2xl border border-white/10 bg-[#12151f]"
+              />
+            ))}
+          </div>
+        ) : error ? (
+          <div className="rounded-2xl border border-red-500/30 bg-red-500/10 p-6 text-center">
+            <p className="text-sm font-semibold text-red-200">{error}</p>
+            <button
+              type="button"
+              onClick={loadSchedule}
+              className="mt-3 inline-flex items-center gap-2 rounded-xl bg-red-500/20 px-4 py-2 text-xs font-semibold text-red-100 hover:bg-red-500/30"
+            >
+              <RefreshCw className="h-3.5 w-3.5" />
+              Riprova
+            </button>
+          </div>
+        ) : (
+          <>
+            <div className="mb-3 flex items-center justify-between text-xs text-slate-400">
+              <div className="flex items-center gap-1.5">
+                <Calendar className="h-3.5 w-3.5 text-slate-500" />
+                <span>
+                  <strong className="font-semibold text-slate-200">{filteredFilms.length}</strong>{' '}
+                  film{' '}
+                  {selectedDate === 'all'
+                    ? `• Tutti i prossimi ${data?.dates?.length || ''} giorni`
+                    : selectedDateMeta
+                      ? `• ${
+                          selectedDateMeta.label === 'Oggi' || selectedDateMeta.label === 'Domani'
+                            ? `${selectedDateMeta.label} (${selectedDateMeta.shortLabel})`
+                            : selectedDateMeta.shortLabel
+                        }`
+                      : ''}
+                </span>
+              </div>
+
+              {hasActiveFilters && (
+                <button
+                  type="button"
+                  onClick={resetFilters}
+                  className="inline-flex items-center gap-1 font-medium text-blue-300 hover:text-blue-200"
+                >
+                  <RotateCcw className="h-3 w-3" />
+                  Reset filtri
+                </button>
+              )}
+            </div>
+
+            {filteredFilms.length === 0 ? (
+              <div className="rounded-2xl border border-white/10 bg-[#12151f] px-5 py-10 text-center">
+                <p className="text-sm font-semibold text-slate-200">
+                  Nessuno spettacolo trovato con questi filtri.
+                </p>
+                <p className="mt-1 text-xs text-slate-400">
+                  Prova a cambiare giorno, cinema o disattivare &quot;Solo Eventi/Promo&quot;.
+                </p>
+                {hasActiveFilters && (
+                  <button
+                    type="button"
+                    onClick={resetFilters}
+                    className="mt-4 inline-flex items-center gap-1.5 rounded-xl border border-white/15 bg-white/10 px-4 py-2 text-xs font-semibold text-white hover:bg-white/15"
+                  >
+                    <RotateCcw className="h-3.5 w-3.5" />
+                    Mostra tutti i film
+                  </button>
+                )}
+              </div>
+            ) : (
+              <div className="space-y-3.5">
+                {filteredFilms.map((film) => (
+                  <FilmCard
+                    key={film.id}
+                    film={film}
+                    allDates={data?.dates || []}
+                    selectedDate={selectedDate}
+                    selectedCinema={selectedCinema}
+                    cinemaOrder={cinemaOrder}
+                    isToday={selectedDate === romeToday}
+                    currentRomeTime={romeTime}
+                    onSelectDate={(dateStr) => setSelectedDate(dateStr)}
+                  />
+                ))}
+              </div>
+            )}
+          </>
+        )}
+      </main>
+    </div>
+  );
+}

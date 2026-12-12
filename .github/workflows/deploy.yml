@@ -1,0 +1,69 @@
+name: Aggiorna Programmazione e Pubblica su GitHub Pages
+
+on:
+  # Ogni mattina alle 06:00 UTC (07:00 CET / 08:00 CEST in Italia)
+  schedule:
+    - cron: '0 6 * * *'
+  # Deploy automatico al push su main
+  push:
+    branches: [main, master]
+  # Esecuzione manuale dalla tab Actions su GitHub
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Installa dipendenze
+        run: npm ci
+
+      - name: Aggiorna programmazione cinema (scraper)
+        run: npm run scrape
+
+      - name: Salva programmazione aggiornata nel repository
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          if ! git diff --quiet public/programmazione.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/programmazione.json
+            git commit -m "chore: aggiorna programmazione cinema [skip ci]"
+            git push
+          fi
+
+      - name: Build app e PWA
+        run: npm run build
+
+      - name: Configura GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Carica artifact per GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+      - name: Pubblica su GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
