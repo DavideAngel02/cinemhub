@@ -42,6 +42,22 @@ jobs:
       - name: Aggiorna programmazione cinema (scraper)
         run: npm run scrape
 
+      - name: Riepilogo film per cinema
+        run: |
+          node -e "
+            const fs = require('fs');
+            const d = JSON.parse(fs.readFileSync('public/programmazione.json', 'utf8'));
+            console.log('=== RIEPILOGO PROGRAMMAZIONE ===');
+            console.log('Generato:', d.generatedAt);
+            console.log('Film unificati totali:', d.films.length);
+            for (const c of d.cinemas) {
+              const count = d.films.filter(f =>
+                Object.values(f.showtimesByDate || {}).some(day => (day[c.id] || []).length > 0)
+              ).length;
+              console.log(' - ' + c.name + ' (' + c.id + '): ' + count + ' film');
+            }
+          "
+
       - name: Salva programmazione aggiornata nel repository
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |

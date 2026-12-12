@@ -2,9 +2,9 @@
 
 Web app mobile-first (PWA) in dark mode che unifica programmazione, orari, gadget, anteprime ed eventi speciali di 3 cinema in Abruzzo:
 
-- **Multiplex Arca** (Spoltore) — badge **Blu**
-- **UCI Cinemas Megalò** (Chieti) — badge **Giallo**
-- **The Space Cinema** (Montesilvano) — badge **Rosso**
+- **Multiplex Arca** (Spoltore) — badge **Giallo**
+- **UCI Cinemas Megalò** (Chieti) — badge **Blu**
+- **The Space Cinema** (Montesilvano) — badge **Arancione**
 
 ## Comandi locali
 
