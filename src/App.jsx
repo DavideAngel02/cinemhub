@@ -35,6 +35,31 @@ function getRomeTodayAndTime() {
   return { date, time };
 }
 
+function addDaysISO(isoDate, deltaDays) {
+  const [y, m, d] = isoDate.split('-').map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d + deltaDays));
+  return dt.toISOString().slice(0, 10);
+}
+
+function formatDynamicDateMeta(isoDate, romeToday, fallbackShortLabel) {
+  const romeTomorrow = addDaysISO(romeToday, 1);
+  let shortLabel = fallbackShortLabel;
+  if (!shortLabel) {
+    const [y, m, d] = isoDate.split('-').map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+    const wd = new Intl.DateTimeFormat('it-IT', { timeZone: 'Europe/Rome', weekday: 'short' }).format(dt);
+    const mo = new Intl.DateTimeFormat('it-IT', { timeZone: 'Europe/Rome', month: 'short' }).format(dt);
+    const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1).replace(/\.$/, '');
+    shortLabel = `${cap(wd)} ${d} ${cap(mo)}`;
+  }
+
+  let label = shortLabel;
+  if (isoDate === romeToday) label = 'Oggi';
+  else if (isoDate === romeTomorrow) label = 'Domani';
+
+  return { date: isoDate, label, shortLabel };
+}
+
 function formatUpdatedAt(iso) {
   if (!iso) return '';
   try {
@@ -90,22 +115,38 @@ export default function App() {
     });
   }
 
-  const { date: romeToday, time: romeTime } = useMemo(() => getRomeTodayAndTime(), []);
+  const [{ date: romeToday, time: romeTime }, setRomeClock] = useState(() =>
+    getRomeTodayAndTime()
+  );
+
+  // Calcola dinamicamente i giorni disponibili e le etichette Oggi/Domani rispetto all'orologio reale
+  const activeDates = useMemo(() => {
+    if (!data?.dates?.length) return [];
+    const upcoming = data.dates.filter((d) => d.date >= romeToday);
+    const base = upcoming.length > 0 ? upcoming : data.dates;
+    return base.map((d) => formatDynamicDateMeta(d.date, romeToday, d.shortLabel));
+  }, [data, romeToday]);
 
   async function loadSchedule() {
     setLoading(true);
     setError('');
     try {
-      const res = await fetch(`./programmazione.json?v=${Date.now()}`);
+      const clockNow = getRomeTodayAndTime();
+      setRomeClock(clockNow);
+      const res = await fetch(`./programmazione.json?v=${Date.now()}`, {
+        cache: 'no-store',
+      });
       if (!res.ok) throw new Error(`Errore HTTP ${res.status}`);
       const json = await res.json();
       setData(json);
       if (json.dates?.length) {
-        const todayMatch = json.dates.find((d) => d.date === romeToday);
+        const upcoming = json.dates.filter((d) => d.date >= clockNow.date);
+        const list = upcoming.length > 0 ? upcoming : json.dates;
+        const todayMatch = list.find((d) => d.date === clockNow.date);
         setSelectedDate((prev) => {
           if (prev === 'all') return 'all';
-          if (prev && json.dates.some((d) => d.date === prev)) return prev;
-          return (todayMatch || json.dates[0]).date;
+          if (prev && list.some((d) => d.date === prev)) return prev;
+          return (todayMatch || list[0]).date;
         });
       }
     } catch (err) {
@@ -118,6 +159,40 @@ export default function App() {
   useEffect(() => {
     loadSchedule();
   }, []);
+
+  // Aggiorna l'orologio e ricarica se cambia il giorno o se la PWA torna in primo piano con dati vecchi
+  useEffect(() => {
+    function syncOnResume() {
+      if (document.visibilityState && document.visibilityState !== 'visible') return;
+      const clockNow = getRomeTodayAndTime();
+      const dayChanged = clockNow.date !== romeToday;
+      setRomeClock(clockNow);
+
+      const generatedAtMs = data?.generatedAt ? new Date(data.generatedAt).getTime() : 0;
+      const isStale = !generatedAtMs || Date.now() - generatedAtMs > 2 * 60 * 60 * 1000;
+      if (dayChanged || isStale) {
+        loadSchedule();
+      }
+    }
+
+    const timer = setInterval(() => {
+      const clockNow = getRomeTodayAndTime();
+      if (clockNow.date !== romeToday) {
+        setRomeClock(clockNow);
+        loadSchedule();
+      } else {
+        setRomeClock(clockNow);
+      }
+    }, 60 * 1000);
+
+    document.addEventListener('visibilitychange', syncOnResume);
+    window.addEventListener('focus', syncOnResume);
+    return () => {
+      clearInterval(timer);
+      document.removeEventListener('visibilitychange', syncOnResume);
+      window.removeEventListener('focus', syncOnResume);
+    };
+  }, [romeToday, data?.generatedAt]);
 
   useEffect(() => {
     function handleBeforeInstall(e) {
@@ -146,7 +221,7 @@ export default function App() {
     return data.films.filter((film) => {
       const plays =
         selectedDate === 'all'
-          ? (data.dates || []).some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
+          ? activeDates.some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
           : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema);
       if (!plays) return false;
       return (film.events || []).some((ev) => {
@@ -155,7 +230,7 @@ export default function App() {
         return true;
       });
     }).length;
-  }, [data, selectedDate, selectedCinema]);
+  }, [data, activeDates, selectedDate, selectedCinema]);
 
   const filteredFilms = useMemo(() => {
     if (!data?.films || !selectedDate) return [];
@@ -164,7 +239,7 @@ export default function App() {
     return data.films.filter((film) => {
       const plays =
         selectedDate === 'all'
-          ? (data.dates || []).some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
+          ? activeDates.some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
           : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema);
       if (!plays) return false;
 
@@ -193,8 +268,8 @@ export default function App() {
   }, [data, selectedDate, selectedCinema, onlyEvents, searchQuery]);
 
   const selectedDateMeta = useMemo(
-    () => (selectedDate === 'all' ? null : data?.dates?.find((d) => d.date === selectedDate)),
-    [data, selectedDate]
+    () => (selectedDate === 'all' ? null : activeDates.find((d) => d.date === selectedDate)),
+    [activeDates, selectedDate]
   );
 
   const hasActiveFilters = searchQuery.trim() !== '' || selectedCinema !== 'all' || onlyEvents;
@@ -303,7 +378,7 @@ export default function App() {
           </div>
 
           {/* Day Selector: "Tutti i giorni" first, then Oggi, Domani, ... */}
-          {data?.dates?.length > 0 && (
+          {activeDates.length > 0 && (
             <div className="no-scrollbar -mx-4 flex items-center gap-1.5 overflow-x-auto px-4">
               <button
                 type="button"
@@ -320,11 +395,11 @@ export default function App() {
                     selectedDate === 'all' ? 'text-slate-600' : 'text-slate-500'
                   }`}
                 >
-                  Prossimi {data.dates.length} gg
+                  Prossimi {activeDates.length} gg
                 </div>
               </button>
 
-              {data.dates.map((d) => {
+              {activeDates.map((d) => {
                 const active = d.date === selectedDate;
                 const isTodayOrTomorrow = d.label === 'Oggi' || d.label === 'Domani';
                 return (
@@ -445,7 +520,7 @@ export default function App() {
                   <strong className="font-semibold text-slate-200">{filteredFilms.length}</strong>{' '}
                   film{' '}
                   {selectedDate === 'all'
-                    ? `• Tutti i prossimi ${data?.dates?.length || ''} giorni`
+                    ? `• Tutti i prossimi ${activeDates.length || ''} giorni`
                     : selectedDateMeta
                       ? `• ${
                           selectedDateMeta.label === 'Oggi' || selectedDateMeta.label === 'Domani'
@@ -493,7 +568,7 @@ export default function App() {
                   <FilmCard
                     key={film.id}
                     film={film}
-                    allDates={data?.dates || []}
+                    allDates={activeDates}
                     selectedDate={selectedDate}
                     selectedCinema={selectedCinema}
                     cinemaOrder={cinemaOrder}

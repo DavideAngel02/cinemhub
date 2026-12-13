@@ -1,20 +1,15 @@
 {
-  "generatedAt": "2026-12-12T16:11:32.591Z",
+  "generatedAt": "2026-12-13T14:11:59.296Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
-      "date": "2026-12-12",
-      "label": "Oggi",
-      "shortLabel": "Sab 12 Dic"
-    },
-    {
       "date": "2026-12-13",
-      "label": "Domani",
+      "label": "Oggi",
       "shortLabel": "Dom 13 Dic"
     },
     {
       "date": "2026-12-14",
-      "label": "Lun 14 Dic",
+      "label": "Domani",
       "shortLabel": "Lun 14 Dic"
     },
     {
@@ -41,6 +36,11 @@
       "date": "2026-12-19",
       "label": "Sab 19 Dic",
       "shortLabel": "Sab 19 Dic"
+    },
+    {
+      "date": "2026-12-20",
+      "label": "Dom 20 Dic",
+      "shortLabel": "Dom 20 Dic"
     }
   ],
   "cinemas": [
@@ -71,6 +71,95 @@
   ],
   "films": [
     {
+      "id": "buddy",
+      "title": "Buddy",
+      "poster": "https://multicinema.it/img-uploads/buddy_loc_piccola.jpg",
+      "durationMinutes": 94,
+      "genres": [
+        "Horror"
+      ],
+      "synopsis": "Nel fantastico mondo di Buddy un gruppo di bambini trascorre le giornate cantando, ballando e imparando insieme al suo amatissimo protagonista. Ma quando un bambino decide di non seguire le regole, il mondo perfetto di Buddy comincia a mostrare qualche crepa.",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-13": {
+          "arca": [
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6869?titolo=Buddy"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "22:40",
+              "format": "2D",
+              "price": "Da 6,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/buddy/acquista/5664/3162/46894"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "21:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004015/69320"
+            }
+          ]
+        },
+        "2026-12-14": {
+          "arca": [
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6869?titolo=Buddy"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "22:40",
+              "format": "2D",
+              "price": "Da 6,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/buddy/acquista/5664/3162/46935"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "16:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004015/69360"
+            }
+          ]
+        },
+        "2026-12-15": {
+          "arca": [
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6869?titolo=Buddy"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "22:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/buddy/acquista/5664/3162/46952"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "18:25",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004015/69403"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "dune-parte-due",
       "title": "Dune - Parte Due",
       "poster": "https://multicinema.it/img-uploads/duneparteduedef_loc_piccola.jpg",
@@ -90,7 +179,6 @@
           "badge": "Evento Speciale",
           "validity": "Sab 12 Dic, Dom 13 Dic, Lun 14 Dic • ore 20:50",
           "dates": [
-            "2026-12-12",
             "2026-12-13",
             "2026-12-14"
           ],
@@ -103,7 +191,6 @@
           "badge": "Film Evento (C.A.)",
           "validity": "Proiezione Contenuto Alternativo UCI",
           "dates": [
-            "2026-12-12",
             "2026-12-13",
             "2026-12-14"
           ],
@@ -121,31 +208,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "20:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/5799?titolo=Dune---Parte-Due"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-due/acquista/5664/3148/46227"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003974/68642"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -155,12 +217,6 @@
             }
           ],
           "uci-megalo": [
-            {
-              "time": "10:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-due/acquista/5664/3148/46911"
-            },
             {
               "time": "14:50",
               "format": "2D",
@@ -224,45 +280,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "20:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "22:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/exit-8/acquista/5664/3206/46868"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "19:20",
-              "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003519/69303"
-            },
-            {
-              "time": "22:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003519/68947"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -416,47 +433,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "15:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            },
-            {
-              "time": "18:15",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            },
-            {
-              "time": "20:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "16:40",
-              "format": "ISENSE",
-              "price": "Da 8,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3122/46881"
-            },
-            {
-              "time": "19:10",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/46867"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69278"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -477,18 +453,6 @@
           ],
           "uci-megalo": [
             {
-              "time": "10:50",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/46912"
-            },
-            {
-              "time": "14:10",
-              "format": "ISENSE",
-              "price": "Da 8,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3122/46883"
-            },
-            {
               "time": "16:40",
               "format": "ISENSE",
               "price": "Da 8,90 €",
@@ -496,18 +460,6 @@
             }
           ],
           "the-space": [
-            {
-              "time": "11:25",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69317"
-            },
-            {
-              "time": "13:35",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69326"
-            },
             {
               "time": "15:45",
               "format": "2D",
@@ -609,55 +561,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6846?titolo=Hunger-Games---L%27alba-sulla-mietitura"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hunger-games-lalba-sulla-mietitura/acquista/5664/3076/46805"
-            },
-            {
-              "time": "19:00",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hunger-games-lalba-sulla-mietitura/acquista/5664/3076/46874"
-            },
-            {
-              "time": "22:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hunger-games-lalba-sulla-mietitura/acquista/5664/3076/46875"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003465/69297"
-            },
-            {
-              "time": "21:10",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003465/69300"
-            },
-            {
-              "time": "22:05",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003465/69295"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -674,7 +577,7 @@
               "bookingUrl": "https://ucicinemas.it/movies/hunger-games-lalba-sulla-mietitura/acquista/5664/3076/47007"
             },
             {
-              "time": "19:00",
+              "time": "18:50",
               "format": "2D",
               "price": "Da 7,90 €",
               "bookingUrl": "https://ucicinemas.it/movies/hunger-games-lalba-sulla-mietitura/acquista/5664/3076/46877"
@@ -711,13 +614,13 @@
           ],
           "uci-megalo": [
             {
-              "time": "19:00",
+              "time": "18:40",
               "format": "2D",
               "price": "Da 7,90 €",
               "bookingUrl": "https://ucicinemas.it/movies/hunger-games-lalba-sulla-mietitura/acquista/5664/3076/46926"
             },
             {
-              "time": "22:20",
+              "time": "22:00",
               "format": "2D",
               "price": "Da 7,90 €",
               "bookingUrl": "https://ucicinemas.it/movies/hunger-games-lalba-sulla-mietitura/acquista/5664/3076/46927"
@@ -812,36 +715,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "19:30",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/i-swear/acquista/5664/3134/46889"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "19:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003971/68946"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -856,12 +729,6 @@
             }
           ],
           "uci-megalo": [
-            {
-              "time": "10:40",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/i-swear/acquista/5664/3134/46914"
-            },
             {
               "time": "14:50",
               "format": "2D",
@@ -972,59 +839,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "16:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6858?titolo=La-notte-delle-fragole"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6858?titolo=La-notte-delle-fragole"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6858?titolo=La-notte-delle-fragole"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "18:40",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/la-notte-delle-fragole/acquista/5664/3141/46904"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/la-notte-delle-fragole/acquista/5664/3141/46897"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "18:45",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69299"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69290"
-            },
-            {
-              "time": "23:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69434"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -1064,18 +878,6 @@
             }
           ],
           "the-space": [
-            {
-              "time": "11:40",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69338"
-            },
-            {
-              "time": "13:45",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69315"
-            },
             {
               "time": "16:00",
               "format": "2D",
@@ -1143,22 +945,10 @@
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69362"
             },
             {
-              "time": "17:45",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69424"
-            },
-            {
               "time": "19:45",
               "format": "2D",
               "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69352"
-            },
-            {
-              "time": "20:15",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69425"
             },
             {
               "time": "21:45",
@@ -1234,7 +1024,6 @@
           "badge": "Film Evento (C.A.)",
           "validity": "Proiezione Contenuto Alternativo UCI",
           "dates": [
-            "2026-12-12",
             "2026-12-13",
             "2026-12-14",
             "2026-12-15"
@@ -1248,7 +1037,6 @@
           "badge": "Evento Extra",
           "validity": "Rassegna speciale The Space Extra",
           "dates": [
-            "2026-12-12",
             "2026-12-13",
             "2026-12-14",
             "2026-12-15",
@@ -1259,31 +1047,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "20:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6875?titolo=Puella-Magi-Madoka-Magica-the-Movie---Il-risveglio-di-Walpurgis"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "21:20",
-              "format": "2D",
-              "price": "Da 11,00 €",
-              "bookingUrl": "https://ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5664/3154/46246"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "19:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004003/68654"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -1372,6 +1135,156 @@
       }
     },
     {
+      "id": "rocky",
+      "title": "Rocky",
+      "poster": "https://multicinema.it/img-uploads/rocky_loc_piccola.jpg",
+      "durationMinutes": 121,
+      "genres": [
+        "Drammatico"
+      ],
+      "synopsis": "Rocky Balboa vive a Filadelfia, riscuotendo i crediti di un usuraio italoamericano e vincendo qualche piccolo incontro come pugile dilettante. L'occasione della sua vita si presenta quando il campione del mondo dei pesi massimi Apollo Creed decide di sfidare un pugile sconosciuto.",
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "arca",
+          "type": "evento",
+          "badge": "50° Anniversario",
+          "validity": "Proiezione speciale in sala",
+          "dates": [
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
+          ],
+          "description": "Rocky - 50° Anniversario",
+          "url": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
+        },
+        {
+          "cinemaId": "uci-megalo",
+          "type": "evento",
+          "badge": "50° Anniversario (Evento)",
+          "validity": "Proiezione Contenuto Alternativo UCI",
+          "dates": [
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
+          ],
+          "description": "Rocky 4K - 50° Anniversario C.A.",
+          "url": "https://ucicinemas.it/film/rocky"
+        },
+        {
+          "cinemaId": "the-space",
+          "type": "evento",
+          "badge": "Evento Extra",
+          "validity": "Rassegna speciale The Space Extra",
+          "dates": [
+            "2026-12-13"
+          ],
+          "description": "Rocky — Rassegna Extra The Space",
+          "url": "https://www.thespacecinema.it/film/rocky-4k-50mo-anniversario"
+        },
+        {
+          "cinemaId": "the-space",
+          "type": "promo",
+          "badge": "Menù / Gadget al bar",
+          "validity": "Al bar dal Lun 7 Dic fino a esaurimento scorte",
+          "dates": [],
+          "description": "Fermati e scegli il menù Rocky con il figural bucket.",
+          "url": "https://www.thespacecinema.it/notizie-concorsi/menu-rocky-50esimo-anniversario"
+        }
+      ],
+      "showtimesByDate": {
+        "2026-12-13": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
+            },
+            {
+              "time": "20:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
+            },
+            {
+              "time": "22:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "16:50",
+              "format": "2D",
+              "price": "Da 10,00 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky/acquista/5664/3189/46892"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "21:50",
+              "format": "2D",
+              "price": "8,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004021/68938"
+            }
+          ]
+        },
+        "2026-12-14": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
+            },
+            {
+              "time": "20:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
+            },
+            {
+              "time": "22:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "16:10",
+              "format": "2D",
+              "price": "Da 10,00 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky/acquista/5664/3189/46939"
+            }
+          ]
+        },
+        "2026-12-15": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
+            },
+            {
+              "time": "20:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
+            },
+            {
+              "time": "22:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "16:10",
+              "format": "2D",
+              "price": "Da 10,00 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky/acquista/5664/3189/46955"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "scrooge-e-gli-spiriti-del-natale",
       "title": "Scrooge e gli spiriti del Natale",
       "poster": "https://multicinema.it/img-uploads/scroogeglispiritidelnatale_loc_piccola.jpg",
@@ -1386,53 +1299,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "15:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
-            },
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
-            },
-            {
-              "time": "20:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "19:10",
-              "format": "ISENSE",
-              "price": "Da 8,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/scrooge-gli-spiriti-del-natale/acquista/5664/3083/46801"
-            },
-            {
-              "time": "22:10",
-              "format": "ISENSE",
-              "price": "Da 8,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/scrooge-gli-spiriti-del-natale/acquista/5664/3083/46879"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "17:45",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003866/69274"
-            },
-            {
-              "time": "21:45",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003866/69287"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -1453,7 +1319,7 @@
           ],
           "uci-megalo": [
             {
-              "time": "16:20",
+              "time": "16:10",
               "format": "2D",
               "price": "Da 6,90 €",
               "bookingUrl": "https://ucicinemas.it/movies/scrooge-gli-spiriti-del-natale/acquista/5664/3085/46804"
@@ -1472,12 +1338,6 @@
             }
           ],
           "the-space": [
-            {
-              "time": "11:40",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003866/69343"
-            },
             {
               "time": "16:10",
               "format": "2D",
@@ -1513,7 +1373,7 @@
           ],
           "uci-megalo": [
             {
-              "time": "16:20",
+              "time": "16:00",
               "format": "2D",
               "price": "Da 6,90 €",
               "bookingUrl": "https://ucicinemas.it/movies/scrooge-gli-spiriti-del-natale/acquista/5664/3085/46925"
@@ -1618,7 +1478,6 @@
           "badge": "25° Anniversario",
           "validity": "Proiezione speciale in sala",
           "dates": [
-            "2026-12-12",
             "2026-12-13"
           ],
           "description": "Shrek - 25° Anniversario",
@@ -1630,7 +1489,6 @@
           "badge": "Back on the Big Screen",
           "validity": "Iniziativa classici sul grande schermo",
           "dates": [
-            "2026-12-12",
             "2026-12-13"
           ],
           "description": "Shrek torna al cinema per l'iniziativa Back on the Big Screen",
@@ -1642,7 +1500,6 @@
           "badge": "Evento Extra",
           "validity": "Rassegna speciale The Space Extra",
           "dates": [
-            "2026-12-12",
             "2026-12-13"
           ],
           "description": "Shrek — Rassegna Extra The Space",
@@ -1650,31 +1507,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "15:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6864?titolo=Shrek---25%C2%B0-Anniversario"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "16:50",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/shrek/acquista/5664/3130/46807"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "20:10",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003941/69279"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -1684,18 +1516,6 @@
             }
           ],
           "uci-megalo": [
-            {
-              "time": "10:30",
-              "format": "ISENSE",
-              "price": "Da 8,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/shrek/acquista/5664/3196/46913"
-            },
-            {
-              "time": "14:00",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/shrek/acquista/5664/3130/46876"
-            },
             {
               "time": "16:50",
               "format": "2D",
@@ -1758,71 +1578,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "15:45",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6870?titolo=Succeder%C3%A0-questa-notte"
-            },
-            {
-              "time": "18:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6870?titolo=Succeder%C3%A0-questa-notte"
-            },
-            {
-              "time": "20:45",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6870?titolo=Succeder%C3%A0-questa-notte"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "18:50",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/succedera-questa-notte/acquista/5664/3161/46809"
-            },
-            {
-              "time": "21:10",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/succedera-questa-notte/acquista/5664/3161/46905"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:55",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69306"
-            },
-            {
-              "time": "18:05",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69432"
-            },
-            {
-              "time": "19:05",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69286"
-            },
-            {
-              "time": "20:45",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69433"
-            },
-            {
-              "time": "21:45",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69304"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -1843,18 +1598,6 @@
           ],
           "uci-megalo": [
             {
-              "time": "11:10",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/succedera-questa-notte/acquista/5664/3161/46918"
-            },
-            {
-              "time": "14:00",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/succedera-questa-notte/acquista/5664/3161/46869"
-            },
-            {
               "time": "18:50",
               "format": "2D",
               "price": "Da 6,90 €",
@@ -1868,18 +1611,6 @@
             }
           ],
           "the-space": [
-            {
-              "time": "12:30",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69427"
-            },
-            {
-              "time": "14:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69344"
-            },
             {
               "time": "15:35",
               "format": "2D",
@@ -1939,7 +1670,7 @@
               "bookingUrl": "https://ucicinemas.it/movies/succedera-questa-notte/acquista/5664/3161/46940"
             },
             {
-              "time": "22:00",
+              "time": "22:10",
               "format": "2D",
               "price": "Da 6,90 €",
               "bookingUrl": "https://ucicinemas.it/movies/succedera-questa-notte/acquista/5664/3161/46938"
@@ -1963,12 +1694,6 @@
               "format": "2D",
               "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69348"
-            },
-            {
-              "time": "22:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69426"
             }
           ]
         },
@@ -2071,42 +1796,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "18:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6857?titolo=Ti-presento-i-Fotter"
-            },
-            {
-              "time": "21:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6857?titolo=Ti-presento-i-Fotter"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "19:10",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/ti-presento-i-fotter/acquista/5664/3094/46895"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "20:45",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003596/69275"
-            },
-            {
-              "time": "23:25",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003596/69291"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -2198,297 +1887,130 @@
       }
     },
     {
-      "id": "buddy",
-      "title": "Buddy",
-      "poster": "https://multicinema.it/img-uploads/buddy_loc_piccola.jpg",
-      "durationMinutes": 94,
+      "id": "detective-conan-l-angelo-ribelle-dell-autostrada",
+      "title": "Detective Conan - L'angelo ribelle dell'autostrada",
+      "poster": "https://multicinema.it/img-uploads/detectiveconanangelo_loc_piccola.jpg",
+      "durationMinutes": 109,
       "genres": [
-        "Horror"
+        "Animazione",
+        "Crime",
+        "Mistero"
       ],
-      "synopsis": "Nel fantastico mondo di Buddy un gruppo di bambini trascorre le giornate cantando, ballando e imparando insieme al suo amatissimo protagonista. Ma quando un bambino decide di non seguire le regole, il mondo perfetto di Buddy comincia a mostrare qualche crepa.",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6869?titolo=Buddy"
-            }
+      "synopsis": "Sulle tortuose strade montane di Hakone si verifica un incidente terrificante: una motocicletta finisce contro il bordo della carreggiata e il casco del conducente, con ancora la testa al suo interno, rotola sull'asfalto. Ma, incredibilmente, la moto continua la sua corsa senza controllo.",
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "uci-megalo",
+          "type": "evento",
+          "badge": "Film Evento (C.A.)",
+          "validity": "Proiezione Contenuto Alternativo UCI",
+          "dates": [
+            "2026-12-13"
           ],
-          "uci-megalo": [
-            {
-              "time": "22:40",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/buddy/acquista/5664/3162/46890"
-            }
-          ]
-        },
+          "description": "Detective Conan - L'angelo ribelle dell'autostrada C.A.",
+          "url": "https://ucicinemas.it/film/detective-conan-langelo-ribelle-dellautostrada"
+        }
+      ],
+      "showtimesByDate": {
         "2026-12-13": {
           "arca": [
             {
-              "time": "22:20",
+              "time": "17:30",
               "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6869?titolo=Buddy"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6880?titolo=Detective-Conan---L%27angelo-ribelle-dell%27autostrada"
             }
           ],
           "uci-megalo": [
             {
-              "time": "22:40",
+              "time": "15:20",
               "format": "2D",
               "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/buddy/acquista/5664/3162/46894"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:15",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004015/69314"
-            },
-            {
-              "time": "14:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004015/69334"
-            },
-            {
-              "time": "21:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004015/69320"
-            }
-          ]
-        },
-        "2026-12-14": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6869?titolo=Buddy"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "22:40",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/buddy/acquista/5664/3162/46935"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004015/69360"
+              "bookingUrl": "https://ucicinemas.it/movies/detective-conan-langelo-ribelle-dellautostrada/acquista/5664/3193/46921"
             }
           ]
         },
         "2026-12-15": {
           "arca": [
             {
-              "time": "22:20",
+              "time": "17:30",
               "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6869?titolo=Buddy"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "22:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/buddy/acquista/5664/3162/46952"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "18:25",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004015/69403"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6880?titolo=Detective-Conan---L%27angelo-ribelle-dell%27autostrada"
             }
           ]
         }
       }
     },
     {
-      "id": "rocky",
-      "title": "Rocky",
-      "poster": "https://multicinema.it/img-uploads/rocky_loc_piccola.jpg",
-      "durationMinutes": 121,
+      "id": "il-corsetto",
+      "title": "Il corsetto",
+      "poster": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/7508-4416_resized.jpg",
+      "durationMinutes": 90,
       "genres": [
-        "Drammatico"
+        "Animazione",
+        "Drammatico",
+        "Famiglia"
       ],
-      "synopsis": "Rocky Balboa vive a Filadelfia, riscuotendo i crediti di un usuraio italoamericano e vincendo qualche piccolo incontro come pugile dilettante. L'occasione della sua vita si presenta quando il campione del mondo dei pesi massimi Apollo Creed decide di sfidare un pugile sconosciuto.",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "arca",
-          "type": "evento",
-          "badge": "50° Anniversario",
-          "validity": "Proiezione speciale in sala",
-          "dates": [
-            "2026-12-12",
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15"
-          ],
-          "description": "Rocky - 50° Anniversario",
-          "url": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-        },
-        {
-          "cinemaId": "uci-megalo",
-          "type": "evento",
-          "badge": "50° Anniversario (Evento)",
-          "validity": "Proiezione Contenuto Alternativo UCI",
-          "dates": [
-            "2026-12-12",
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15"
-          ],
-          "description": "Rocky 4K - 50° Anniversario C.A.",
-          "url": "https://ucicinemas.it/film/rocky"
-        },
-        {
-          "cinemaId": "the-space",
-          "type": "evento",
-          "badge": "Evento Extra",
-          "validity": "Rassegna speciale The Space Extra",
-          "dates": [
-            "2026-12-13"
-          ],
-          "description": "Rocky — Rassegna Extra The Space",
-          "url": "https://www.thespacecinema.it/film/rocky-4k-50mo-anniversario"
-        },
-        {
-          "cinemaId": "the-space",
-          "type": "promo",
-          "badge": "Menù / Gadget al bar",
-          "validity": "Al bar dal Lun 7 Dic fino a esaurimento scorte",
-          "dates": [],
-          "description": "Fermati e scegli il menù Rocky con il figural bucket.",
-          "url": "https://www.thespacecinema.it/notizie-concorsi/menu-rocky-50esimo-anniversario"
-        }
-      ],
+      "synopsis": "Ne IL CORSETTO nella Francia rurale, Christophe, undicenne, cerca di essere all’altezza del padre, un uomo rigido e distante, nella fattoria di famiglia. Ma il ragazzino inizia a piegarsi in avanti e a crollare a terra senza preavviso, sul trattore, a scuola, a cena. Un medico trova la soluzione: Christophe deve indossare un corsetto di ferro per mantenersi ",
+      "isEvent": false,
+      "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            },
-            {
-              "time": "20:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "16:50",
-              "format": "2D",
-              "price": "Da 10,00 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky/acquista/5664/3189/46888"
-            }
-          ]
-        },
         "2026-12-13": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            },
-            {
-              "time": "20:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            }
-          ],
           "uci-megalo": [
             {
-              "time": "16:50",
+              "time": "16:30",
               "format": "2D",
-              "price": "Da 10,00 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky/acquista/5664/3189/46892"
+              "price": "Da 6,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/il-corsetto/acquista/5664/3201/46870"
             }
           ],
           "the-space": [
             {
-              "time": "21:50",
+              "time": "15:15",
               "format": "2D",
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004021/68938"
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004031/69310"
+            },
+            {
+              "time": "17:35",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004031/69311"
             }
           ]
         },
         "2026-12-14": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            },
-            {
-              "time": "20:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            }
-          ],
           "uci-megalo": [
             {
-              "time": "16:10",
+              "time": "16:30",
               "format": "2D",
-              "price": "Da 10,00 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky/acquista/5664/3189/46939"
+              "price": "Da 6,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/il-corsetto/acquista/5664/3201/46923"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "16:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004031/69349"
             }
           ]
         },
         "2026-12-15": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            },
-            {
-              "time": "20:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            }
-          ],
           "uci-megalo": [
             {
-              "time": "16:10",
+              "time": "16:30",
               "format": "2D",
-              "price": "Da 10,00 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky/acquista/5664/3189/46955"
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/il-corsetto/acquista/5664/3201/46944"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "16:05",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004031/69402"
             }
           ]
         }
@@ -2506,29 +2028,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "15:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6882?titolo=Il-mio-nemico-immaginario"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "19:35",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004046/69294"
-            },
-            {
-              "time": "21:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004046/69283"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -2538,12 +2037,6 @@
             }
           ],
           "the-space": [
-            {
-              "time": "12:45",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004046/69307"
-            },
             {
               "time": "16:15",
               "format": "2D",
@@ -2615,121 +2108,70 @@
       }
     },
     {
-      "id": "se-domani-non-torno",
-      "title": "Se domani non torno",
-      "poster": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/2MKbbSuSN4Wtt0z07S1NwxcKiJ6SSgK3kW3eqGUE_resized_at_20261013171825.jpg",
+      "id": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
+      "title": "Il re dei re - La più grande storia mai raccontata",
+      "poster": "https://multicinema.it/img-uploads/ilredeire_loc_piccola.jpg",
       "durationMinutes": 106,
       "genres": [
-        "Drammatico",
-        "Biografia"
+        "Animazione"
       ],
-      "synopsis": "Se domani non torno è il film tratto dalla storia di Giulia Cecchettin. Una famiglia come tante, che potrebbe essere la nostra. Gino Cecchettin e i suoi figli: il più piccolo Davide al liceo, la grande Elena che è all’estero a studiare e Giulia che sta per laurearsi. Ma l’11 novembre 2023 Giulia scompare e niente è più come prima. Inizia un incubo che non cr",
-      "isEvent": false,
-      "events": [],
+      "synopsis": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata. Grazie alla sua immaginazione, Walter si ritrova a camminare accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. Il giovane protagonista vive un’esperienza unica che gli permetterà di guardare quella storia con occhi nuovi ed entusiasti.",
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "the-space",
+          "type": "evento",
+          "badge": "Evento Extra",
+          "validity": "Rassegna speciale The Space Extra",
+          "dates": [
+            "2026-12-13",
+            "2026-12-14"
+          ],
+          "description": "Il Re Dei Re. La Più Grande Storia Mai Raccontata — Rassegna Extra The Space",
+          "url": "https://www.thespacecinema.it/film/il-re-dei-re-la-piu-grande-storia-mai-raccontata"
+        }
+      ],
       "showtimesByDate": {
-        "2026-12-12": {
-          "uci-megalo": [
-            {
-              "time": "18:50",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/se-domani-non-torno/acquista/5664/3007/47008"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "18:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69289"
-            },
-            {
-              "time": "22:35",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69280"
-            }
-          ]
-        },
         "2026-12-13": {
-          "uci-megalo": [
+          "arca": [
             {
-              "time": "13:30",
+              "time": "17:10",
               "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/se-domani-non-torno/acquista/5664/3007/46902"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6871?titolo=Il-re-dei-re---La-pi%C3%B9-grande-storia-mai-raccontata"
             }
           ],
           "the-space": [
             {
-              "time": "14:05",
+              "time": "15:20",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69339"
-            },
-            {
-              "time": "17:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69335"
-            },
-            {
-              "time": "20:45",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69430"
+              "price": "8,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69318"
             }
           ]
         },
         "2026-12-14": {
-          "uci-megalo": [
+          "arca": [
             {
-              "time": "17:40",
+              "time": "17:10",
               "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/se-domani-non-torno/acquista/5664/3007/46931"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6871?titolo=Il-re-dei-re---La-pi%C3%B9-grande-storia-mai-raccontata"
             }
           ],
           "the-space": [
             {
-              "time": "17:05",
+              "time": "16:45",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69351"
-            },
-            {
-              "time": "19:05",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69355"
-            },
-            {
-              "time": "21:55",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69350"
+              "price": "8,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69365"
             }
           ]
         },
         "2026-12-15": {
-          "the-space": [
+          "arca": [
             {
-              "time": "16:20",
+              "time": "17:10",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69390"
-            },
-            {
-              "time": "18:55",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69386"
-            },
-            {
-              "time": "21:15",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69401"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6871?titolo=Il-re-dei-re---La-pi%C3%B9-grande-storia-mai-raccontata"
             }
           ]
         }
@@ -2747,23 +2189,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "17:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6888?titolo=Spiderman--%28brand-new%29-Brand-new-day"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/spider-man-brand-new-brand-new-day/acquista/5664/3180/46886"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -2774,7 +2199,7 @@
           ],
           "uci-megalo": [
             {
-              "time": "22:20",
+              "time": "22:10",
               "format": "2D",
               "price": "Da 7,90 €",
               "bookingUrl": "https://ucicinemas.it/movies/spider-man-brand-new-brand-new-day/acquista/5664/3180/46878"
@@ -2818,16 +2243,29 @@
       }
     },
     {
-      "id": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
-      "title": "Il re dei re - La più grande storia mai raccontata",
-      "poster": "https://multicinema.it/img-uploads/ilredeire_loc_piccola.jpg",
-      "durationMinutes": 106,
+      "id": "you-can-see-everything",
+      "title": "You Can See Everything",
+      "poster": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/W2ipamWP3RtWnKSsbNExbIlaqUYixP32dOYgNv4y_resized_at_20261201184254.jpg",
+      "durationMinutes": 174,
       "genres": [
-        "Animazione"
+        "Documentario"
       ],
-      "synopsis": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata. Grazie alla sua immaginazione, Walter si ritrova a camminare accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. Il giovane protagonista vive un’esperienza unica che gli permetterà di guardare quella storia con occhi nuovi ed entusiasti.",
+      "synopsis": "Trentaquattro giorni prima di essere mandata in prigione, la famigerata fondatrice della start up condannata per truffa Theranos, Elizabeth Holmes, invita una troupe cinematografica scettica a documentare ogni sua mossa. Quello che inizia come un ritratto intimo si trasforma in un viaggio sconvolgente lungo tre anni.",
       "isEvent": true,
       "events": [
+        {
+          "cinemaId": "uci-megalo",
+          "type": "evento",
+          "badge": "Film Evento (C.A.)",
+          "validity": "Proiezione Contenuto Alternativo UCI",
+          "dates": [
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
+          ],
+          "description": "You Can See Everything C.A.",
+          "url": "https://ucicinemas.it/film/you-can-see-everything"
+        },
         {
           "cinemaId": "the-space",
           "type": "evento",
@@ -2835,88 +2273,74 @@
           "validity": "Rassegna speciale The Space Extra",
           "dates": [
             "2026-12-13",
-            "2026-12-14"
+            "2026-12-14",
+            "2026-12-15"
           ],
-          "description": "Il Re Dei Re. La Più Grande Storia Mai Raccontata — Rassegna Extra The Space",
-          "url": "https://www.thespacecinema.it/film/il-re-dei-re-la-piu-grande-storia-mai-raccontata"
+          "description": "You Can See Everything — Rassegna Extra The Space",
+          "url": "https://www.thespacecinema.it/film/you-can-see-everything-lingua-originale"
         }
       ],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "17:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6871?titolo=Il-re-dei-re---La-pi%C3%B9-grande-storia-mai-raccontata"
-            }
-          ]
-        },
         "2026-12-13": {
-          "arca": [
-            {
-              "time": "17:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6871?titolo=Il-re-dei-re---La-pi%C3%B9-grande-storia-mai-raccontata"
-            }
-          ],
           "uci-megalo": [
             {
-              "time": "11:40",
-              "format": "2D",
+              "time": "18:50",
+              "format": "2DENGsottotitoli ITA",
               "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-re-dei-re/acquista/5664/3120/46916"
-            },
-            {
-              "time": "14:20",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-re-dei-re/acquista/5664/3120/46891"
+              "bookingUrl": "https://ucicinemas.it/movies/you-can-see-everything/acquista/5664/3064/46871"
             }
           ],
           "the-space": [
             {
-              "time": "11:00",
+              "time": "18:10",
               "format": "2D",
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69325"
-            },
-            {
-              "time": "13:10",
-              "format": "2D",
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69330"
-            },
-            {
-              "time": "15:20",
-              "format": "2D",
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69318"
+              "tags": [
+                "V.O."
+              ],
+              "price": "14,49 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004011/68982"
             }
           ]
         },
         "2026-12-14": {
-          "arca": [
+          "uci-megalo": [
             {
-              "time": "17:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6871?titolo=Il-re-dei-re---La-pi%C3%B9-grande-storia-mai-raccontata"
+              "time": "18:10",
+              "format": "2DENGsottotitoli ITA",
+              "price": "Da 15,00 €",
+              "bookingUrl": "https://ucicinemas.it/movies/you-can-see-everything/acquista/5664/3064/46941"
             }
           ],
           "the-space": [
             {
-              "time": "16:45",
+              "time": "20:20",
               "format": "2D",
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69365"
+              "tags": [
+                "V.O."
+              ],
+              "price": "14,49 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004011/68981"
             }
           ]
         },
         "2026-12-15": {
-          "arca": [
+          "uci-megalo": [
             {
-              "time": "17:10",
+              "time": "18:10",
+              "format": "2DENGsottotitoli ITA",
+              "price": "Da 15,00 €",
+              "bookingUrl": "https://ucicinemas.it/movies/you-can-see-everything/acquista/5664/3064/46957"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "20:20",
               "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6871?titolo=Il-re-dei-re---La-pi%C3%B9-grande-storia-mai-raccontata"
+              "tags": [
+                "V.O."
+              ],
+              "price": "14,49 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004011/68980"
             }
           ]
         }
@@ -2934,35 +2358,12 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "16:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6873?titolo=Behemoth%21"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
               "time": "16:00",
               "format": "2D",
               "bookingUrl": "https://multicinema.it/Film/Scheda/6873?titolo=Behemoth%21"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:00",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003942/69333"
-            },
-            {
-              "time": "13:00",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003942/69321"
             }
           ]
         },
@@ -2979,161 +2380,83 @@
       }
     },
     {
-      "id": "detective-conan-l-angelo-ribelle-dell-autostrada",
-      "title": "Detective Conan - L'angelo ribelle dell'autostrada",
-      "poster": "https://multicinema.it/img-uploads/detectiveconanangelo_loc_piccola.jpg",
-      "durationMinutes": 109,
+      "id": "se-domani-non-torno",
+      "title": "Se domani non torno",
+      "poster": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/2MKbbSuSN4Wtt0z07S1NwxcKiJ6SSgK3kW3eqGUE_resized_at_20261013171825.jpg",
+      "durationMinutes": 106,
       "genres": [
-        "Animazione",
-        "Crime",
-        "Mistero"
-      ],
-      "synopsis": "Sulle tortuose strade montane di Hakone si verifica un incidente terrificante: una motocicletta finisce contro il bordo della carreggiata e il casco del conducente, con ancora la testa al suo interno, rotola sull'asfalto. Ma, incredibilmente, la moto continua la sua corsa senza controllo.",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "uci-megalo",
-          "type": "evento",
-          "badge": "Film Evento (C.A.)",
-          "validity": "Proiezione Contenuto Alternativo UCI",
-          "dates": [
-            "2026-12-13"
-          ],
-          "description": "Detective Conan - L'angelo ribelle dell'autostrada C.A.",
-          "url": "https://ucicinemas.it/film/detective-conan-langelo-ribelle-dellautostrada"
-        }
-      ],
-      "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6880?titolo=Detective-Conan---L%27angelo-ribelle-dell%27autostrada"
-            }
-          ]
-        },
-        "2026-12-13": {
-          "arca": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6880?titolo=Detective-Conan---L%27angelo-ribelle-dell%27autostrada"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/detective-conan-langelo-ribelle-dellautostrada/acquista/5664/3193/46921"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6880?titolo=Detective-Conan---L%27angelo-ribelle-dell%27autostrada"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "il-corsetto",
-      "title": "Il corsetto",
-      "poster": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/7508-4416_resized.jpg",
-      "durationMinutes": 90,
-      "genres": [
-        "Animazione",
         "Drammatico",
-        "Famiglia"
+        "Biografia"
       ],
-      "synopsis": "Ne IL CORSETTO nella Francia rurale, Christophe, undicenne, cerca di essere all’altezza del padre, un uomo rigido e distante, nella fattoria di famiglia. Ma il ragazzino inizia a piegarsi in avanti e a crollare a terra senza preavviso, sul trattore, a scuola, a cena. Un medico trova la soluzione: Christophe deve indossare un corsetto di ferro per mantenersi ",
+      "synopsis": "Se domani non torno è il film tratto dalla storia di Giulia Cecchettin. Una famiglia come tante, che potrebbe essere la nostra. Gino Cecchettin e i suoi figli: il più piccolo Davide al liceo, la grande Elena che è all’estero a studiare e Giulia che sta per laurearsi. Ma l’11 novembre 2023 Giulia scompare e niente è più come prima. Inizia un incubo che non cr",
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-13": {
-          "uci-megalo": [
-            {
-              "time": "11:20",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-corsetto/acquista/5664/3201/46917"
-            },
-            {
-              "time": "14:30",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-corsetto/acquista/5664/3201/46899"
-            },
-            {
-              "time": "16:50",
-              "format": "2D",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-corsetto/acquista/5664/3201/46870"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "15:15",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004031/69310"
-            },
-            {
-              "time": "17:35",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004031/69311"
-            }
-          ]
-        },
         "2026-12-14": {
           "uci-megalo": [
             {
-              "time": "16:30",
+              "time": "17:40",
               "format": "2D",
               "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-corsetto/acquista/5664/3201/46923"
+              "bookingUrl": "https://ucicinemas.it/movies/se-domani-non-torno/acquista/5664/3007/46931"
             }
           ],
           "the-space": [
             {
-              "time": "16:40",
+              "time": "17:05",
               "format": "2D",
               "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004031/69349"
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69351"
+            },
+            {
+              "time": "19:05",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69355"
+            },
+            {
+              "time": "21:55",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69350"
+            }
+          ]
+        },
+        "2026-12-13": {
+          "the-space": [
+            {
+              "time": "17:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69335"
+            },
+            {
+              "time": "20:45",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69430"
             }
           ]
         },
         "2026-12-15": {
-          "uci-megalo": [
-            {
-              "time": "16:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-corsetto/acquista/5664/3201/46944"
-            }
-          ],
           "the-space": [
             {
-              "time": "16:05",
+              "time": "16:20",
               "format": "2D",
               "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004031/69402"
-            }
-          ]
-        },
-        "2026-12-12": {
-          "the-space": [
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69390"
+            },
             {
-              "time": "17:00",
+              "time": "18:55",
               "format": "2D",
               "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004031/69302"
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69386"
+            },
+            {
+              "time": "21:15",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69401"
             }
           ]
         }
@@ -3151,25 +2474,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6809?titolo=Dio-ride"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6809?titolo=Dio-ride"
-            },
-            {
-              "time": "20:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6809?titolo=Dio-ride"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -3231,15 +2535,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "arca": [
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6892?titolo=Il-grande-Giaffa"
-            }
-          ]
-        },
         "2026-12-13": {
           "arca": [
             {
@@ -3290,16 +2585,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-12": {
-          "the-space": [
-            {
-              "time": "23:35",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003528/69276"
-            }
-          ]
-        },
         "2026-12-13": {
           "the-space": [
             {
@@ -3345,7 +2630,8 @@
             "2026-12-16",
             "2026-12-17",
             "2026-12-18",
-            "2026-12-19"
+            "2026-12-19",
+            "2026-12-20"
           ],
           "description": "Avengers: Doomsday: acquista online e ricevi il poster esclusivo — Acquista online il biglietto e ricevi in regalo un gadget ispirato al film.",
           "url": "https://ucicinemas.it/promozioni/offerte/avengers-doomsday-acquista-online-e-ricevi-il-poster-esclusivo"
@@ -3360,7 +2646,8 @@
             "2026-12-16",
             "2026-12-17",
             "2026-12-18",
-            "2026-12-19"
+            "2026-12-19",
+            "2026-12-20"
           ],
           "description": "Preparati a Doomsday con gli imperdibili menù da collezione — Scopri i menù da collezione di Avengers: Doomsday, tra cup e popcorn bucket esclusivi dedicati al film.",
           "url": "https://ucicinemas.it/promozioni/offerte/preparati-a-doomsday-con-gli-imperdibili-menu-da-collezione"
@@ -4371,6 +3658,204 @@
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66735"
             }
           ]
+        },
+        "2026-12-20": {
+          "uci-megalo": [
+            {
+              "time": "09:40",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44368"
+            },
+            {
+              "time": "10:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44396"
+            },
+            {
+              "time": "12:20",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44384"
+            },
+            {
+              "time": "13:30",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44369"
+            },
+            {
+              "time": "14:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44397"
+            },
+            {
+              "time": "15:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44412"
+            },
+            {
+              "time": "16:10",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44385"
+            },
+            {
+              "time": "17:20",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44370"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44398"
+            },
+            {
+              "time": "19:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44413"
+            },
+            {
+              "time": "20:00",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44386"
+            },
+            {
+              "time": "21:20",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44371"
+            },
+            {
+              "time": "22:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44399"
+            },
+            {
+              "time": "23:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44414"
+            },
+            {
+              "time": "23:50",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44387"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66783"
+            },
+            {
+              "time": "11:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66729"
+            },
+            {
+              "time": "12:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66765"
+            },
+            {
+              "time": "13:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66749"
+            },
+            {
+              "time": "14:10",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67067"
+            },
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66784"
+            },
+            {
+              "time": "15:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66730"
+            },
+            {
+              "time": "16:20",
+              "format": "2D",
+              "tags": [
+                "3D"
+              ],
+              "price": "8,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66766"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66750"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67069"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "tags": [
+                "V.O."
+              ],
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66785"
+            },
+            {
+              "time": "19:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66731"
+            },
+            {
+              "time": "20:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66767"
+            },
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66751"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67068"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66786"
+            }
+          ]
         }
       }
     },
@@ -4408,7 +3893,8 @@
             "2026-12-16",
             "2026-12-17",
             "2026-12-18",
-            "2026-12-19"
+            "2026-12-19",
+            "2026-12-20"
           ],
           "description": "Ricevi il poster di Dune - Parte Tre — Acquista online il tuo biglietto per l'ultimo capitolo della saga.",
           "url": "https://ucicinemas.it/promozioni/offerte/ricevi-il-poster-di-dune-parte-tre"
@@ -4434,7 +3920,8 @@
             "2026-12-16",
             "2026-12-17",
             "2026-12-18",
-            "2026-12-19"
+            "2026-12-19",
+            "2026-12-20"
           ],
           "description": "Dalle dune di Arrakis arrivano tre menù da collezione — I gadget da collezione di Dune: Parte Tre ti aspettano al bar.",
           "url": "https://ucicinemas.it/promozioni/offerte/dalle-dune-di-arrakis-arrivano-tre-menu-da-collezione"
@@ -4892,6 +4379,96 @@
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67472"
             }
           ]
+        },
+        "2026-12-20": {
+          "uci-megalo": [
+            {
+              "time": "10:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/45071"
+            },
+            {
+              "time": "13:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/45103"
+            },
+            {
+              "time": "14:00",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/45072"
+            },
+            {
+              "time": "16:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/45104"
+            },
+            {
+              "time": "17:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/45073"
+            },
+            {
+              "time": "20:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/45105"
+            },
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/45074"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:30",
+              "format": "2D",
+              "price": "4,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67466"
+            },
+            {
+              "time": "14:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67488"
+            },
+            {
+              "time": "15:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67467"
+            },
+            {
+              "time": "17:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67489"
+            },
+            {
+              "time": "18:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67468"
+            },
+            {
+              "time": "20:50",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67490"
+            },
+            {
+              "time": "21:50",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67469"
+            }
+          ]
         }
       }
     },
@@ -4997,169 +4574,28 @@
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69374"
             }
           ]
-        }
-      }
-    },
-    {
-      "id": "you-can-see-everything",
-      "title": "You Can See Everything",
-      "poster": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/W2ipamWP3RtWnKSsbNExbIlaqUYixP32dOYgNv4y_resized_at_20261201184254.jpg",
-      "durationMinutes": 174,
-      "genres": [
-        "Documentario"
-      ],
-      "synopsis": "Trentaquattro giorni prima di essere mandata in prigione, la famigerata fondatrice della start up condannata per truffa Theranos, Elizabeth Holmes, invita una troupe cinematografica scettica a documentare ogni sua mossa. Quello che inizia come un ritratto intimo si trasforma in un viaggio sconvolgente lungo tre anni.",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "uci-megalo",
-          "type": "evento",
-          "badge": "Film Evento (C.A.)",
-          "validity": "Proiezione Contenuto Alternativo UCI",
-          "dates": [
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15"
-          ],
-          "description": "You Can See Everything C.A.",
-          "url": "https://ucicinemas.it/film/you-can-see-everything"
         },
-        {
-          "cinemaId": "the-space",
-          "type": "evento",
-          "badge": "Evento Extra",
-          "validity": "Rassegna speciale The Space Extra",
-          "dates": [
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15"
-          ],
-          "description": "You Can See Everything — Rassegna Extra The Space",
-          "url": "https://www.thespacecinema.it/film/you-can-see-everything-lingua-originale"
-        }
-      ],
-      "showtimesByDate": {
-        "2026-12-13": {
+        "2026-12-20": {
           "uci-megalo": [
-            {
-              "time": "18:50",
-              "format": "2DENGsottotitoli ITA",
-              "price": "Da 6,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/you-can-see-everything/acquista/5664/3064/46871"
-            }
-          ],
-          "the-space": [
             {
               "time": "18:10",
               "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "14,49 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004011/68982"
-            }
-          ]
-        },
-        "2026-12-14": {
-          "uci-megalo": [
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3212/46987"
+            },
             {
-              "time": "18:10",
-              "format": "2DENGsottotitoli ITA",
-              "price": "Da 15,00 €",
-              "bookingUrl": "https://ucicinemas.it/movies/you-can-see-everything/acquista/5664/3064/46941"
+              "time": "21:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3212/46988"
             }
           ],
           "the-space": [
             {
-              "time": "20:20",
+              "time": "20:30",
               "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "14,49 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004011/68981"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "uci-megalo": [
-            {
-              "time": "18:10",
-              "format": "2DENGsottotitoli ITA",
-              "price": "Da 15,00 €",
-              "bookingUrl": "https://ucicinemas.it/movies/you-can-see-everything/acquista/5664/3064/46957"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "20:20",
-              "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "14,49 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004011/68980"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "il-gruffalo-e-la-sua-piccolina-bastoncino",
-      "title": "Il Gruffalò e la sua piccolina + Bastoncino",
-      "poster": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/QkynM5OYb4M2zgFTb0zuu0LixBY6HjlLq8UNVtVJ_resized_at_20261029161728.jpg",
-      "durationMinutes": 54,
-      "genres": [
-        "Animazione",
-        "Famiglia"
-      ],
-      "synopsis": "Alcuni anni sono passati e il Gruffalò vive in una grotta ai margini della foresta con la sua piccolina. La figlia del Gruffalò sta crescendo e vuole conoscere ed esplorare il mondo, ma il padre, preoccupato per la sua sicurezza, la mette in guardia sui pericoli della foresta e soprattutto sulla presenza del \"Grande Topo Cattivo\". Incurante degli avvertiment",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-13": {
-          "uci-megalo": [
-            {
-              "time": "11:00",
-              "format": "2D",
-              "price": "Da 4,50 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-gruffalo-e-la-sua-piccolina-bastoncino/acquista/5664/3015/46920"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "taddeo-l-esploratore-e-la-lampada-magica",
-      "title": "Taddeo - L'Esploratore E La Lampada Magica",
-      "poster": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/10/taddeo-l-esploratore/locandina_taddeo.jpg?rev=9988596954134882b037dbb71dc53ce3",
-      "durationMinutes": 95,
-      "genres": [
-        "Animazione"
-      ],
-      "synopsis": "Abbiamo un solo desiderio: partire per una nuova avventura nel tempo con Taddeo! 💫🧞",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "the-space",
-          "type": "promo",
-          "badge": "CinemaPark Famiglie",
-          "validity": "Tariffa speciale per famiglie",
-          "dates": [
-            "2026-12-13"
-          ],
-          "description": "Film per famiglie aderente alla tariffa CinemaPark",
-          "url": "https://www.thespacecinema.it/film/taddeo-l-esploratore-e-la-lampada-magica"
-        }
-      ],
-      "showtimesByDate": {
-        "2026-12-13": {
-          "the-space": [
-            {
-              "time": "11:00",
-              "format": "2D",
-              "price": "3,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003586/68978"
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69373"
             }
           ]
         }

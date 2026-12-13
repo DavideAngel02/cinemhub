@@ -1,9 +1,10 @@
 name: Aggiorna Programmazione e Pubblica su GitHub Pages
 
 on:
-  # Ogni mattina alle 06:00 UTC (07:00 CET / 08:00 CEST in Italia)
+  # Ogni mattina intorno alle 07:00 ora italiana + ogni 4 ore (minuti off-peak per evitare drop di GitHub)
   schedule:
-    - cron: '0 6 * * *'
+    - cron: '47 5 * * *'
+    - cron: '11 6,10,14,18 * * *'
   # Deploy automatico al push su main
   push:
     branches: [main, master]

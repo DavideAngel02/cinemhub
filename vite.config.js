@@ -45,18 +45,21 @@ export default defineConfig({
         ],
       },
       workbox: {
+        skipWaiting: true,
+        clientsClaim: true,
+        cleanupOutdatedCaches: true,
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
         runtimeCaching: [
           {
-            urlPattern: /programmazione\.json$/,
+            urlPattern: /programmazione\.json/,
             handler: 'NetworkFirst',
             options: {
-              cacheName: 'cinemhub-schedule-v1',
+              cacheName: 'cinemhub-schedule-v2',
               expiration: {
                 maxEntries: 2,
-                maxAgeSeconds: 60 * 60 * 24,
+                maxAgeSeconds: 60 * 60 * 12,
               },
-              networkTimeoutSeconds: 5,
+              networkTimeoutSeconds: 3,
             },
           },
           {
