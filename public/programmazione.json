@@ -1,20 +1,15 @@
 {
-  "generatedAt": "2026-12-14T07:46:45.740Z",
+  "generatedAt": "2026-12-14T23:31:26.111Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
-      "date": "2026-12-14",
-      "label": "Oggi",
-      "shortLabel": "Lun 14 Dic"
-    },
-    {
       "date": "2026-12-15",
-      "label": "Domani",
+      "label": "Oggi",
       "shortLabel": "Mar 15 Dic"
     },
     {
       "date": "2026-12-16",
-      "label": "Mer 16 Dic",
+      "label": "Domani",
       "shortLabel": "Mer 16 Dic"
     },
     {
@@ -77,7 +72,7 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "arca": [
             {
               "time": "22:20",
@@ -101,85 +96,6 @@
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23033"
             }
           ]
-        },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6869?titolo=Buddy"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "22:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/buddy/acquista/5664/3162/46952"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "18:25",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004015/69403"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "dune-parte-due",
-      "title": "Dune - Parte Due",
-      "poster": "https://multicinema.it/img-uploads/duneparteduedef_loc_piccola.jpg",
-      "durationMinutes": 164,
-      "genres": [
-        "Azione",
-        "Fantascienza",
-        "Avventura",
-        "Drammatico"
-      ],
-      "synopsis": "Paul Atreides si unisce ai Fremen e intraprende un viaggio spirituale e marziale per diventare il messia atteso dalla popolazione guerriera che abita il deserto di Arrakis. Nel frattempo, Paul dovrà anche cercare di scongiurare l'orribile futuro intravisto nelle sue visioni: una guerra santa combattuta in suo nome.",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "arca",
-          "type": "evento",
-          "badge": "Evento Speciale",
-          "validity": "Sab 12 Dic, Dom 13 Dic, Lun 14 Dic • ore 20:50",
-          "dates": [
-            "2026-12-14"
-          ],
-          "description": "Dune - Parte Due",
-          "url": "https://multicinema.it/Eventi?cinema=arca"
-        }
-      ],
-      "showtimesByDate": {
-        "2026-12-14": {
-          "arca": [
-            {
-              "time": "20:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/5799?titolo=Dune---Parte-Due"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "17:50",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=16839"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=16839"
-            }
-          ]
         }
       }
     },
@@ -191,14 +107,13 @@
       "genres": [
         "Horror",
         "Azione",
-        "Thriller",
-        "Mistero"
+        "Thriller"
       ],
       "synopsis": "Un uomo intrappolato in un infinito corridoio della metropolitana si mette alla ricerca dell'uscita. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui.",
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "arca": [
             {
               "time": "20:20",
@@ -234,42 +149,6 @@
             }
           ]
         },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "20:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "22:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/exit-8/acquista/5664/3206/46946"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003519/69394"
-            },
-            {
-              "time": "23:15",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003519/69407"
-            }
-          ]
-        },
         "2026-12-16": {
           "arca": [
             {
@@ -298,20 +177,10 @@
         "Fantascienza"
       ],
       "synopsis": "Ventiquattro anni prima dell'avvento della rivoluzionaria Katniss, nel giorno dell'estrazione per i Cinquantesimi Hunger Games, il giovane Haymitch Abernathy viene scelto come tributo maschile del suo Distrett. Inizia la sua lotta per la sopravvivenza.",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "the-space",
-          "type": "promo",
-          "badge": "Menù / Gadget al bar",
-          "validity": "Al bar dal Gio 19 Nov fino a esaurimento scorte",
-          "dates": [],
-          "description": "Fermati al bar e scopri il menù dedicato, con il Flower Tin Bucket, il Tin Bucket e il Portachiavi Disponibile fino a esaurimento scorte.",
-          "url": "https://www.thespacecinema.it/notizie-concorsi/menu-hunger-games-l-alba-sulla-mietitura"
-        }
-      ],
+      "isEvent": false,
+      "events": [],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "arca": [
             {
               "time": "20:00",
@@ -354,49 +223,6 @@
             }
           ]
         },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6846?titolo=Hunger-Games---L%27alba-sulla-mietitura"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "16:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hunger-games-lalba-sulla-mietitura/acquista/5664/3076/46947"
-            },
-            {
-              "time": "20:45",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hunger-games-lalba-sulla-mietitura/acquista/5664/3076/46948"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "17:10",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003465/69405"
-            },
-            {
-              "time": "20:55",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003465/69404"
-            },
-            {
-              "time": "22:55",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003465/69389"
-            }
-          ]
-        },
         "2026-12-16": {
           "uci-megalo": [
             {
@@ -417,14 +243,13 @@
       "genres": [
         "Drammatico",
         "Commedia",
-        "Biografico",
-        "Storia"
+        "Biografico"
       ],
-      "synopsis": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
+      "synopsis": "",
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "arca": [
             {
               "time": "17:30",
@@ -454,161 +279,12 @@
             }
           ]
         },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/i-swear/acquista/5664/3134/46951"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:35",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003971/69414"
-            }
-          ]
-        },
         "2026-12-16": {
           "arca": [
             {
               "time": "17:30",
               "format": "2D",
               "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "la-notte-delle-fragole",
-      "title": "La notte delle fragole",
-      "poster": "https://multicinema.it/img-uploads/lanottedellefragole_loc_piccola.jpg",
-      "durationMinutes": 93,
-      "genres": [
-        "Commedia"
-      ],
-      "synopsis": "Valentino ha una vita perfettamente organizzata, accanto alla moglie Elena. Il suo equilibrio viene stravolto dall'arrivo di Salvo, ex marito di Elena, un uomo impulsivo, disordinato e imprevedibile, che chiede ospitalità per una sola notte ma sembra non voler andare più via.",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-14": {
-          "arca": [
-            {
-              "time": "18:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6858?titolo=La-notte-delle-fragole"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6858?titolo=La-notte-delle-fragole"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "18:50",
-              "format": "2D",
-              "price": "7,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22883"
-            },
-            {
-              "time": "21:50",
-              "format": "2D",
-              "price": "7,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22883"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:00",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
-            },
-            {
-              "time": "17:45",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
-            },
-            {
-              "time": "19:45",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
-            },
-            {
-              "time": "21:45",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "uci-megalo": [
-            {
-              "time": "18:50",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/la-notte-delle-fragole/acquista/5664/3141/46956"
-            },
-            {
-              "time": "21:50",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/la-notte-delle-fragole/acquista/5664/3141/46958"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69385"
-            },
-            {
-              "time": "19:05",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69395"
-            },
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69396"
-            }
-          ]
-        },
-        "2026-12-16": {
-          "the-space": [
-            {
-              "time": "22:55",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69410"
             }
           ]
         }
@@ -630,19 +306,6 @@
       "isEvent": true,
       "events": [
         {
-          "cinemaId": "uci-megalo",
-          "type": "evento",
-          "badge": "Film Evento (C.A.)",
-          "validity": "Proiezione Contenuto Alternativo UCI",
-          "dates": [
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15"
-          ],
-          "description": "Puella Magi Madoka Magica - Il risveglio di Walpurgis C.A.",
-          "url": "https://ucicinemas.it/film/puella-magi-madoka-magica-il-risveglio-di-walpurgis"
-        },
-        {
           "cinemaId": "the-space",
           "type": "evento",
           "badge": "Evento Extra",
@@ -658,7 +321,7 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "arca": [
             {
               "time": "20:30",
@@ -680,31 +343,6 @@
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23015"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "20:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6875?titolo=Puella-Magi-Madoka-Magica-the-Movie---Il-risveglio-di-Walpurgis"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "21:20",
-              "format": "2D",
-              "price": "Da 11,00 €",
-              "bookingUrl": "https://ucicinemas.it/movies/puella-magi-madoka-magica-il-risveglio-di-walpurgis/acquista/5664/3154/46249"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "19:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004003/68651"
             }
           ]
         },
@@ -735,7 +373,7 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "arca": [
             {
               "time": "18:00",
@@ -777,48 +415,6 @@
             }
           ]
         },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
-            },
-            {
-              "time": "20:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/scrooge-gli-spiriti-del-natale/acquista/5664/3085/46954"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003866/69393"
-            },
-            {
-              "time": "20:05",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003866/69388"
-            },
-            {
-              "time": "22:05",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003866/69416"
-            }
-          ]
-        },
         "2026-12-16": {
           "uci-megalo": [
             {
@@ -845,7 +441,7 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "arca": [
             {
               "time": "18:10",
@@ -896,54 +492,6 @@
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22389"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "18:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6870?titolo=Succeder%C3%A0-questa-notte"
-            },
-            {
-              "time": "20:45",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6870?titolo=Succeder%C3%A0-questa-notte"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "16:50",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/succedera-questa-notte/acquista/5664/3161/46950"
-            },
-            {
-              "time": "19:00",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/succedera-questa-notte/acquista/5664/3161/46960"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "17:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69397"
-            },
-            {
-              "time": "19:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69415"
-            },
-            {
-              "time": "21:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69391"
             }
           ]
         },
@@ -986,6 +534,40 @@
       }
     },
     {
+      "id": "dune-parte-due",
+      "title": "Dune - Parte Due",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/61473.jpg",
+      "durationMinutes": 166,
+      "genres": [
+        "Fantascienza",
+        "Avventura",
+        "Drammatico"
+      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-15": {
+          "uci-megalo": [
+            {
+              "time": "17:50",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=16839"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "21:30",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=16839"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "hexe-il-regno-delle-streghe",
       "title": "Hexe - Il regno delle streghe",
       "poster": "https://multicinema.it/img-uploads/hexedef_loc_piccola.jpg",
@@ -1001,15 +583,10 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "arca": [
             {
               "time": "18:15",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            },
-            {
-              "time": "20:40",
               "format": "2D",
               "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
             }
@@ -1026,29 +603,6 @@
               "format": "2D",
               "price": "7,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22983"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "18:15",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "17:30",
-              "format": "ISENSE",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3122/46949"
-            },
-            {
-              "time": "19:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/46945"
             }
           ]
         },
@@ -1077,14 +631,13 @@
       "durationMinutes": 90,
       "genres": [
         "Animazione",
-        "Famiglia",
-        "Drammatico"
+        "Famiglia"
       ],
-      "synopsis": "Ne IL CORSETTO nella Francia rurale, Christophe, undicenne, cerca di essere all’altezza del padre, un uomo rigido e distante, nella fattoria di famiglia. Ma il ragazzino inizia a piegarsi in avanti e a crollare a terra senza preavviso, sul trattore, a scuola, a cena. Un medico trova la soluzione: Christophe deve indossare un corsetto di ferro per mantenersi ",
+      "synopsis": "",
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "uci-megalo": [
             {
               "time": "16:30",
@@ -1099,24 +652,6 @@
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23010"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "uci-megalo": [
-            {
-              "time": "16:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-corsetto/acquista/5664/3201/46944"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:05",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004031/69402"
             }
           ]
         }
@@ -1135,7 +670,7 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "arca": [
             {
               "time": "17:10",
@@ -1151,13 +686,70 @@
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22875"
             }
           ]
-        },
+        }
+      }
+    },
+    {
+      "id": "la-notte-delle-fragole",
+      "title": "La Notte delle Fragole",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68935.jpg",
+      "durationMinutes": 92,
+      "genres": [
+        "Commedia"
+      ],
+      "synopsis": "Valentino ha una vita perfettamente organizzata, accanto alla moglie Elena. Il suo equilibrio viene stravolto dall'arrivo di Salvo, ex marito di Elena, un uomo impulsivo, disordinato e imprevedibile, che chiede ospitalità per una sola notte ma sembra non voler andare più via.",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
         "2026-12-15": {
-          "arca": [
+          "uci-megalo": [
             {
-              "time": "17:10",
+              "time": "18:50",
               "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6871?titolo=Il-re-dei-re---La-pi%C3%B9-grande-storia-mai-raccontata"
+              "price": "7,70€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22883"
+            },
+            {
+              "time": "21:50",
+              "format": "2D",
+              "price": "7,70€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22883"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "16:00",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
+            },
+            {
+              "time": "17:45",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
+            },
+            {
+              "time": "19:45",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
+            },
+            {
+              "time": "21:45",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
+            }
+          ]
+        },
+        "2026-12-16": {
+          "the-space": [
+            {
+              "time": "22:55",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69410"
             }
           ]
         }
@@ -1180,28 +772,14 @@
           "badge": "50° Anniversario",
           "validity": "Proiezione speciale in sala",
           "dates": [
-            "2026-12-14",
             "2026-12-15"
           ],
           "description": "Rocky - 50° Anniversario",
           "url": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-        },
-        {
-          "cinemaId": "uci-megalo",
-          "type": "evento",
-          "badge": "50° Anniversario (Evento)",
-          "validity": "Proiezione Contenuto Alternativo UCI",
-          "dates": [
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15"
-          ],
-          "description": "Rocky 4K - 50° Anniversario C.A.",
-          "url": "https://ucicinemas.it/film/rocky"
         }
       ],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "arca": [
             {
               "time": "17:40",
@@ -1227,33 +805,6 @@
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=8135"
             }
           ]
-        },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            },
-            {
-              "time": "20:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6879?titolo=Rocky---50%C2%B0-Anniversario"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "16:10",
-              "format": "2D",
-              "price": "Da 10,00 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky/acquista/5664/3189/46955"
-            }
-          ]
         }
       }
     },
@@ -1264,14 +815,13 @@
       "durationMinutes": 106,
       "genres": [
         "Commedia",
-        "Comico",
-        "Romance"
+        "Comico"
       ],
       "synopsis": "Henry è il figlio di Greg e Pam Focker. Quando incontra Olivia, una donna energica che sembra essere completamente diversa dalla sua fidanzata ideale, se ne innamora e le chiede di sposarlo. Ma ora deve presentarla alla sua famiglia.",
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "arca": [
             {
               "time": "18:30",
@@ -1292,28 +842,6 @@
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23028"
             }
           ]
-        },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "18:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6857?titolo=Ti-presento-i-Fotter"
-            },
-            {
-              "time": "21:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6857?titolo=Ti-presento-i-Fotter"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "21:35",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003596/69387"
-            }
-          ]
         }
       }
     },
@@ -1325,38 +853,11 @@
       "genres": [
         "Documentario"
       ],
-      "synopsis": "Trentaquattro giorni prima di essere mandata in prigione, la famigerata fondatrice della start up condannata per truffa Theranos, Elizabeth Holmes, invita una troupe cinematografica scettica a documentare ogni sua mossa. Quello che inizia come un ritratto intimo si trasforma in un viaggio sconvolgente lungo tre anni.",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "uci-megalo",
-          "type": "evento",
-          "badge": "Film Evento (C.A.)",
-          "validity": "Proiezione Contenuto Alternativo UCI",
-          "dates": [
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15"
-          ],
-          "description": "You Can See Everything C.A.",
-          "url": "https://ucicinemas.it/film/you-can-see-everything"
-        },
-        {
-          "cinemaId": "the-space",
-          "type": "evento",
-          "badge": "Evento Extra",
-          "validity": "Rassegna speciale The Space Extra",
-          "dates": [
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15"
-          ],
-          "description": "You Can See Everything — Rassegna Extra The Space",
-          "url": "https://www.thespacecinema.it/film/you-can-see-everything-lingua-originale"
-        }
-      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
       "showtimesByDate": {
-        "2026-12-14": {
+        "2026-12-15": {
           "uci-megalo": [
             {
               "time": "18:10",
@@ -1373,1631 +874,6 @@
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23013"
             }
           ]
-        },
-        "2026-12-15": {
-          "uci-megalo": [
-            {
-              "time": "18:10",
-              "format": "2DENGsottotitoli ITA",
-              "price": "Da 15,00 €",
-              "bookingUrl": "https://ucicinemas.it/movies/you-can-see-everything/acquista/5664/3064/46957"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "20:20",
-              "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "14,49 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004011/68980"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "spiderman-brand-new-brand-new-day",
-      "title": "Spiderman: (brand new) Brand new day",
-      "poster": "https://multicinema.it/img-uploads/spidermanbrandnewnuovo_loc_media.jpg",
-      "durationMinutes": 144,
-      "genres": [
-        "Azione"
-      ],
-      "synopsis": "Sono passati quattro anni e Peter vive in completa solitudine. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città, ma la pressione a cui è sottoposto scatena una sorprendente evoluzione fisica.",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-14": {
-          "arca": [
-            {
-              "time": "17:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6888?titolo=Spiderman--%28brand-new%29-Brand-new-day"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "17:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6888?titolo=Spiderman--%28brand-new%29-Brand-new-day"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/spider-man-brand-new-brand-new-day/acquista/5664/3180/46953"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "behemoth-una-vita-da-ricomporre",
-      "title": "Behemoth! Una Vita. Da Ricomporre",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69122.jpg",
-      "durationMinutes": 124,
-      "genres": [
-        "Drammatico"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-14": {
-          "the-space": [
-            {
-              "time": "17:20",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23042"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "dio-ride",
-      "title": "Dio ride",
-      "poster": "https://multicinema.it/img-uploads/dioride_loc_piccola.jpg",
-      "durationMinutes": 114,
-      "genres": [
-        "Drammatico"
-      ],
-      "synopsis": "Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia contagiosa. Il suo messaggio si diffonde di villaggio in villaggio, conquistando il cuore di migliaia di persone. Un clamore che porta il Papa ad affidare il caso al cardinale Maculani, il più autorevole inquisitore del suo tempo.",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-14": {
-          "arca": [
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6809?titolo=Dio-ride"
-            },
-            {
-              "time": "20:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6809?titolo=Dio-ride"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6809?titolo=Dio-ride"
-            },
-            {
-              "time": "20:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6809?titolo=Dio-ride"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "il-grande-giaffa",
-      "title": "Il grande Giaffa",
-      "poster": "https://multicinema.it/img-uploads/ilgrandegiaffa_loc_piccola.jpg",
-      "durationMinutes": 96,
-      "genres": [
-        "Drammatico"
-      ],
-      "synopsis": "Giacomo Falta è un oscuro redattore di un quotidiano di provincia di proprietà del suocero. Non conta praticamente nulla per nessuno. Finché un giorno arriva in città il Grande Giason, un motivatore da palcoscenico, il cui spettacolo ha un grande successo.",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-14": {
-          "arca": [
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6892?titolo=Il-grande-Giaffa"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6892?titolo=Il-grande-Giaffa"
-            }
-          ]
-        },
-        "2026-12-16": {
-          "arca": [
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6892?titolo=Il-grande-Giaffa"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "il-mio-nemico-immaginario",
-      "title": "Il Mio Nemico Immaginario",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68440.jpg",
-      "durationMinutes": 91,
-      "genres": [
-        "Drammatico",
-        "Commedia"
-      ],
-      "synopsis": "Emma adora gli unicorni, le astronavi e gli alberi di Natale. Vive con la sua stravagante famiglia: la madre Sara, appassionata di gastronomia molecolare, la nonna Loredana e il padre Leonardo, insegnante di scienze preoccupato per il mondo fantastico in cui vive Emma.",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-14": {
-          "the-space": [
-            {
-              "time": "16:10",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22990"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22990"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "the-space": [
-            {
-              "time": "16:15",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004046/69399"
-            },
-            {
-              "time": "18:45",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004046/69400"
-            },
-            {
-              "time": "20:45",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004046/69406"
-            }
-          ]
-        },
-        "2026-12-16": {
-          "the-space": [
-            {
-              "time": "14:45",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004046/69398"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "se-domani-non-torno",
-      "title": "Se Domani Non Torno",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68243.jpg",
-      "durationMinutes": 106,
-      "genres": [
-        "Drammatico",
-        "Biografico",
-        "Biografia"
-      ],
-      "synopsis": "Se domani non torno è il film tratto dalla storia di Giulia Cecchettin. Una famiglia come tante, che potrebbe essere la nostra. Gino Cecchettin e i suoi figli: il più piccolo Davide al liceo, la grande Elena che è all’estero a studiare e Giulia che sta per laurearsi. Ma l’11 novembre 2023 Giulia scompare e niente è più come prima. Inizia un incubo che non cr",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-14": {
-          "the-space": [
-            {
-              "time": "17:05",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22189"
-            },
-            {
-              "time": "19:05",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22189"
-            },
-            {
-              "time": "21:55",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22189"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "the-space": [
-            {
-              "time": "16:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69390"
-            },
-            {
-              "time": "18:55",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69386"
-            },
-            {
-              "time": "21:15",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003580/69401"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "shrek",
-      "title": "Shrek",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/1056.jpg",
-      "durationMinutes": 90,
-      "genres": [
-        "Animazione",
-        "Avventura",
-        "Commedia"
-      ],
-      "synopsis": "Shrek è un orco che vuole tornare in possesso della sua palude, occupata dai personaggi delle fiabe. Per riuscirci, Shrek e il suo amico Ciuchino devono liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-14": {
-          "uci-megalo": [
-            {
-              "time": "17:20",
-              "format": "2D",
-              "price": "7,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=4219"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "uci-megalo": [
-            {
-              "time": "16:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/shrek/acquista/5664/3130/46959"
-            }
-          ]
-        },
-        "2026-12-16": {
-          "uci-megalo": [
-            {
-              "time": "14:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/shrek/acquista/5664/3130/46969"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "spider-man-brand-new-day",
-      "title": "Spider-Man: Brand New Day",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/66984.jpg",
-      "durationMinutes": 145,
-      "genres": [
-        "Azione",
-        "Avventura",
-        "Fantasy"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-14": {
-          "uci-megalo": [
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22013"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "avengers-doomsday",
-      "title": "Avengers: Doomsday",
-      "poster": "https://multicinema.it/img-uploads/avengersdoomsday_loc_piccola.jpg",
-      "durationMinutes": 170,
-      "genres": [
-        "Azione",
-        "Fantascienza"
-      ],
-      "synopsis": "Il multiverso è ormai sull'orlo del collasso. Eroi provenienti da tre universi differenti hanno deciso di unire le loro forze. Gli Avengers, i Wakandiani, i Fantastici Quattro e gli X-Men dovranno affrontare la minaccia incarnata dal misterioso Doctor Doom e dai suoi alleati.",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "arca",
-          "type": "evento",
-          "badge": "Infinity Vision",
-          "validity": "Mer 16 Dic",
-          "dates": [
-            "2026-12-16"
-          ],
-          "description": "Avengers: Doomsday - Infinity Vision",
-          "url": "https://multicinema.it/Eventi?cinema=arca"
-        },
-        {
-          "cinemaId": "uci-megalo",
-          "type": "promo",
-          "badge": "Poster esclusivo in omaggio",
-          "validity": "Promozione valida solo online per gli spettacoli fino al 20 dicembre",
-          "dates": [
-            "2026-12-15",
-            "2026-12-16",
-            "2026-12-17",
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20"
-          ],
-          "description": "Avengers: Doomsday: acquista online e ricevi il poster esclusivo — Acquista online il biglietto e ricevi in regalo un gadget ispirato al film.",
-          "url": "https://ucicinemas.it/promozioni/offerte/avengers-doomsday-acquista-online-e-ricevi-il-poster-esclusivo"
-        },
-        {
-          "cinemaId": "uci-megalo",
-          "type": "promo",
-          "badge": "Menù e gadget da collezione",
-          "validity": "Disponibili dal 15 dicembre fino a esaurimento scorte",
-          "dates": [
-            "2026-12-15",
-            "2026-12-16",
-            "2026-12-17",
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20"
-          ],
-          "description": "Preparati a Doomsday con gli imperdibili menù da collezione — Scopri i menù da collezione di Avengers: Doomsday, tra cup e popcorn bucket esclusivi dedicati al film.",
-          "url": "https://ucicinemas.it/promozioni/offerte/preparati-a-doomsday-con-gli-imperdibili-menu-da-collezione"
-        },
-        {
-          "cinemaId": "the-space",
-          "type": "evento",
-          "badge": "Anteprima Mezzanotte",
-          "validity": "Mer 16 Dic 00:05, Mer 16 Dic 00:10, Mer 16 Dic 00:15, Mer 16 Dic 00:20, Mer 16 Dic 00:25",
-          "dates": [
-            "2026-12-16"
-          ],
-          "description": "Avengers: Doomsday — Proiezione speciale dopo la mezzanotte",
-          "url": "https://www.thespacecinema.it/film/avengers-doomsday"
-        }
-      ],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "arca": [
-            {
-              "time": "00:05",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
-            },
-            {
-              "time": "00:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
-            },
-            {
-              "time": "16:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
-            },
-            {
-              "time": "17:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
-            },
-            {
-              "time": "17:40",
-              "format": "3D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6890?titolo=Avengers--Doomsday-3D"
-            },
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
-            },
-            {
-              "time": "18:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
-            },
-            {
-              "time": "19:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
-            },
-            {
-              "time": "20:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
-            },
-            {
-              "time": "21:10",
-              "format": "3D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6890?titolo=Avengers--Doomsday-3D"
-            },
-            {
-              "time": "21:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
-            },
-            {
-              "time": "23:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
-            },
-            {
-              "time": "23:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "09:40",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44336"
-            },
-            {
-              "time": "10:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44347"
-            },
-            {
-              "time": "12:20",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44340"
-            },
-            {
-              "time": "13:30",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44337"
-            },
-            {
-              "time": "14:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44348"
-            },
-            {
-              "time": "15:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44352"
-            },
-            {
-              "time": "16:10",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44341"
-            },
-            {
-              "time": "17:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44338"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/46529"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44349"
-            },
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44353"
-            },
-            {
-              "time": "20:00",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44342"
-            },
-            {
-              "time": "21:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44339"
-            },
-            {
-              "time": "21:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/46530"
-            },
-            {
-              "time": "22:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44350"
-            },
-            {
-              "time": "23:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44354"
-            },
-            {
-              "time": "23:50",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44343"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "00:05",
-              "format": "2D",
-              "tags": [
-                "Mezzanotte"
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66709"
-            },
-            {
-              "time": "00:10",
-              "format": "2D",
-              "tags": [
-                "Mezzanotte"
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66712"
-            },
-            {
-              "time": "00:15",
-              "format": "2D",
-              "tags": [
-                "Mezzanotte"
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66707"
-            },
-            {
-              "time": "00:20",
-              "format": "2D",
-              "tags": [
-                "Mezzanotte"
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66708"
-            },
-            {
-              "time": "00:25",
-              "format": "2D",
-              "tags": [
-                "Mezzanotte"
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66716"
-            },
-            {
-              "time": "14:10",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67052"
-            },
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66717"
-            },
-            {
-              "time": "15:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67057"
-            },
-            {
-              "time": "15:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66720"
-            },
-            {
-              "time": "16:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69408"
-            },
-            {
-              "time": "16:20",
-              "format": "2D",
-              "tags": [
-                "3D"
-              ],
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66713"
-            },
-            {
-              "time": "16:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67054"
-            },
-            {
-              "time": "17:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66710"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67051"
-            },
-            {
-              "time": "18:10",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69412"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66718"
-            },
-            {
-              "time": "18:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67056"
-            },
-            {
-              "time": "19:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66721"
-            },
-            {
-              "time": "19:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69409"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66714"
-            },
-            {
-              "time": "20:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67053"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66711"
-            },
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67050"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66719"
-            },
-            {
-              "time": "22:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67055"
-            },
-            {
-              "time": "22:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66722"
-            }
-          ]
-        },
-        "2026-12-15": {
-          "uci-megalo": [
-            {
-              "time": "00:01",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44329"
-            },
-            {
-              "time": "00:05",
-              "format": "2DENGsottotitoli ITA",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2952/44331"
-            },
-            {
-              "time": "00:10",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44330"
-            },
-            {
-              "time": "00:15",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44332"
-            },
-            {
-              "time": "00:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44333"
-            },
-            {
-              "time": "00:25",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44334"
-            },
-            {
-              "time": "00:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44335"
-            }
-          ]
-        },
-        "2026-12-17": {
-          "uci-megalo": [
-            {
-              "time": "09:40",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44356"
-            },
-            {
-              "time": "10:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44323"
-            },
-            {
-              "time": "12:20",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44372"
-            },
-            {
-              "time": "13:30",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44357"
-            },
-            {
-              "time": "14:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44344"
-            },
-            {
-              "time": "15:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44400"
-            },
-            {
-              "time": "16:10",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44373"
-            },
-            {
-              "time": "17:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44358"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44345"
-            },
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44401"
-            },
-            {
-              "time": "20:00",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44374"
-            },
-            {
-              "time": "21:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44359"
-            },
-            {
-              "time": "22:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44346"
-            },
-            {
-              "time": "23:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44402"
-            },
-            {
-              "time": "23:50",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44375"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "14:10",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67058"
-            },
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66793"
-            },
-            {
-              "time": "15:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66739"
-            },
-            {
-              "time": "16:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69442"
-            },
-            {
-              "time": "16:20",
-              "format": "2D",
-              "tags": [
-                "3D"
-              ],
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66772"
-            },
-            {
-              "time": "17:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69436"
-            },
-            {
-              "time": "17:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66756"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67060"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66794"
-            },
-            {
-              "time": "19:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66740"
-            },
-            {
-              "time": "19:25",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69443"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66773"
-            },
-            {
-              "time": "20:35",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69437"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66757"
-            },
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67059"
-            },
-            {
-              "time": "21:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69447"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66795"
-            },
-            {
-              "time": "22:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66741"
-            },
-            {
-              "time": "22:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69444"
-            }
-          ]
-        },
-        "2026-12-18": {
-          "uci-megalo": [
-            {
-              "time": "09:40",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44360"
-            },
-            {
-              "time": "10:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44388"
-            },
-            {
-              "time": "12:20",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44376"
-            },
-            {
-              "time": "13:30",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44361"
-            },
-            {
-              "time": "14:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44389"
-            },
-            {
-              "time": "15:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44404"
-            },
-            {
-              "time": "16:10",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44377"
-            },
-            {
-              "time": "17:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44362"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44390"
-            },
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44405"
-            },
-            {
-              "time": "20:00",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44378"
-            },
-            {
-              "time": "21:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44363"
-            },
-            {
-              "time": "22:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44391"
-            },
-            {
-              "time": "23:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44406"
-            },
-            {
-              "time": "23:50",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44379"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "14:10",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67061"
-            },
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66790"
-            },
-            {
-              "time": "15:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66736"
-            },
-            {
-              "time": "16:20",
-              "format": "2D",
-              "tags": [
-                "3D"
-              ],
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66770"
-            },
-            {
-              "time": "17:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66754"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67063"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66791"
-            },
-            {
-              "time": "19:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66737"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66771"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66755"
-            },
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67062"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66792"
-            },
-            {
-              "time": "22:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66738"
-            }
-          ]
-        },
-        "2026-12-19": {
-          "uci-megalo": [
-            {
-              "time": "09:40",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44364"
-            },
-            {
-              "time": "10:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44392"
-            },
-            {
-              "time": "12:20",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44380"
-            },
-            {
-              "time": "13:30",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44365"
-            },
-            {
-              "time": "14:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44393"
-            },
-            {
-              "time": "15:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44408"
-            },
-            {
-              "time": "16:10",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44381"
-            },
-            {
-              "time": "17:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44366"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44394"
-            },
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44409"
-            },
-            {
-              "time": "20:00",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44382"
-            },
-            {
-              "time": "21:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44367"
-            },
-            {
-              "time": "22:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44395"
-            },
-            {
-              "time": "23:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44410"
-            },
-            {
-              "time": "23:50",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44383"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "14:10",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67064"
-            },
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66787"
-            },
-            {
-              "time": "15:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66733"
-            },
-            {
-              "time": "16:20",
-              "format": "2D",
-              "tags": [
-                "3D"
-              ],
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66768"
-            },
-            {
-              "time": "17:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66752"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67066"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66788"
-            },
-            {
-              "time": "19:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66734"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66769"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66753"
-            },
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67065"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66789"
-            },
-            {
-              "time": "22:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66735"
-            }
-          ]
-        },
-        "2026-12-20": {
-          "uci-megalo": [
-            {
-              "time": "09:40",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44368"
-            },
-            {
-              "time": "10:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44396"
-            },
-            {
-              "time": "12:20",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44384"
-            },
-            {
-              "time": "13:30",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44369"
-            },
-            {
-              "time": "14:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44397"
-            },
-            {
-              "time": "15:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44412"
-            },
-            {
-              "time": "16:10",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44385"
-            },
-            {
-              "time": "17:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44370"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44398"
-            },
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44413"
-            },
-            {
-              "time": "20:00",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44386"
-            },
-            {
-              "time": "21:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44371"
-            },
-            {
-              "time": "22:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44399"
-            },
-            {
-              "time": "23:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44414"
-            },
-            {
-              "time": "23:50",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44387"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66783"
-            },
-            {
-              "time": "11:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66729"
-            },
-            {
-              "time": "12:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66765"
-            },
-            {
-              "time": "13:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66749"
-            },
-            {
-              "time": "14:10",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67067"
-            },
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66784"
-            },
-            {
-              "time": "15:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66730"
-            },
-            {
-              "time": "16:20",
-              "format": "2D",
-              "tags": [
-                "3D"
-              ],
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66766"
-            },
-            {
-              "time": "17:20",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66750"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67069"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66785"
-            },
-            {
-              "time": "19:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66731"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66767"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66751"
-            },
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67068"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66786"
-            }
-          ]
         }
       }
     },
@@ -3005,7 +881,7 @@
       "id": "dune-parte-tre",
       "title": "Dune - Parte tre",
       "poster": "https://multicinema.it/img-uploads/dunepartetredef_loc_piccola.jpg",
-      "durationMinutes": 140,
+      "durationMinutes": 149,
       "genres": [
         "Azione",
         "Avventura",
@@ -3098,40 +974,6 @@
               "time": "21:10",
               "format": "2D",
               "bookingUrl": "https://multicinema.it/Film/Scheda/6790?titolo=Anteprima--Dune---Parte-tre"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "20:30",
-              "format": "ISENSE",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2857/43684"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "Da 20,00 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/46226"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "20:30",
-              "format": "2D",
-              "tags": [
-                "ANTEPRIMA"
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/65995"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "tags": [
-                "MARATONA"
-              ],
-              "price": "10,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/68682"
             }
           ]
         },
@@ -3615,6 +1457,1744 @@
       }
     },
     {
+      "id": "behemoth-una-vita-da-ricomporre",
+      "title": "Behemoth! Una Vita. Da Ricomporre",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69122.jpg",
+      "durationMinutes": 124,
+      "genres": [
+        "Drammatico"
+      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-15": {
+          "the-space": [
+            {
+              "time": "17:20",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23042"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "detective-conan-l-angelo-ribelle-dell-autostrada",
+      "title": "Detective Conan - L'angelo ribelle dell'autostrada",
+      "poster": "https://multicinema.it/img-uploads/detectiveconanangelo_loc_piccola.jpg",
+      "durationMinutes": null,
+      "genres": [
+        "Animazione"
+      ],
+      "synopsis": "Sulle tortuose strade montane di Hakone si verifica un incidente terrificante: una motocicletta finisce contro il bordo della carreggiata e il casco del conducente, con ancora la testa al suo interno, rotola sull'asfalto. Ma, incredibilmente, la moto continua la sua corsa senza controllo.",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-15": {
+          "arca": [
+            {
+              "time": "17:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6880?titolo=Detective-Conan---L%27angelo-ribelle-dell%27autostrada"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dio-ride",
+      "title": "Dio ride",
+      "poster": "https://multicinema.it/img-uploads/dioride_loc_piccola.jpg",
+      "durationMinutes": 114,
+      "genres": [
+        "Drammatico"
+      ],
+      "synopsis": "Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia contagiosa. Il suo messaggio si diffonde di villaggio in villaggio, conquistando il cuore di migliaia di persone. Un clamore che porta il Papa ad affidare il caso al cardinale Maculani, il più autorevole inquisitore del suo tempo.",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-15": {
+          "arca": [
+            {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6809?titolo=Dio-ride"
+            },
+            {
+              "time": "20:10",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6809?titolo=Dio-ride"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "il-grande-giaffa",
+      "title": "Il grande Giaffa",
+      "poster": "https://multicinema.it/img-uploads/ilgrandegiaffa_loc_piccola.jpg",
+      "durationMinutes": 96,
+      "genres": [
+        "Drammatico"
+      ],
+      "synopsis": "Giacomo Falta è un oscuro redattore di un quotidiano di provincia di proprietà del suocero. Non conta praticamente nulla per nessuno. Finché un giorno arriva in città il Grande Giason, un motivatore da palcoscenico, il cui spettacolo ha un grande successo.",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-15": {
+          "arca": [
+            {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6892?titolo=Il-grande-Giaffa"
+            }
+          ]
+        },
+        "2026-12-16": {
+          "arca": [
+            {
+              "time": "16:10",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6892?titolo=Il-grande-Giaffa"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "il-mio-nemico-immaginario",
+      "title": "Il Mio Nemico Immaginario",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68440.jpg",
+      "durationMinutes": 91,
+      "genres": [
+        "Drammatico",
+        "Commedia"
+      ],
+      "synopsis": "Emma adora gli unicorni, le astronavi e gli alberi di Natale. Vive con la sua stravagante famiglia: la madre Sara, appassionata di gastronomia molecolare, la nonna Loredana e il padre Leonardo, insegnante di scienze preoccupato per il mondo fantastico in cui vive Emma.",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-15": {
+          "the-space": [
+            {
+              "time": "16:10",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22990"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22990"
+            }
+          ]
+        },
+        "2026-12-16": {
+          "the-space": [
+            {
+              "time": "14:45",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004046/69398"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "se-domani-non-torno",
+      "title": "Se Domani Non Torno",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68243.jpg",
+      "durationMinutes": null,
+      "genres": [
+        "Drammatico",
+        "Biografico"
+      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-15": {
+          "the-space": [
+            {
+              "time": "17:05",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22189"
+            },
+            {
+              "time": "19:05",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22189"
+            },
+            {
+              "time": "21:55",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22189"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shrek",
+      "title": "Shrek",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/1056.jpg",
+      "durationMinutes": 90,
+      "genres": [
+        "Animazione",
+        "Avventura",
+        "Commedia"
+      ],
+      "synopsis": "Shrek è un orco che vuole tornare in possesso della sua palude, occupata dai personaggi delle fiabe. Per riuscirci, Shrek e il suo amico Ciuchino devono liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-15": {
+          "uci-megalo": [
+            {
+              "time": "17:20",
+              "format": "2D",
+              "price": "7,70€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=4219"
+            }
+          ]
+        },
+        "2026-12-16": {
+          "uci-megalo": [
+            {
+              "time": "14:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/shrek/acquista/5664/3130/46969"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "spider-man-brand-new-day",
+      "title": "Spider-Man: Brand New Day",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/66984.jpg",
+      "durationMinutes": 145,
+      "genres": [
+        "Azione",
+        "Avventura",
+        "Fantasy"
+      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-15": {
+          "uci-megalo": [
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22013"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "spiderman-brand-new-brand-new-day",
+      "title": "Spiderman: (brand new) Brand new day",
+      "poster": "https://multicinema.it/img-uploads/spidermanbrandnewnuovo_loc_media.jpg",
+      "durationMinutes": 144,
+      "genres": [
+        "Azione"
+      ],
+      "synopsis": "Sono passati quattro anni e Peter vive in completa solitudine. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città, ma la pressione a cui è sottoposto scatena una sorprendente evoluzione fisica.",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-15": {
+          "arca": [
+            {
+              "time": "17:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6888?titolo=Spiderman--%28brand-new%29-Brand-new-day"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "avengers-doomsday",
+      "title": "Avengers: Doomsday",
+      "poster": "https://multicinema.it/img-uploads/avengersdoomsday_loc_piccola.jpg",
+      "durationMinutes": 151,
+      "genres": [
+        "Azione",
+        "Fantascienza"
+      ],
+      "synopsis": "Il multiverso è ormai sull'orlo del collasso. Eroi provenienti da tre universi differenti hanno deciso di unire le loro forze. Gli Avengers, i Wakandiani, i Fantastici Quattro e gli X-Men dovranno affrontare la minaccia incarnata dal misterioso Doctor Doom e dai suoi alleati.",
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "arca",
+          "type": "evento",
+          "badge": "Infinity Vision",
+          "validity": "Mer 16 Dic, Gio 17 Dic, Ven 18 Dic, Sab 19 Dic, Dom 20 Dic",
+          "dates": [
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ],
+          "description": "Avengers: Doomsday - Infinity Vision",
+          "url": "https://multicinema.it/Eventi?cinema=arca"
+        },
+        {
+          "cinemaId": "uci-megalo",
+          "type": "promo",
+          "badge": "Poster esclusivo in omaggio",
+          "validity": "Promozione valida solo online per gli spettacoli fino al 20 dicembre",
+          "dates": [
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ],
+          "description": "Avengers: Doomsday: acquista online e ricevi il poster esclusivo — Acquista online il biglietto e ricevi in regalo un gadget ispirato al film.",
+          "url": "https://ucicinemas.it/promozioni/offerte/avengers-doomsday-acquista-online-e-ricevi-il-poster-esclusivo"
+        },
+        {
+          "cinemaId": "uci-megalo",
+          "type": "promo",
+          "badge": "Menù e gadget da collezione",
+          "validity": "Disponibili dal 15 dicembre fino a esaurimento scorte",
+          "dates": [
+            "2026-12-15",
+            "2026-12-16",
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19",
+            "2026-12-20"
+          ],
+          "description": "Preparati a Doomsday con gli imperdibili menù da collezione — Scopri i menù da collezione di Avengers: Doomsday, tra cup e popcorn bucket esclusivi dedicati al film.",
+          "url": "https://ucicinemas.it/promozioni/offerte/preparati-a-doomsday-con-gli-imperdibili-menu-da-collezione"
+        },
+        {
+          "cinemaId": "the-space",
+          "type": "evento",
+          "badge": "Anteprima Mezzanotte",
+          "validity": "Mer 16 Dic 00:05, Mer 16 Dic 00:10, Mer 16 Dic 00:15, Mer 16 Dic 00:20, Mer 16 Dic 00:25",
+          "dates": [
+            "2026-12-16"
+          ],
+          "description": "Avengers: Doomsday — Proiezione speciale dopo la mezzanotte",
+          "url": "https://www.thespacecinema.it/film/avengers-doomsday"
+        }
+      ],
+      "showtimesByDate": {
+        "2026-12-16": {
+          "arca": [
+            {
+              "time": "00:05",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "00:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "16:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "17:40",
+              "format": "3D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6890?titolo=Avengers--Doomsday-3D"
+            },
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "18:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
+            },
+            {
+              "time": "19:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
+            },
+            {
+              "time": "20:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
+            },
+            {
+              "time": "20:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
+            },
+            {
+              "time": "21:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "21:10",
+              "format": "3D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6890?titolo=Avengers--Doomsday-3D"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
+            },
+            {
+              "time": "22:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
+            },
+            {
+              "time": "23:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
+            },
+            {
+              "time": "23:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "09:40",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44336"
+            },
+            {
+              "time": "10:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44347"
+            },
+            {
+              "time": "12:20",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44340"
+            },
+            {
+              "time": "13:30",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44337"
+            },
+            {
+              "time": "14:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44348"
+            },
+            {
+              "time": "15:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44352"
+            },
+            {
+              "time": "16:10",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44341"
+            },
+            {
+              "time": "17:20",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44338"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/46529"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44349"
+            },
+            {
+              "time": "19:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44353"
+            },
+            {
+              "time": "20:00",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44342"
+            },
+            {
+              "time": "21:20",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44339"
+            },
+            {
+              "time": "21:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/46530"
+            },
+            {
+              "time": "22:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44350"
+            },
+            {
+              "time": "23:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44354"
+            },
+            {
+              "time": "23:50",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44343"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "00:05",
+              "format": "2D",
+              "tags": [
+                "Mezzanotte"
+              ],
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66709"
+            },
+            {
+              "time": "00:10",
+              "format": "2D",
+              "tags": [
+                "Mezzanotte"
+              ],
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66712"
+            },
+            {
+              "time": "00:15",
+              "format": "2D",
+              "tags": [
+                "Mezzanotte"
+              ],
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66707"
+            },
+            {
+              "time": "00:20",
+              "format": "2D",
+              "tags": [
+                "Mezzanotte"
+              ],
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66708"
+            },
+            {
+              "time": "00:25",
+              "format": "2D",
+              "tags": [
+                "Mezzanotte"
+              ],
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66716"
+            },
+            {
+              "time": "14:10",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67052"
+            },
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66717"
+            },
+            {
+              "time": "15:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67057"
+            },
+            {
+              "time": "15:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66720"
+            },
+            {
+              "time": "16:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69408"
+            },
+            {
+              "time": "16:20",
+              "format": "2D",
+              "tags": [
+                "3D"
+              ],
+              "price": "8,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66713"
+            },
+            {
+              "time": "16:50",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67054"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66710"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67051"
+            },
+            {
+              "time": "18:10",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69412"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "tags": [
+                "V.O."
+              ],
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66718"
+            },
+            {
+              "time": "18:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67056"
+            },
+            {
+              "time": "19:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66721"
+            },
+            {
+              "time": "19:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69409"
+            },
+            {
+              "time": "20:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66714"
+            },
+            {
+              "time": "20:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67053"
+            },
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66711"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67050"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66719"
+            },
+            {
+              "time": "22:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67055"
+            },
+            {
+              "time": "22:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66722"
+            }
+          ]
+        },
+        "2026-12-17": {
+          "arca": [
+            {
+              "time": "00:05",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "00:20",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "16:30",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "18:00",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "20:50",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "21:00",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "09:40",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44356"
+            },
+            {
+              "time": "10:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44323"
+            },
+            {
+              "time": "12:20",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44372"
+            },
+            {
+              "time": "13:30",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44357"
+            },
+            {
+              "time": "14:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44344"
+            },
+            {
+              "time": "15:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44400"
+            },
+            {
+              "time": "16:10",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44373"
+            },
+            {
+              "time": "17:20",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44358"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44345"
+            },
+            {
+              "time": "19:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44401"
+            },
+            {
+              "time": "20:00",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44374"
+            },
+            {
+              "time": "21:20",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44359"
+            },
+            {
+              "time": "22:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44346"
+            },
+            {
+              "time": "23:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44402"
+            },
+            {
+              "time": "23:50",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44375"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "14:10",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67058"
+            },
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66793"
+            },
+            {
+              "time": "15:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66739"
+            },
+            {
+              "time": "16:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69442"
+            },
+            {
+              "time": "16:20",
+              "format": "2D",
+              "tags": [
+                "3D"
+              ],
+              "price": "8,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66772"
+            },
+            {
+              "time": "17:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69436"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66756"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67060"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "tags": [
+                "V.O."
+              ],
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66794"
+            },
+            {
+              "time": "19:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66740"
+            },
+            {
+              "time": "19:25",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69443"
+            },
+            {
+              "time": "20:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66773"
+            },
+            {
+              "time": "20:35",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69437"
+            },
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66757"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67059"
+            },
+            {
+              "time": "21:50",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69447"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66795"
+            },
+            {
+              "time": "22:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66741"
+            },
+            {
+              "time": "22:50",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69444"
+            }
+          ]
+        },
+        "2026-12-18": {
+          "arca": [
+            {
+              "time": "00:05",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "00:20",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "16:30",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "18:00",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "20:50",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "21:00",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "09:40",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44360"
+            },
+            {
+              "time": "10:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44388"
+            },
+            {
+              "time": "12:20",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44376"
+            },
+            {
+              "time": "13:30",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44361"
+            },
+            {
+              "time": "14:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44389"
+            },
+            {
+              "time": "15:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44404"
+            },
+            {
+              "time": "16:10",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44377"
+            },
+            {
+              "time": "17:20",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44362"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44390"
+            },
+            {
+              "time": "19:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44405"
+            },
+            {
+              "time": "20:00",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44378"
+            },
+            {
+              "time": "21:20",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44363"
+            },
+            {
+              "time": "22:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44391"
+            },
+            {
+              "time": "23:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44406"
+            },
+            {
+              "time": "23:50",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44379"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "14:10",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67061"
+            },
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66790"
+            },
+            {
+              "time": "15:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66736"
+            },
+            {
+              "time": "16:20",
+              "format": "2D",
+              "tags": [
+                "3D"
+              ],
+              "price": "8,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66770"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66754"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67063"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "tags": [
+                "V.O."
+              ],
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66791"
+            },
+            {
+              "time": "19:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66737"
+            },
+            {
+              "time": "20:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66771"
+            },
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66755"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67062"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66792"
+            },
+            {
+              "time": "22:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66738"
+            }
+          ]
+        },
+        "2026-12-19": {
+          "arca": [
+            {
+              "time": "00:05",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "00:20",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "15:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "16:30",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "18:00",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "20:50",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "21:00",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "09:40",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44364"
+            },
+            {
+              "time": "10:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44392"
+            },
+            {
+              "time": "12:20",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44380"
+            },
+            {
+              "time": "13:30",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44365"
+            },
+            {
+              "time": "14:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44393"
+            },
+            {
+              "time": "15:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44408"
+            },
+            {
+              "time": "16:10",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44381"
+            },
+            {
+              "time": "17:20",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44366"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44394"
+            },
+            {
+              "time": "19:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44409"
+            },
+            {
+              "time": "20:00",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44382"
+            },
+            {
+              "time": "21:20",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44367"
+            },
+            {
+              "time": "22:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44395"
+            },
+            {
+              "time": "23:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44410"
+            },
+            {
+              "time": "23:50",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44383"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "14:10",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67064"
+            },
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66787"
+            },
+            {
+              "time": "15:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66733"
+            },
+            {
+              "time": "16:20",
+              "format": "2D",
+              "tags": [
+                "3D"
+              ],
+              "price": "8,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66768"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66752"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67066"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "tags": [
+                "V.O."
+              ],
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66788"
+            },
+            {
+              "time": "19:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66734"
+            },
+            {
+              "time": "20:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66769"
+            },
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66753"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67065"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66789"
+            },
+            {
+              "time": "22:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66735"
+            }
+          ]
+        },
+        "2026-12-20": {
+          "arca": [
+            {
+              "time": "00:05",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "00:20",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "15:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "16:30",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "18:00",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "20:50",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "21:00",
+              "format": "Infinity Vision",
+              "tags": [
+                "Infinity Vision"
+              ],
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "09:40",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44368"
+            },
+            {
+              "time": "10:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44396"
+            },
+            {
+              "time": "12:20",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44384"
+            },
+            {
+              "time": "13:30",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44369"
+            },
+            {
+              "time": "14:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44397"
+            },
+            {
+              "time": "15:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44412"
+            },
+            {
+              "time": "16:10",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44385"
+            },
+            {
+              "time": "17:20",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44370"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44398"
+            },
+            {
+              "time": "19:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44413"
+            },
+            {
+              "time": "20:00",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44386"
+            },
+            {
+              "time": "21:20",
+              "format": "ISENSE - INFINITY VISION",
+              "price": "Da 9,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44371"
+            },
+            {
+              "time": "22:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44399"
+            },
+            {
+              "time": "23:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44414"
+            },
+            {
+              "time": "23:50",
+              "format": "2D - INFINITY VISION",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44387"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66783"
+            },
+            {
+              "time": "11:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66729"
+            },
+            {
+              "time": "12:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66765"
+            },
+            {
+              "time": "13:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66749"
+            },
+            {
+              "time": "14:10",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67067"
+            },
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66784"
+            },
+            {
+              "time": "15:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66730"
+            },
+            {
+              "time": "16:20",
+              "format": "2D",
+              "tags": [
+                "3D"
+              ],
+              "price": "8,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66766"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66750"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67069"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "tags": [
+                "V.O."
+              ],
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66785"
+            },
+            {
+              "time": "19:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66731"
+            },
+            {
+              "time": "20:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66767"
+            },
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66751"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67068"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66786"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "nella-gioia-e-nel-dolore",
       "title": "Nella gioia e nel dolore",
       "poster": "https://multicinema.it/img-uploads/cenanellagioiaeneldolore_loc_piccola.jpg",
@@ -3738,53 +3318,6 @@
               "format": "2D",
               "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69373"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "detective-conan-l-angelo-ribelle-dell-autostrada",
-      "title": "Detective Conan - L'angelo ribelle dell'autostrada",
-      "poster": "https://multicinema.it/img-uploads/detectiveconanangelo_loc_piccola.jpg",
-      "durationMinutes": null,
-      "genres": [
-        "Animazione"
-      ],
-      "synopsis": "Sulle tortuose strade montane di Hakone si verifica un incidente terrificante: una motocicletta finisce contro il bordo della carreggiata e il casco del conducente, con ancora la testa al suo interno, rotola sull'asfalto. Ma, incredibilmente, la moto continua la sua corsa senza controllo.",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6880?titolo=Detective-Conan---L%27angelo-ribelle-dell%27autostrada"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "un-tranquillo-funerale-di-famiglia",
-      "title": "Un tranquillo funerale di famiglia",
-      "poster": "https://storage.googleapis.com/uci-infrastructure-bucket/Common/Movies/Posters/tt1tP2weaqtDH16mAfwerDUTfOvrJc4cEKipoTIj_resized_at_20261015121802.jpg",
-      "durationMinutes": 98,
-      "genres": [
-        "Commedia"
-      ],
-      "synopsis": "Nel giorno del funerale del patriarca della famiglia Mancuso, i due figli Daria e Riccardo si ritrovano a fare i conti con rancori mai sopiti e segreti inconfessati. Quella che dovrebbe essere una solenne cerimonia di commiato si trasforma presto in un imprevedibile susseguirsi di rivelazioni inattese ed equivoci grotteschi, destinati a far emergere tutte le",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-15": {
-          "uci-megalo": [
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "Da 3,50 €",
-              "bookingUrl": "https://ucicinemas.it/movies/un-tranquillo-funerale-di-famiglia/acquista/5664/3020/46968"
             }
           ]
         }
