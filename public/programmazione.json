@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:31:26.111Z",
+  "generatedAt": "2026-12-15T07:36:53.630Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -82,15 +82,15 @@
           ],
           "uci-megalo": [
             {
-              "time": "22:40",
+              "time": "22:10",
               "format": "2D",
-              "price": "7,70€",
+              "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23033"
             }
           ],
           "the-space": [
             {
-              "time": "16:20",
+              "time": "18:25",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23033"
@@ -128,7 +128,7 @@
           ],
           "uci-megalo": [
             {
-              "time": "22:30",
+              "time": "22:10",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22219"
@@ -136,13 +136,13 @@
           ],
           "the-space": [
             {
-              "time": "19:20",
+              "time": "16:40",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22219"
             },
             {
-              "time": "22:20",
+              "time": "23:15",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22219"
@@ -190,13 +190,7 @@
           ],
           "uci-megalo": [
             {
-              "time": "17:40",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22941"
-            },
-            {
-              "time": "19:00",
+              "time": "16:20",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22941"
@@ -204,19 +198,19 @@
           ],
           "the-space": [
             {
-              "time": "16:00",
+              "time": "17:10",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22941"
             },
             {
-              "time": "18:25",
+              "time": "20:55",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22941"
             },
             {
-              "time": "21:10",
+              "time": "22:55",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22941"
@@ -264,15 +258,15 @@
           ],
           "uci-megalo": [
             {
-              "time": "19:30",
+              "time": "19:20",
               "format": "2D",
-              "price": "7,70€",
+              "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23000"
             }
           ],
           "the-space": [
             {
-              "time": "19:30",
+              "time": "16:35",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23000"
@@ -388,27 +382,27 @@
           ],
           "uci-megalo": [
             {
-              "time": "16:20",
+              "time": "21:30",
               "format": "2D",
-              "price": "7,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22780"
-            },
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "9,70€",
+              "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22780"
             }
           ],
           "the-space": [
             {
-              "time": "18:05",
+              "time": "17:30",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22780"
             },
             {
-              "time": "21:45",
+              "time": "20:05",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22780"
+            },
+            {
+              "time": "22:05",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22780"
@@ -458,37 +452,31 @@
             {
               "time": "16:50",
               "format": "2D",
-              "price": "7,70€",
+              "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22389"
             },
             {
-              "time": "22:00",
+              "time": "19:00",
               "format": "2D",
-              "price": "7,70€",
+              "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22389"
             }
           ],
           "the-space": [
             {
-              "time": "16:30",
+              "time": "17:50",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22389"
             },
             {
-              "time": "18:50",
+              "time": "19:30",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22389"
             },
             {
-              "time": "20:55",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22389"
-            },
-            {
-              "time": "22:40",
+              "time": "21:50",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22389"
@@ -534,40 +522,6 @@
       }
     },
     {
-      "id": "dune-parte-due",
-      "title": "Dune - Parte Due",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/61473.jpg",
-      "durationMinutes": 166,
-      "genres": [
-        "Fantascienza",
-        "Avventura",
-        "Drammatico"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-15": {
-          "uci-megalo": [
-            {
-              "time": "17:50",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=16839"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=16839"
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "hexe-il-regno-delle-streghe",
       "title": "Hexe - Il regno delle streghe",
       "poster": "https://multicinema.it/img-uploads/hexedef_loc_piccola.jpg",
@@ -593,15 +547,15 @@
           ],
           "uci-megalo": [
             {
-              "time": "16:40",
+              "time": "17:30",
               "format": "2D",
-              "price": "9,70€",
+              "price": "10,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22983"
             },
             {
               "time": "19:10",
               "format": "2D",
-              "price": "7,70€",
+              "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22983"
             }
           ]
@@ -642,48 +596,16 @@
             {
               "time": "16:30",
               "format": "2D",
-              "price": "7,70€",
+              "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23010"
             }
           ],
           "the-space": [
             {
-              "time": "16:40",
+              "time": "16:05",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23010"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
-      "title": "Il re dei re - La più grande storia mai raccontata",
-      "poster": "https://multicinema.it/img-uploads/ilredeire_loc_piccola.jpg",
-      "durationMinutes": 106,
-      "genres": [
-        "Animazione",
-        "Famiglia"
-      ],
-      "synopsis": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata. Grazie alla sua immaginazione, Walter si ritrova a camminare accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. Il giovane protagonista vive un’esperienza unica che gli permetterà di guardare quella storia con occhi nuovi ed entusiasti.",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-15": {
-          "arca": [
-            {
-              "time": "17:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6871?titolo=Il-re-dei-re---La-pi%C3%B9-grande-storia-mai-raccontata"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:45",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22875"
             }
           ]
         }
@@ -706,37 +628,25 @@
             {
               "time": "18:50",
               "format": "2D",
-              "price": "7,70€",
+              "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22883"
             },
             {
               "time": "21:50",
               "format": "2D",
-              "price": "7,70€",
+              "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22883"
             }
           ],
           "the-space": [
             {
-              "time": "16:00",
+              "time": "16:30",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
             },
             {
-              "time": "17:45",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
-            },
-            {
-              "time": "19:45",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
-            },
-            {
-              "time": "21:45",
+              "time": "19:05",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
@@ -836,7 +746,7 @@
           ],
           "the-space": [
             {
-              "time": "22:10",
+              "time": "21:35",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23028"
@@ -1457,30 +1367,6 @@
       }
     },
     {
-      "id": "behemoth-una-vita-da-ricomporre",
-      "title": "Behemoth! Una Vita. Da Ricomporre",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69122.jpg",
-      "durationMinutes": 124,
-      "genres": [
-        "Drammatico"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-15": {
-          "the-space": [
-            {
-              "time": "17:20",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23042"
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "detective-conan-l-angelo-ribelle-dell-autostrada",
       "title": "Detective Conan - L'angelo ribelle dell'autostrada",
       "poster": "https://multicinema.it/img-uploads/detectiveconanangelo_loc_piccola.jpg",
@@ -1579,13 +1465,13 @@
         "2026-12-15": {
           "the-space": [
             {
-              "time": "16:10",
+              "time": "16:15",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22990"
             },
             {
-              "time": "22:00",
+              "time": "20:45",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22990"
@@ -1599,6 +1485,29 @@
               "format": "2D",
               "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00004046/69398"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
+      "title": "Il re dei re - La più grande storia mai raccontata",
+      "poster": "https://multicinema.it/img-uploads/ilredeire_loc_piccola.jpg",
+      "durationMinutes": 106,
+      "genres": [
+        "Animazione"
+      ],
+      "synopsis": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata. Grazie alla sua immaginazione, Walter si ritrova a camminare accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. Il giovane protagonista vive un’esperienza unica che gli permetterà di guardare quella storia con occhi nuovi ed entusiasti.",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-15": {
+          "arca": [
+            {
+              "time": "17:10",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6871?titolo=Il-re-dei-re---La-pi%C3%B9-grande-storia-mai-raccontata"
             }
           ]
         }
@@ -1620,19 +1529,19 @@
         "2026-12-15": {
           "the-space": [
             {
-              "time": "17:05",
+              "time": "16:20",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22189"
             },
             {
-              "time": "19:05",
+              "time": "18:55",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22189"
             },
             {
-              "time": "21:55",
+              "time": "21:15",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22189"
@@ -1658,9 +1567,9 @@
         "2026-12-15": {
           "uci-megalo": [
             {
-              "time": "17:20",
+              "time": "16:40",
               "format": "2D",
-              "price": "7,70€",
+              "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=4219"
             }
           ]
@@ -1694,7 +1603,7 @@
         "2026-12-15": {
           "uci-megalo": [
             {
-              "time": "21:00",
+              "time": "18:00",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22013"
@@ -1721,6 +1630,30 @@
               "time": "17:20",
               "format": "2D",
               "bookingUrl": "https://multicinema.it/Film/Scheda/6888?titolo=Spiderman--%28brand-new%29-Brand-new-day"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "un-tranquillo-funerale-di-famiglia",
+      "title": "Un Tranquillo Funerale di Famiglia",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68729.jpg",
+      "durationMinutes": null,
+      "genres": [
+        "Commedia"
+      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-15": {
+          "uci-megalo": [
+            {
+              "time": "22:00",
+              "format": "2D",
+              "price": "3,50€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22736"
             }
           ]
         }
