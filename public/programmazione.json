@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:44:02.951Z",
+  "generatedAt": "2026-12-16T16:20:46.166Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -202,6 +202,11 @@
               "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
             },
             {
+              "time": "21:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
+            },
+            {
               "time": "22:10",
               "format": "2D",
               "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
@@ -224,43 +229,43 @@
           ],
           "uci-megalo": [
             {
-              "time": "00:01",
+              "time": "09:40",
               "format": "2D",
               "price": "10,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22699"
             },
             {
-              "time": "00:05",
+              "time": "10:40",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22699"
             },
             {
-              "time": "00:10",
+              "time": "11:40",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22699"
             },
             {
-              "time": "00:15",
+              "time": "12:20",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22699"
             },
             {
-              "time": "00:20",
+              "time": "15:30",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22699"
             },
             {
-              "time": "00:25",
+              "time": "17:50",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22699"
             },
             {
-              "time": "00:30",
+              "time": "20:40",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22699"
@@ -375,11 +380,6 @@
               "time": "21:30",
               "format": "2D",
               "bookingUrl": "https://multicinema.it/Film/Scheda/6889?titolo=Avengers--Doomsday---Infinity-Vision"
-            },
-            {
-              "time": "21:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
             },
             {
               "time": "22:10",
@@ -1636,15 +1636,21 @@
           ],
           "uci-megalo": [
             {
-              "time": "20:30",
+              "time": "09:30",
               "format": "2D",
-              "price": "10,70€",
+              "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22440"
             },
             {
-              "time": "21:00",
+              "time": "10:20",
               "format": "2D",
-              "price": "18,80€",
+              "price": "8,70€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22440"
+            },
+            {
+              "time": "15:10",
+              "format": "2D",
+              "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22440"
             }
           ],
@@ -2173,13 +2179,7 @@
           ],
           "uci-megalo": [
             {
-              "time": "16:50",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22389"
-            },
-            {
-              "time": "19:00",
+              "time": "11:00",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22389"
@@ -2291,6 +2291,97 @@
       }
     },
     {
+      "id": "hexe-il-regno-delle-streghe",
+      "title": "Hexe - Il regno delle streghe",
+      "poster": "https://multicinema.it/img-uploads/hexedef_loc_piccola.jpg",
+      "durationMinutes": 108,
+      "genres": [
+        "Animazione",
+        "Avventura",
+        "Commedia",
+        "Fantasy"
+      ],
+      "synopsis": "Billie è una giovane ragazza che ha appena scoperto di avere poteri magici. Prima di capire bene come controllarli, viene catapultata in un regno magico, dove i misteri della sua famiglia potrebbero cambiare per sempre il mondo magico delle streghe.",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-17": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
+            }
+          ]
+        },
+        "2026-12-18": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
+            }
+          ]
+        },
+        "2026-12-19": {
+          "arca": [
+            {
+              "time": "15:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
+            },
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
+            }
+          ]
+        },
+        "2026-12-20": {
+          "arca": [
+            {
+              "time": "15:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
+            },
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
+            }
+          ]
+        },
+        "2026-12-21": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
+            }
+          ]
+        },
+        "2026-12-22": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
+            }
+          ]
+        },
+        "2026-12-16": {
+          "uci-megalo": [
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22983"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "la-notte-delle-fragole",
       "title": "La notte delle fragole",
       "poster": "https://multicinema.it/img-uploads/lanottedellefragole_loc_piccola.jpg",
@@ -2387,327 +2478,12 @@
           ]
         },
         "2026-12-16": {
-          "uci-megalo": [
-            {
-              "time": "18:50",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22883"
-            },
-            {
-              "time": "21:50",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22883"
-            }
-          ],
           "the-space": [
             {
               "time": "22:55",
               "format": "2D",
               "price": "5,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "exit-8",
-      "title": "Exit 8",
-      "poster": "https://multicinema.it/img-uploads/exiteight_loc_piccola.jpg",
-      "durationMinutes": 92,
-      "genres": [
-        "Horror",
-        "Azione",
-        "Thriller"
-      ],
-      "synopsis": "Un uomo intrappolato in un infinito corridoio della metropolitana si mette alla ricerca dell'uscita. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui.",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "arca": [
-            {
-              "time": "20:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "22:10",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22219"
-            }
-          ]
-        },
-        "2026-12-17": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ]
-        },
-        "2026-12-18": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ]
-        },
-        "2026-12-19": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ]
-        },
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ]
-        },
-        "2026-12-21": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ]
-        },
-        "2026-12-22": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "i-swear-e-piu-forte-di-me",
-      "title": "I Swear - È più forte di me",
-      "poster": "https://multicinema.it/img-uploads/iswear_loc_piccola.jpg",
-      "durationMinutes": 122,
-      "genres": [
-        "Drammatico",
-        "Commedia",
-        "Biografico"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "arca": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23000"
-            }
-          ]
-        },
-        "2026-12-18": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ]
-        },
-        "2026-12-19": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ]
-        },
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ]
-        },
-        "2026-12-21": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ]
-        },
-        "2026-12-22": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "puella-magi-madoka-magica-the-movie-il-risveglio-di-walpurgis",
-      "title": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69666.jpg",
-      "durationMinutes": 120,
-      "genres": [
-        "Anime",
-        "Fantascienza",
-        "Drammatico"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "uci-megalo": [
-            {
-              "time": "21:20",
-              "format": "2D",
-              "price": "9,80€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23015"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "14:00",
-              "format": "2D",
-              "price": "5,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23015"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "hexe-il-regno-delle-streghe",
-      "title": "Hexe - Il regno delle streghe",
-      "poster": "https://multicinema.it/img-uploads/hexedef_loc_piccola.jpg",
-      "durationMinutes": 108,
-      "genres": [
-        "Animazione",
-        "Avventura",
-        "Commedia",
-        "Fantasy"
-      ],
-      "synopsis": "Billie è una giovane ragazza che ha appena scoperto di avere poteri magici. Prima di capire bene come controllarli, viene catapultata in un regno magico, dove i misteri della sua famiglia potrebbero cambiare per sempre il mondo magico delle streghe.",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-17": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            }
-          ]
-        },
-        "2026-12-18": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            }
-          ]
-        },
-        "2026-12-19": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            },
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            }
-          ]
-        },
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            },
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            }
-          ]
-        },
-        "2026-12-21": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            }
-          ]
-        },
-        "2026-12-22": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6863?titolo=Hexe---Il-regno-delle-streghe"
-            }
-          ]
-        },
-        "2026-12-16": {
-          "uci-megalo": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "10,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22983"
-            },
-            {
-              "time": "19:10",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22983"
             }
           ]
         }
@@ -2774,7 +2550,7 @@
         "2026-12-16": {
           "uci-megalo": [
             {
-              "time": "21:30",
+              "time": "00:10",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22780"
@@ -2784,12 +2560,14 @@
       }
     },
     {
-      "id": "buddy",
-      "title": "Buddy",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69595.jpg",
-      "durationMinutes": 96,
+      "id": "dune",
+      "title": "Dune",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/55957.jpg",
+      "durationMinutes": 155,
       "genres": [
-        "Horror"
+        "Fantascienza",
+        "Avventura",
+        "Drammatico"
       ],
       "synopsis": "",
       "isEvent": false,
@@ -2798,10 +2576,92 @@
         "2026-12-16": {
           "uci-megalo": [
             {
-              "time": "22:10",
+              "time": "11:20",
               "format": "2D",
               "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23033"
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=14452"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "exit-8",
+      "title": "Exit 8",
+      "poster": "https://multicinema.it/img-uploads/exiteight_loc_piccola.jpg",
+      "durationMinutes": 92,
+      "genres": [
+        "Horror"
+      ],
+      "synopsis": "Un uomo intrappolato in un infinito corridoio della metropolitana si mette alla ricerca dell'uscita. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui.",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-16": {
+          "arca": [
+            {
+              "time": "20:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
+            }
+          ]
+        },
+        "2026-12-17": {
+          "arca": [
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
+            }
+          ]
+        },
+        "2026-12-18": {
+          "arca": [
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
+            }
+          ]
+        },
+        "2026-12-19": {
+          "arca": [
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
+            }
+          ]
+        },
+        "2026-12-20": {
+          "arca": [
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
+            }
+          ]
+        },
+        "2026-12-21": {
+          "arca": [
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
+            }
+          ]
+        },
+        "2026-12-22": {
+          "arca": [
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
             }
           ]
         }
@@ -2824,7 +2684,7 @@
         "2026-12-16": {
           "uci-megalo": [
             {
-              "time": "16:20",
+              "time": "10:30",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22941"
@@ -2834,25 +2694,68 @@
       }
     },
     {
-      "id": "il-corsetto",
-      "title": "Il Corsetto",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68679.jpg",
-      "durationMinutes": 90,
+      "id": "i-swear-e-piu-forte-di-me",
+      "title": "I Swear - È più forte di me",
+      "poster": "https://multicinema.it/img-uploads/iswear_loc_piccola.jpg",
+      "durationMinutes": 122,
       "genres": [
-        "Animazione",
-        "Famiglia"
+        "Drammatico"
       ],
       "synopsis": "",
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
         "2026-12-16": {
-          "uci-megalo": [
+          "arca": [
             {
-              "time": "16:30",
+              "time": "17:30",
               "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23010"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
+            }
+          ]
+        },
+        "2026-12-18": {
+          "arca": [
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
+            }
+          ]
+        },
+        "2026-12-19": {
+          "arca": [
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
+            }
+          ]
+        },
+        "2026-12-20": {
+          "arca": [
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
+            }
+          ]
+        },
+        "2026-12-21": {
+          "arca": [
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
+            }
+          ]
+        },
+        "2026-12-22": {
+          "arca": [
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
             }
           ]
         }
@@ -2907,11 +2810,13 @@
       }
     },
     {
-      "id": "rocky",
-      "title": "Rocky",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/14024.jpg",
-      "durationMinutes": 119,
+      "id": "puella-magi-madoka-magica-the-movie-il-risveglio-di-walpurgis",
+      "title": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69666.jpg",
+      "durationMinutes": 120,
       "genres": [
+        "Anime",
+        "Fantascienza",
         "Drammatico"
       ],
       "synopsis": "",
@@ -2919,12 +2824,12 @@
       "events": [],
       "showtimesByDate": {
         "2026-12-16": {
-          "uci-megalo": [
+          "the-space": [
             {
-              "time": "16:10",
+              "time": "14:00",
               "format": "2D",
-              "price": "8,80€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=8135"
+              "price": "5,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23015"
             }
           ]
         }
@@ -2947,84 +2852,10 @@
         "2026-12-16": {
           "uci-megalo": [
             {
-              "time": "16:40",
+              "time": "14:10",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=4219"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "spider-man-brand-new-day",
-      "title": "Spider-Man: Brand New Day",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/66984.jpg",
-      "durationMinutes": 145,
-      "genres": [
-        "Azione",
-        "Avventura",
-        "Fantasy"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "uci-megalo": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22013"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "un-tranquillo-funerale-di-famiglia",
-      "title": "Un Tranquillo Funerale di Famiglia",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68729.jpg",
-      "durationMinutes": null,
-      "genres": [
-        "Commedia"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "uci-megalo": [
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "3,50€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22736"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "you-can-see-everything",
-      "title": "You Can See Everything",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69544.jpg",
-      "durationMinutes": 174,
-      "genres": [
-        "Documentario"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "uci-megalo": [
-            {
-              "time": "18:10",
-              "format": "2D",
-              "price": "13,80€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23013"
             }
           ]
         }
