@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:36:00.197Z",
+  "generatedAt": "2026-12-16T04:44:02.951Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -268,33 +268,63 @@
           ],
           "the-space": [
             {
-              "time": "00:05",
+              "time": "14:10",
               "format": "2D",
-              "price": "6,00€",
+              "price": "5,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22699"
             },
             {
-              "time": "00:10",
+              "time": "14:40",
               "format": "2D",
-              "price": "6,00€",
+              "price": "5,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22699"
             },
             {
-              "time": "00:15",
+              "time": "15:00",
               "format": "2D",
-              "price": "6,00€",
+              "price": "5,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22699"
             },
             {
-              "time": "00:20",
+              "time": "15:20",
               "format": "2D",
-              "price": "6,00€",
+              "price": "5,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22699"
             },
             {
-              "time": "00:25",
+              "time": "16:00",
               "format": "2D",
-              "price": "6,00€",
+              "price": "5,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22699"
+            },
+            {
+              "time": "16:20",
+              "format": "2D",
+              "price": "5,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22699"
+            },
+            {
+              "time": "16:50",
+              "format": "2D",
+              "price": "5,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22699"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "price": "5,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22699"
+            },
+            {
+              "time": "18:10",
+              "format": "2D",
+              "price": "5,00€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22699"
+            },
+            {
+              "time": "18:30",
+              "format": "2D",
+              "price": "5,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22699"
             }
           ]
@@ -1620,15 +1650,15 @@
           ],
           "the-space": [
             {
-              "time": "20:30",
+              "time": "14:00",
               "format": "2D",
-              "price": "6,00€",
+              "price": "5,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22440"
             },
             {
-              "time": "22:10",
+              "time": "15:10",
               "format": "2D",
-              "price": "6,00€",
+              "price": "5,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22440"
             }
           ]
@@ -2117,198 +2147,6 @@
       }
     },
     {
-      "id": "exit-8",
-      "title": "Exit 8",
-      "poster": "https://multicinema.it/img-uploads/exiteight_loc_piccola.jpg",
-      "durationMinutes": 92,
-      "genres": [
-        "Horror",
-        "Azione",
-        "Thriller"
-      ],
-      "synopsis": "Un uomo intrappolato in un infinito corridoio della metropolitana si mette alla ricerca dell'uscita. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui.",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "arca": [
-            {
-              "time": "20:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "22:10",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22219"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:40",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22219"
-            },
-            {
-              "time": "23:15",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22219"
-            }
-          ]
-        },
-        "2026-12-17": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ]
-        },
-        "2026-12-18": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ]
-        },
-        "2026-12-19": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ]
-        },
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ]
-        },
-        "2026-12-21": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ]
-        },
-        "2026-12-22": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "i-swear-e-piu-forte-di-me",
-      "title": "I Swear - È più forte di me",
-      "poster": "https://multicinema.it/img-uploads/iswear_loc_piccola.jpg",
-      "durationMinutes": 122,
-      "genres": [
-        "Drammatico",
-        "Commedia",
-        "Biografico"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "arca": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23000"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:35",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23000"
-            }
-          ]
-        },
-        "2026-12-18": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ]
-        },
-        "2026-12-19": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ]
-        },
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ]
-        },
-        "2026-12-21": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ]
-        },
-        "2026-12-22": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "succedera-questa-notte",
       "title": "Succederà questa notte",
       "poster": "https://multicinema.it/img-uploads/succederaquestanotte_loc_piccola.jpg",
@@ -2349,21 +2187,9 @@
           ],
           "the-space": [
             {
-              "time": "17:50",
+              "time": "15:35",
               "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22389"
-            },
-            {
-              "time": "19:30",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22389"
-            },
-            {
-              "time": "21:50",
-              "format": "2D",
-              "price": "6,00€",
+              "price": "5,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22389"
             }
           ]
@@ -2577,15 +2403,9 @@
           ],
           "the-space": [
             {
-              "time": "16:30",
+              "time": "22:55",
               "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
-            },
-            {
-              "time": "19:05",
-              "format": "2D",
-              "price": "6,00€",
+              "price": "5,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22883"
             }
           ]
@@ -2593,201 +2413,170 @@
       }
     },
     {
-      "id": "scrooge-e-gli-spiriti-del-natale",
-      "title": "Scrooge e gli spiriti del Natale",
-      "poster": "https://multicinema.it/img-uploads/scroogeglispiritidelnatale_loc_piccola.jpg",
-      "durationMinutes": 118,
+      "id": "exit-8",
+      "title": "Exit 8",
+      "poster": "https://multicinema.it/img-uploads/exiteight_loc_piccola.jpg",
+      "durationMinutes": 92,
       "genres": [
-        "Famiglia",
-        "Fantasy"
+        "Horror",
+        "Azione",
+        "Thriller"
       ],
-      "synopsis": "Ebenezer Scrooge è un uomo che ama vivere solo e si comporta in maniera scontrosa con tutti. Ma, prima di Natale, dovrà affrontare il suo passato, il suo presente e il suo futuro, lottando per una seconda possibilità di essere veramente felice.",
+      "synopsis": "Un uomo intrappolato in un infinito corridoio della metropolitana si mette alla ricerca dell'uscita. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui.",
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
+        "2026-12-16": {
+          "arca": [
+            {
+              "time": "20:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "22:10",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22219"
+            }
+          ]
+        },
+        "2026-12-17": {
+          "arca": [
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
+            }
+          ]
+        },
         "2026-12-18": {
           "arca": [
             {
-              "time": "20:45",
+              "time": "22:20",
               "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
             }
           ]
         },
         "2026-12-19": {
           "arca": [
             {
-              "time": "20:45",
+              "time": "22:20",
               "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
             }
           ]
         },
         "2026-12-20": {
           "arca": [
             {
-              "time": "20:45",
+              "time": "22:20",
               "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
             }
           ]
         },
         "2026-12-21": {
           "arca": [
             {
-              "time": "20:45",
+              "time": "22:20",
               "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
             }
           ]
         },
         "2026-12-22": {
           "arca": [
             {
-              "time": "20:45",
+              "time": "22:20",
               "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6881?titolo=Exit-8"
             }
           ]
-        },
+        }
+      }
+    },
+    {
+      "id": "i-swear-e-piu-forte-di-me",
+      "title": "I Swear - È più forte di me",
+      "poster": "https://multicinema.it/img-uploads/iswear_loc_piccola.jpg",
+      "durationMinutes": 122,
+      "genres": [
+        "Drammatico",
+        "Commedia",
+        "Biografico"
+      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
         "2026-12-16": {
-          "uci-megalo": [
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22780"
-            }
-          ],
-          "the-space": [
+          "arca": [
             {
               "time": "17:30",
               "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22780"
-            },
-            {
-              "time": "20:05",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22780"
-            },
-            {
-              "time": "22:05",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22780"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "buddy",
-      "title": "Buddy",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69595.jpg",
-      "durationMinutes": 96,
-      "genres": [
-        "Horror"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "uci-megalo": [
-            {
-              "time": "22:10",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23033"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
             }
           ],
-          "the-space": [
-            {
-              "time": "18:25",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23033"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "hunger-games-l-alba-sulla-mietitura",
-      "title": "Hunger Games: L'Alba sulla Mietitura",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/66957.jpg",
-      "durationMinutes": 158,
-      "genres": [
-        "Azione",
-        "Avventura",
-        "Fantasy"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
           "uci-megalo": [
             {
-              "time": "16:20",
+              "time": "19:20",
               "format": "2D",
               "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22941"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "17:10",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22941"
-            },
-            {
-              "time": "20:55",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22941"
-            },
-            {
-              "time": "22:55",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22941"
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23000"
             }
           ]
-        }
-      }
-    },
-    {
-      "id": "il-corsetto",
-      "title": "Il Corsetto",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68679.jpg",
-      "durationMinutes": 90,
-      "genres": [
-        "Animazione",
-        "Famiglia"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "uci-megalo": [
+        },
+        "2026-12-18": {
+          "arca": [
             {
-              "time": "16:30",
+              "time": "18:00",
               "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23010"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
             }
-          ],
-          "the-space": [
+          ]
+        },
+        "2026-12-19": {
+          "arca": [
             {
-              "time": "16:05",
+              "time": "18:00",
               "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23010"
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
+            }
+          ]
+        },
+        "2026-12-20": {
+          "arca": [
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
+            }
+          ]
+        },
+        "2026-12-21": {
+          "arca": [
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
+            }
+          ]
+        },
+        "2026-12-22": {
+          "arca": [
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6891?titolo=I-Swear---%C3%88-pi%C3%B9-forte-di-me"
             }
           ]
         }
@@ -2818,42 +2607,10 @@
           ],
           "the-space": [
             {
-              "time": "19:00",
+              "time": "14:00",
               "format": "2D",
-              "price": "6,00€",
+              "price": "5,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23015"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "you-can-see-everything",
-      "title": "You Can See Everything",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69544.jpg",
-      "durationMinutes": 174,
-      "genres": [
-        "Documentario"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "uci-megalo": [
-            {
-              "time": "18:10",
-              "format": "2D",
-              "price": "13,80€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23013"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "20:20",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23013"
             }
           ]
         }
@@ -2957,6 +2714,151 @@
       }
     },
     {
+      "id": "scrooge-e-gli-spiriti-del-natale",
+      "title": "Scrooge e gli spiriti del Natale",
+      "poster": "https://multicinema.it/img-uploads/scroogeglispiritidelnatale_loc_piccola.jpg",
+      "durationMinutes": 118,
+      "genres": [
+        "Famiglia",
+        "Fantasy"
+      ],
+      "synopsis": "Ebenezer Scrooge è un uomo che ama vivere solo e si comporta in maniera scontrosa con tutti. Ma, prima di Natale, dovrà affrontare il suo passato, il suo presente e il suo futuro, lottando per una seconda possibilità di essere veramente felice.",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-18": {
+          "arca": [
+            {
+              "time": "20:45",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
+            }
+          ]
+        },
+        "2026-12-19": {
+          "arca": [
+            {
+              "time": "20:45",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
+            }
+          ]
+        },
+        "2026-12-20": {
+          "arca": [
+            {
+              "time": "20:45",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
+            }
+          ]
+        },
+        "2026-12-21": {
+          "arca": [
+            {
+              "time": "20:45",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
+            }
+          ]
+        },
+        "2026-12-22": {
+          "arca": [
+            {
+              "time": "20:45",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6850?titolo=Scrooge-e-gli-spiriti-del-Natale"
+            }
+          ]
+        },
+        "2026-12-16": {
+          "uci-megalo": [
+            {
+              "time": "21:30",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22780"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "buddy",
+      "title": "Buddy",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69595.jpg",
+      "durationMinutes": 96,
+      "genres": [
+        "Horror"
+      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-16": {
+          "uci-megalo": [
+            {
+              "time": "22:10",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23033"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "hunger-games-l-alba-sulla-mietitura",
+      "title": "Hunger Games: L'Alba sulla Mietitura",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/66957.jpg",
+      "durationMinutes": 158,
+      "genres": [
+        "Azione",
+        "Avventura",
+        "Fantasy"
+      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-16": {
+          "uci-megalo": [
+            {
+              "time": "16:20",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22941"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "il-corsetto",
+      "title": "Il Corsetto",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68679.jpg",
+      "durationMinutes": 90,
+      "genres": [
+        "Animazione",
+        "Famiglia"
+      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-16": {
+          "uci-megalo": [
+            {
+              "time": "16:30",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23010"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "il-grande-giaffa",
       "title": "Il grande Giaffa",
       "poster": "https://multicinema.it/img-uploads/ilgrandegiaffa_loc_piccola.jpg",
@@ -2995,15 +2897,9 @@
         "2026-12-16": {
           "the-space": [
             {
-              "time": "16:15",
+              "time": "14:45",
               "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22990"
-            },
-            {
-              "time": "20:45",
-              "format": "2D",
-              "price": "6,00€",
+              "price": "5,00€",
               "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22990"
             }
           ]
@@ -3029,43 +2925,6 @@
               "format": "2D",
               "price": "8,80€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=8135"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "se-domani-non-torno",
-      "title": "Se Domani Non Torno",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68243.jpg",
-      "durationMinutes": null,
-      "genres": [
-        "Drammatico",
-        "Biografico"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "the-space": [
-            {
-              "time": "16:20",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22189"
-            },
-            {
-              "time": "18:55",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22189"
-            },
-            {
-              "time": "21:15",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=22189"
             }
           ]
         }
@@ -3124,31 +2983,6 @@
       }
     },
     {
-      "id": "ti-presento-i-fotter",
-      "title": "Ti Presento i Fotter",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/66975.jpg",
-      "durationMinutes": 106,
-      "genres": [
-        "Commedia",
-        "Comico"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-16": {
-          "the-space": [
-            {
-              "time": "21:35",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/ticket/?idf=23028"
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "un-tranquillo-funerale-di-famiglia",
       "title": "Un Tranquillo Funerale di Famiglia",
       "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/68729.jpg",
@@ -3167,6 +3001,30 @@
               "format": "2D",
               "price": "3,50€",
               "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=22736"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "you-can-see-everything",
+      "title": "You Can See Everything",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/69544.jpg",
+      "durationMinutes": 174,
+      "genres": [
+        "Documentario"
+      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-16": {
+          "uci-megalo": [
+            {
+              "time": "18:10",
+              "format": "2D",
+              "price": "13,80€",
+              "bookingUrl": "https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/ticket/?idf=23013"
             }
           ]
         }
