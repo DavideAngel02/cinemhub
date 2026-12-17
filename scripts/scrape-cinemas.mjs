@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 import * as cheerio from 'cheerio';
 
@@ -12,7 +13,7 @@ const CINEMAS = [
     shortName: 'Arca',
     city: 'Spoltore',
     color: 'yellow',
-    url: 'https://multicinema.it/Programmazione?cinema=arca',
+    url: 'https://arca.multicinema.18tickets.it/',
   },
   {
     id: 'uci-megalo',
@@ -31,6 +32,8 @@ const CINEMAS = [
     url: 'https://www.thespacecinema.it/cinema/montesilvano/al-cinema',
   },
 ];
+
+const OFFICIAL_CINEMA_URLS = Object.fromEntries(CINEMAS.map((c) => [c.id, c.url]));
 
 const DEFAULT_HEADERS = {
   'User-Agent':
@@ -73,6 +76,15 @@ function getRomeTodayISO() {
     year: 'numeric',
     month: '2-digit',
     day: '2-digit',
+  }).format(new Date());
+}
+
+function getRomeTimeHHMM() {
+  return new Intl.DateTimeFormat('it-IT', {
+    timeZone: TIMEZONE,
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false,
   }).format(new Date());
 }
 
@@ -153,7 +165,7 @@ function parseIsoDuration(iso) {
 
 // --- Network & concurrency helpers ---
 
-async function fetchWithRetry(url, opts = {}, retries = 2) {
+async function fetchWithRetry(url, opts = {}, retries = 3) {
   let lastErr;
   for (let i = 0; i <= retries; i++) {
     try {
@@ -162,14 +174,16 @@ async function fetchWithRetry(url, opts = {}, retries = 2) {
         headers: { ...DEFAULT_HEADERS, ...opts.headers },
         signal: AbortSignal.timeout(20000),
       });
-      if (!res.ok && i < retries && res.status >= 500) {
-        await new Promise((r) => setTimeout(r, 600 * (i + 1)));
+      if (!res.ok && i < retries && (res.status >= 500 || res.status === 429)) {
+        const retryAfter = Number(res.headers.get('retry-after') || 0);
+        const waitMs = retryAfter > 0 ? retryAfter * 1000 : 1200 * (i + 1);
+        await new Promise((r) => setTimeout(r, waitMs));
         continue;
       }
       return res;
     } catch (err) {
       lastErr = err;
-      if (i < retries) await new Promise((r) => setTimeout(r, 600 * (i + 1)));
+      if (i < retries) await new Promise((r) => setTimeout(r, 800 * (i + 1)));
     }
   }
   throw lastErr;
@@ -207,6 +221,48 @@ function mergeCookies(...cookieLists) {
   return [...jar.entries()].map(([k, v]) => `${k}=${v}`).join('; ');
 }
 
+// --- Playwright browser fallback helper (for Cloudflare on datacenter IPs) ---
+
+function findChromeExecutable() {
+  const candidates = [
+    process.env.CHROME_PATH,
+    process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH,
+    '/usr/bin/google-chrome',
+    '/usr/bin/chromium',
+    '/usr/bin/chromium-browser',
+    'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+    'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
+  ].filter(Boolean);
+  return candidates.find((p) => existsSync(p)) || null;
+}
+
+async function launchBrowserContext() {
+  const { chromium } = await import('playwright-core');
+  const executablePath = findChromeExecutable();
+  const launchOpts = {
+    headless: true,
+    args: [
+      '--no-sandbox',
+      '--disable-setuid-sandbox',
+      '--disable-blink-features=AutomationControlled',
+      '--disable-dev-shm-usage',
+    ],
+  };
+  if (executablePath) launchOpts.executablePath = executablePath;
+
+  const browser = await chromium.launch(launchOpts);
+  const context = await browser.newContext({
+    userAgent: DEFAULT_HEADERS['User-Agent'],
+    locale: 'it-IT',
+    timezoneId: TIMEZONE,
+    viewport: { width: 1280, height: 800 },
+  });
+  await context.addInitScript(() => {
+    Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
+  });
+  return { browser, context };
+}
+
 // --- Title normalization & smart deduplication ---
 
 function stripAccents(str) {
@@ -220,14 +276,16 @@ function cleanDisplayTitle(title) {
     .replace(/\s*-\s*Lingua originale\b/gi, '')
     .replace(/\s*\(V\.?O\.?\)/gi, '')
     .replace(/\s*\(re-?release\)/gi, '')
+    .replace(/\s*\(ebenezer\)/gi, '')
     .replace(/^Anteprima:\s*/i, '')
     .replace(/^Una cena al cinema:\s*/i, '')
     .replace(/\s*-\s*Infinity Vision\b/gi, '')
+    .replace(/\s*[-–—]\s*3D\b/gi, '')
     .replace(/\s+4K\b/gi, '')
     .replace(/\s+3D\b/gi, '')
     .replace(/\s*-\s*\d+(?:°|º|mo|esimo)?\s*Anniversario\b/gi, '')
     .replace(/\s+/g, ' ')
-    .replace(/[\s\-:.]+$/, (m) => (m.includes('!') ? '!' : ''))
+    .replace(/[\s\-–—:.]+$/, (m) => (m.includes('!') ? '!' : ''))
     .trim();
 
   const letters = t.replace(/[^a-zA-ZÀ-ÿ]/g, '');
@@ -242,12 +300,12 @@ function cleanDisplayTitle(title) {
 function normalizeTitleKey(title) {
   let s = stripAccents(title).toLowerCase();
   s = s
-    .replace(/^anteprima\s*[:\-]\s*/i, '')
-    .replace(/^una cena al cinema\s*[:\-]\s*/i, '')
-    .replace(/^evento\s*[:\-]\s*/i, '')
-    .replace(/\s*-\s*lingua originale\b/gi, '')
+    .replace(/^anteprima\s*[:\-–—]\s*/i, '')
+    .replace(/^una cena al cinema\s*[:\-–—]\s*/i, '')
+    .replace(/^evento\s*[:\-–—]\s*/i, '')
+    .replace(/\s*[-–—]\s*lingua originale\b/gi, '')
     .replace(/\b(lingua originale|v\.?\s*o\.?|sub\s*ita)\b/gi, '')
-    .replace(/\(\s*re-?release\s*\)/gi, '')
+    .replace(/\(\s*(?:re-?release|ebenezer)\s*\)/gi, '')
     .replace(/\bc\.?\s*a\.?\b/gi, '')
     .replace(/\b(4k|3d|2d|imax|isense)\b/gi, '')
     .replace(/\binfinity vision\b/gi, '')
@@ -262,7 +320,7 @@ function normalizeTitleKey(title) {
 }
 
 function normalizeTokenKey(title) {
-  const stop = new Set(['e', 'ed', 'il', 'lo', 'la', 'i', 'gli', 'le', 'un', 'uno', 'una']);
+  const stop = new Set(['e', 'ed', 'il', 'lo', 'la', 'i', 'gli', 'le', 'un', 'uno', 'una', 'the']);
   return normalizeTitleKey(title)
     .split(' ')
     .filter((w) => w && !stop.has(w))
@@ -271,7 +329,7 @@ function normalizeTokenKey(title) {
 
 function splitMainAndSubtitle(title) {
   const cleaned = stripAccents(cleanDisplayTitle(title)).toLowerCase();
-  const match = cleaned.match(/^(.+?)\s*(?::|\s-\s|!\s)\s*(.+)$/);
+  const match = cleaned.match(/^(.+?)\s*(?::|\s[-–—]\s|[.!]\s)\s*(.+)$/);
   if (!match) return { main: normalizeTitleKey(cleaned), sub: '' };
   return {
     main: normalizeTitleKey(match[1]),
@@ -299,255 +357,213 @@ function decodeHtmlText(html) {
   return cheerio.load(`<div>${html}</div>`)('div').text().replace(/\s+/g, ' ').trim();
 }
 
+function unescapeRailsJsHtml(jsStr) {
+  return jsStr
+    .replace(/\\n/g, '\n')
+    .replace(/\\'/g, "'")
+    .replace(/\\\//g, '/')
+    .replace(/\\"/g, '"');
+}
+
 // ============================================================================
-// 1. MULTIPLEX ARCA (SPOLTORE) - multicinema.it
+// 1. MULTIPLEX ARCA (SPOLTORE) - PRIMARY: arca.multicinema.18tickets.it
 // ============================================================================
 
-async function scrapeMultiplexArca(allowedDates) {
-  console.log('Scraping Multiplex Arca (Spoltore)...');
-  const todayISO = allowedDates[0];
+async function scrapeArca18Tickets(allowedDates) {
+  console.log('Scraping Multiplex Arca (arca.multicinema.18tickets.it)...');
   const dateSet = new Set(allowedDates);
 
-  const dayPages = await mapConcurrent([0, 1, 2, 3, 4, 5, 6], 4, async (g) => {
-    const html = await fetchText(`https://multicinema.it/Programmazione?cinema=arca&giornoSettimana=${g}`);
-    return { g, html };
+  // One single request returns all films across all upcoming dates ("+ Tutte Le Date")
+  const jsResp = await fetchText('https://arca.multicinema.18tickets.it/film/fetch_films', {
+    headers: {
+      Accept: 'text/javascript, application/javascript, */*; q=0.01',
+      'X-Requested-With': 'XMLHttpRequest',
+      Referer: 'https://arca.multicinema.18tickets.it/',
+    },
   });
 
-  const filmsByScheda = new Map();
-  const schedaUrls = new Map();
+  const listMatch =
+    jsResp.match(/\$\("#movie-list"\)\.html\('([\s\S]*?)'\);\s*\$\("#technology-filters"\)/) ||
+    jsResp.match(/\$\("#movie-list"\)\.html\('([\s\S]*?)'\);/);
+  if (!listMatch) throw new Error('Impossibile trovare #movie-list su 18tickets');
 
-  for (const { g, html } of dayPages) {
-    const $ = cheerio.load(html);
-    let isoDate = addDaysISO(todayISO, g);
+  const html = unescapeRailsJsHtml(listMatch[1]);
+  const $ = cheerio.load(html);
+  const filmsById = new Map();
 
-    const tabLink = $(`a[href*="giornoSettimana=${g}"]`).first().text().trim();
-    const dayNumMatch = tabLink.match(/\b(\d{1,2})\b/);
-    if (dayNumMatch) {
-      const targetDay = Number(dayNumMatch[1]);
-      for (let offset = -1; offset <= 10; offset++) {
-        const candidate = addDaysISO(todayISO, offset);
-        if (Number(candidate.slice(8, 10)) === targetDay) {
-          isoDate = candidate;
-          break;
-        }
-      }
-    }
+  $('.movie--preview').each((_, el) => {
+    const $card = $(el);
+    const $titleLink = $card.find('a.movie__title').first();
+    const rawTitle = $titleLink.text().replace(/\s+/g, ' ').trim();
+    const href = $titleLink.attr('href') || '';
+    const filmIdMatch = href.match(/\/film\/(\d+)/);
+    if (!rawTitle || !filmIdMatch) return;
 
-    if (!dateSet.has(isoDate)) continue;
+    const filmId = filmIdMatch[1];
+    const baseFilmUrl = `https://arca.multicinema.18tickets.it/film/${filmId}`;
+    const poster = $card.find('.movie__images img').first().attr('src') || '';
 
-    $('#tab-lunedi .item_small').each((_, el) => {
-      const $el = $(el);
-      const $link = $el.find('h3 a').first();
-      const rawTitle = $link.text().replace(/\s+/g, ' ').trim();
-      const href = $link.attr('href') || '';
-      if (!rawTitle || !href) return;
+    const labels = $card
+      .find('.film-label')
+      .map((__, l) => $(l).text().replace(/\s+/g, ' ').trim())
+      .get()
+      .filter(Boolean);
 
-      const idMatch = href.match(/\/Film\/Scheda\/(\d+)/i);
-      const schedaId = idMatch ? idMatch[1] : rawTitle;
-      const fullUrl = href.startsWith('http') ? href : `https://multicinema.it${href}`;
-      schedaUrls.set(schedaId, fullUrl);
+    const is3D = labels.some((l) => /\b3D\b/i.test(l)) || /\b3D\b/i.test(rawTitle);
+    const isInfinity = labels.some((l) => /infinity vision/i.test(l));
+    const isAnteprima = labels.some((l) => /anteprima/i.test(l));
+    const isCena = labels.some((l) => /cena al cinema/i.test(l));
+    const isMaratona = labels.some((l) => /maratona/i.test(l));
 
-      const poster = $el.find('.programmazione_thumb img').attr('src') || '';
-      const times = [];
-      $el.find('.tagcloud_orari a').each((__, tEl) => {
-        const rawTime = $(tEl).text().trim().replace('.', ':');
-        if (/^\d{2}:\d{2}$/.test(rawTime)) {
-          times.push(rawTime);
-        }
+    if (!filmsById.has(filmId)) {
+      filmsById.set(filmId, {
+        cinemaId: 'arca',
+        filmId,
+        rawTitle,
+        poster,
+        url: baseFilmUrl,
+        durationMinutes: null,
+        genres: [],
+        synopsis: '',
+        events: [],
+        showtimesByDate: {},
+        _eventDatesByType: new Map(),
       });
+    }
+    const entry = filmsById.get(filmId);
+    if (!entry.poster && poster) entry.poster = poster;
 
-      if (!times.length) return;
+    // Walk each day header (.time-select__place) and its adjacent <ul> of showtimes
+    $card.find('.schedule-section-show .time-select__place').each((__, placeEl) => {
+      const $place = $(placeEl);
+      const dm = $place.text().match(/(\d{2})\/(\d{2})\/(\d{4})/);
+      if (!dm) return;
+      const dateStr = `${dm[3]}-${dm[2]}-${dm[1]}`;
+      if (!dateSet.has(dateStr)) return;
 
-      if (!filmsByScheda.has(schedaId)) {
-        filmsByScheda.set(schedaId, {
-          cinemaId: 'arca',
-          schedaId,
-          rawTitle,
-          poster: poster.startsWith('http') ? poster : poster ? `https://multicinema.it${poster}` : '',
-          url: fullUrl,
-          durationMinutes: null,
-          genres: [],
-          synopsis: '',
-          events: [],
-          showtimesByDate: {},
-        });
-      }
+      const $ulContainer = $place.parent().next();
+      const dayShowtimes = [];
 
-      const entry = filmsByScheda.get(schedaId);
-      const is3D = /\b3D\b/i.test(rawTitle);
-      if (!entry.showtimesByDate[isoDate]) entry.showtimesByDate[isoDate] = [];
-      for (const time of times) {
-        if (!entry.showtimesByDate[isoDate].some((s) => s.time === time)) {
-          entry.showtimesByDate[isoDate].push({
+      $ulContainer.find('a[data-time]').each((___, aEl) => {
+        const $a = $(aEl);
+        const linkText = $a.text().replace(/\s+/g, ' ').trim();
+        const tm = linkText.match(/\b([01]\d|2[0-3]):([0-5]\d)\b/);
+        if (!tm) return;
+        const time = `${tm[1]}:${tm[2]}`;
+        const rawProjHref = $a.attr('href') || `${baseFilmUrl}?ref_date=${dateStr}`;
+        const bookingUrl = rawProjHref.startsWith('http')
+          ? rawProjHref
+          : `https://arca.multicinema.18tickets.it${rawProjHref}`;
+
+        const tags = [];
+        if (isAnteprima) tags.push('Anteprima');
+        if (isCena) tags.push('Cena al Cinema');
+
+        let format = '2D';
+        if (is3D || /\b3D\b/i.test(linkText)) format = '3D';
+        else if (isInfinity) format = 'Infinity Vision';
+
+        if (!dayShowtimes.some((s) => s.time === time && s.format === format)) {
+          dayShowtimes.push({
             time,
-            format: is3D ? '3D' : '2D',
-            bookingUrl: fullUrl,
+            format,
+            ...(tags.length ? { tags } : {}),
+            bookingUrl,
           });
         }
-      }
-    });
-  }
-
-  try {
-    const evHtml = await fetchText('https://multicinema.it/Eventi?cinema=arca');
-    const $ev = cheerio.load(evHtml);
-    $ev('.grid_9 .item_small').each((_, el) => {
-      const $el = $ev(el);
-      const $link = $el.find('h3 a').first();
-      const rawTitle = $link.text().replace(/\s+/g, ' ').trim();
-      const href = $link.attr('href') || '';
-      if (!rawTitle) return;
-
-      const idMatch = href.match(/\/Film\/Scheda\/(\d+)/i);
-      const schedaId = idMatch ? idMatch[1] : null;
-      const fullUrl = href.startsWith('http') ? href : `https://multicinema.it${href}`;
-      const poster = $el.find('.programmazione_thumb img').attr('src') || '';
-
-      const evDates = [];
-      $el.find('a.rassegna_data').each((__, dEl) => {
-        const m = $ev(dEl).text().trim().match(/(\d{2})\/(\d{2})\/(\d{4})/);
-        if (m) evDates.push(`${m[3]}-${m[2]}-${m[1]}`);
       });
 
-      const evTimes = [];
-      $el.find('.tagcloud_orari a').each((__, tEl) => {
-        const t = $ev(tEl).text().trim().replace('.', ':');
-        if (/^\d{2}:\d{2}$/.test(t)) evTimes.push(t);
-      });
+      if (dayShowtimes.length === 0) return;
 
-      const promoText = $el.find('.bt_acquista').text().replace(/\s+/g, ' ').trim();
-      const priceMatch = promoText.match(/INGRESSO:\s*([^-\n]+?)(?:\s*-->|$)/i);
-
-      let badge = 'Evento Speciale';
-      if (/anteprima/i.test(rawTitle)) badge = 'Anteprima';
-      else if (/cena al cinema/i.test(rawTitle)) badge = 'Una Cena al Cinema';
-      else if (/infinity vision/i.test(rawTitle)) badge = 'Infinity Vision';
-      else if (/maratona/i.test(rawTitle)) badge = 'Maratona';
-      else if (priceMatch) badge = `Evento • Ingresso ${priceMatch[1].trim()}`;
-
-      let entry = schedaId ? filmsByScheda.get(schedaId) : null;
-      if (!entry) {
-        const key = normalizeTitleKey(rawTitle);
-        for (const e of filmsByScheda.values()) {
-          if (normalizeTitleKey(e.rawTitle) === key) {
-            entry = e;
-            break;
-          }
+      if (!entry.showtimesByDate[dateStr]) entry.showtimesByDate[dateStr] = [];
+      for (const st of dayShowtimes) {
+        if (!entry.showtimesByDate[dateStr].some((x) => x.time === st.time && x.format === st.format)) {
+          entry.showtimesByDate[dateStr].push(st);
         }
       }
 
-      if (!entry && evDates.some((d) => dateSet.has(d)) && evTimes.length) {
-        const newId = schedaId || `ev-${slugifyId(rawTitle)}`;
-        entry = {
-          cinemaId: 'arca',
-          schedaId: newId,
-          rawTitle,
-          poster: poster.startsWith('http') ? poster : '',
-          url: fullUrl,
-          durationMinutes: null,
-          genres: [],
-          synopsis: '',
-          events: [],
-          showtimesByDate: {},
-        };
-        filmsByScheda.set(newId, entry);
-        if (schedaId) schedaUrls.set(schedaId, fullUrl);
+      for (const lbl of labels) {
+        if (/^(?:3D ARCA|2D)$/i.test(lbl)) continue;
+        if (!entry._eventDatesByType.has(lbl)) entry._eventDatesByType.set(lbl, new Set());
+        entry._eventDatesByType.get(lbl).add(dateStr);
       }
-
-      if (entry) {
-        const dateLabels = evDates.map(formatShortItDate).join(', ');
-        const validityParts = [];
-        if (dateLabels) validityParts.push(dateLabels);
-        if (evTimes.length && evTimes.length <= 2) validityParts.push(`ore ${evTimes.join(' / ')}`);
-        if (priceMatch) validityParts.push(`Ingresso ${priceMatch[1].trim()}`);
-
-        entry.events.push({
-          cinemaId: 'arca',
-          type: 'evento',
-          badge,
-          validity: validityParts.join(' • ') || 'Evento speciale in programma',
-          dates: evDates.filter((d) => dateSet.has(d)),
-          description: rawTitle,
-          url: 'https://multicinema.it/Eventi?cinema=arca',
-        });
-
-        for (const d of evDates) {
-          if (!dateSet.has(d)) continue;
-          if (!entry.showtimesByDate[d]) entry.showtimesByDate[d] = [];
-          for (const t of evTimes) {
-            if (!entry.showtimesByDate[d].some((s) => s.time === t)) {
-              entry.showtimesByDate[d].push({
-                time: t,
-                format: /infinity vision/i.test(rawTitle) ? 'Infinity Vision' : 'Evento',
-                tags: [badge],
-                bookingUrl: fullUrl,
-              });
-            }
-          }
-        }
+      if (isMaratona && !entry._eventDatesByType.has('Maratona')) {
+        entry._eventDatesByType.set('Maratona', new Set([dateStr]));
       }
     });
-  } catch (err) {
-    console.warn('Warning: failed to fetch Arca Eventi:', err.message);
-  }
+  });
 
-  const schedaList = [...filmsByScheda.values()].filter((f) => schedaUrls.has(f.schedaId));
-  await mapConcurrent(schedaList, 5, async (entry) => {
+  // Gentle sequential enrichment (avoids 18tickets 429 rate-limit)
+  for (const entry of filmsById.values()) {
+    if (Object.keys(entry.showtimesByDate).length === 0) continue;
     try {
-      const html = await fetchText(schedaUrls.get(entry.schedaId));
-      const $ = cheerio.load(html);
-      const bodyText = $('.post_content, .single_post, .grid_9, body').first().text().replace(/\s+/g, ' ');
+      await new Promise((r) => setTimeout(r, 200));
+      const fHtml = await fetchText(entry.url);
+      const $f = cheerio.load(fHtml);
+      const durMatch = $f('.movie__time').first().text().match(/(\d{2,3})\s*min/i);
+      if (durMatch) entry.durationMinutes = Number(durMatch[1]);
 
-      const genreMatch = bodyText.match(/Genere:\s*([A-Za-zÀ-ÿ,\s/-]+?)(?=\s+Durata:|\s+Regia:|\s+Cast:|$)/i);
-      if (genreMatch) {
-        entry.genres = genreMatch[1]
+      const genreText = $f('.movie__option:contains("Genere")').first().text();
+      const gm = genreText.match(/Genere:\s*([A-Za-zÀ-ÿ,\s/-]+)/i);
+      if (gm) {
+        entry.genres = gm[1]
           .split(/[,/]/)
           .map(capitalizeGenre)
           .filter((g) => g && g.length < 30);
       }
 
-      const durMatch = bodyText.match(/Durata:\s*(\d{2,3})\s*(?:'|min)/i);
-      if (durMatch) entry.durationMinutes = Number(durMatch[1]);
-
-      const pTexts = [];
-      $('.grid_9 p').each((_, p) => {
-        const txt = $(p).text().replace(/\s+/g, ' ').trim();
-        if (txt.length > 60 && !/cookie|box office|apertura/i.test(txt)) {
-          pTexts.push(txt);
-        }
-      });
-      if (pTexts.length) entry.synopsis = pTexts[0].slice(0, 360);
-
-      const bigPoster = $('.single_post img, .post_thumbnail img').first().attr('src');
-      if (bigPoster && bigPoster.includes('img-uploads')) {
-        entry.poster = bigPoster.startsWith('http') ? bigPoster : `https://multicinema.it${bigPoster}`;
-      }
+      const plot = $f('.movie__describe').first().text().replace(/\s+/g, ' ').trim();
+      if (plot) entry.synopsis = plot.slice(0, 360);
     } catch {
-      // ignore
+      // ignore individual metadata failure
     }
-  });
 
-  for (const entry of filmsByScheda.values()) {
-    if (!entry.events.length && /(?:anniversario|anteprima|maratona|cena al cinema|infinity vision)/i.test(entry.rawTitle)) {
-      const annivMatch = entry.rawTitle.match(/(\d+(?:°|º|mo|esimo)?\s*Anniversario)/i);
-      const badge = annivMatch
-        ? annivMatch[1]
-        : /anteprima/i.test(entry.rawTitle)
-          ? 'Anteprima'
-          : 'Evento Speciale';
+    for (const [lbl, dSet] of entry._eventDatesByType.entries()) {
+      const dates = [...dSet].sort();
+      let badge = lbl;
+      if (/^anteprima$/i.test(lbl)) badge = 'Anteprima';
+      else if (/cena al cinema/i.test(lbl)) badge = 'Una Cena al Cinema';
+      else if (/infinity vision/i.test(lbl)) badge = 'Infinity Vision';
+
       entry.events.push({
         cinemaId: 'arca',
         type: 'evento',
         badge,
-        validity: 'Proiezione speciale in sala',
-        dates: Object.keys(entry.showtimesByDate),
-        description: entry.rawTitle,
-        url: entry.url,
+        validity:
+          dates.length === 1
+            ? `${formatShortItDate(dates[0])} (Multiplex Arca)`
+            : `${dates.map(formatShortItDate).join(', ')} (Multiplex Arca)`,
+        dates,
+        description: `${cleanDisplayTitle(entry.rawTitle)} — ${badge}`,
+        url: `${entry.url}?ref_date=${dates[0] || allowedDates[0]}`,
       });
     }
+
+    delete entry._eventDatesByType;
   }
 
-  return [...filmsByScheda.values()];
+  // Optional promo price enrichment from multicinema.it/Eventi
+  try {
+    const evHtml = await fetchText('https://multicinema.it/Eventi?cinema=arca');
+    const $ev = cheerio.load(evHtml);
+    $ev('.grid_9 .item_small').each((_, el) => {
+      const rawTitle = $ev(el).find('h3 a').first().text().replace(/\s+/g, ' ').trim();
+      const promoText = $ev(el).find('.bt_acquista').text().replace(/\s+/g, ' ').trim();
+      const priceMatch = promoText.match(/INGRESSO:\s*([^-\n]+?)(?:\s*-->|$)/i);
+      if (!rawTitle || !priceMatch) return;
+
+      const key = normalizeTitleKey(rawTitle);
+      for (const entry of filmsById.values()) {
+        if (normalizeTitleKey(entry.rawTitle) === key && entry.events.length > 0) {
+          entry.events[0].validity += ` • Ingresso ${priceMatch[1].trim()}`;
+        }
+      }
+    });
+  } catch {
+    // optional supplemental promo detail
+  }
+
+  return [...filmsById.values()].filter((e) => Object.keys(e.showtimesByDate).length > 0);
 }
 
 // ============================================================================
@@ -618,8 +634,191 @@ function parseUciOfferDates(text, todayISO) {
   return [];
 }
 
-async function scrapeUciMegalo(allowedDates) {
-  console.log('Scraping UCI Cinemas Megalò (Chieti)...');
+function parseUciOffersHtml(offersHtml, todayISO, dateSet) {
+  const offersByMovieSlug = new Map();
+  if (!offersHtml) return offersByMovieSlug;
+  const offersRsc = extractRscText(offersHtml);
+  const offersIdx = offersRsc.indexOf('"offers":[');
+  if (offersIdx === -1) return offersByMovieSlug;
+
+  const arrJson = extractBalancedJson(offersRsc, offersIdx + '"offers":'.length);
+  if (!arrJson) return offersByMovieSlug;
+
+  try {
+    const offers = JSON.parse(arrJson);
+    for (const off of offers) {
+      if (!off.title) continue;
+      const titleClean = decodeHtmlText(off.title);
+      const abs = decodeHtmlText(off.abstract || '');
+      const cond = decodeHtmlText(off.condensed_abstract || '');
+      const textBlob = `${titleClean} ${abs} ${cond}`;
+
+      const isPromoEvent =
+        /poster|omaggio|gadget|maratona|ticket esclusivo|artwork|cosplay|anteprima|menù da collezione/i.test(
+          textBlob
+        );
+      if (!isPromoEvent) continue;
+
+      if (Array.isArray(off.theatres) && off.theatres.length > 0) {
+        const hasMegalo = off.theatres.some((t) =>
+          /megalo/i.test(typeof t === 'string' ? t : t?.slug || JSON.stringify(t))
+        );
+        if (!hasMegalo) continue;
+      }
+
+      const linkedSlugs = new Set();
+      const ctaSlug = off.cta_link?.match(/\/film\/([a-z0-9-]+)/)?.[1];
+      if (ctaSlug) linkedSlugs.add(ctaSlug);
+      if (Array.isArray(off.movies)) {
+        for (const mv of off.movies) {
+          if (mv?.slug) linkedSlugs.add(mv.slug);
+        }
+      }
+      if (!linkedSlugs.size) continue;
+
+      let badge = 'Promo UCI';
+      if (/poster/i.test(titleClean)) badge = 'Poster esclusivo in omaggio';
+      else if (/menù da collezione/i.test(titleClean)) badge = 'Menù e gadget da collezione';
+      else if (/gadget|ticket esclusivo/i.test(textBlob)) badge = 'Gadget in omaggio';
+      else if (/maratona/i.test(titleClean)) badge = 'Maratona Saga Completa';
+      else if (/anteprima/i.test(titleClean)) badge = 'Anteprima';
+      else if (/cosplay/i.test(titleClean)) badge = 'Evento Cosplay';
+
+      const parsedDates = parseUciOfferDates(`${cond} ${abs}`, todayISO);
+      if (parsedDates.length > 0 && parsedDates.every((d) => d < todayISO)) continue;
+
+      const validity = cond || abs || titleClean;
+
+      for (const slug of linkedSlugs) {
+        if (!offersByMovieSlug.has(slug)) offersByMovieSlug.set(slug, []);
+        offersByMovieSlug.get(slug).push({
+          cinemaId: 'uci-megalo',
+          type: /maratona|cosplay/i.test(titleClean) ? 'evento' : 'promo',
+          badge,
+          validity,
+          dates: parsedDates.filter((d) => dateSet.has(d)),
+          description: abs && cond && abs !== cond ? `${titleClean} — ${abs}` : titleClean,
+          url: `https://ucicinemas.it/promozioni/offerte/${off.slug}`,
+        });
+      }
+    }
+  } catch {
+    // ignore
+  }
+  return offersByMovieSlug;
+}
+
+function parseUciDayHtmlIntoMap(day, html, filmsBySlug) {
+  const rsc = extractRscText(html);
+  const itemsMap = new Map();
+  const itemsIdx = rsc.indexOf('"items":[{"item_id":');
+  if (itemsIdx !== -1) {
+    const arrStr = extractBalancedJson(rsc, itemsIdx + '"items":'.length);
+    if (arrStr) {
+      try {
+        for (const it of JSON.parse(arrStr)) {
+          itemsMap.set(it.item_id, it);
+        }
+      } catch {
+        // ignore
+      }
+    }
+  }
+
+  const $ = cheerio.load(html);
+  const processedSlugsForDay = new Set();
+
+  $('div[id]').each((_, el) => {
+    const slug = $(el).attr('id');
+    if (!slug || processedSlugsForDay.has(slug)) return;
+    const $card = $(el);
+    const $showLinks = $card.find(`a[href^="/movies/${slug}/acquista/"]`);
+    if ($showLinks.length === 0) return;
+
+    processedSlugsForDay.add(slug);
+    const itemMeta = itemsMap.get(slug);
+    const rawTitle =
+      itemMeta?.item_name || $card.find('h2').first().text().replace(/\s+/g, ' ').trim();
+    if (!rawTitle) return;
+
+    let poster = '';
+    const bgStyle = $card.find('[style*="background-image"]').first().attr('style') || '';
+    const bgMatch = bgStyle.match(/url\((?:&quot;|"|')?(https?:\/\/[^)"'&]+)(?:&quot;|"|')?\)/i);
+    if (bgMatch) poster = bgMatch[1];
+
+    const synopsis = $card
+      .find('[data-slot="safe-html"]')
+      .first()
+      .text()
+      .replace(/Si ricorda che il film inizia circa \d+ minuti dopo.*$/i, '')
+      .replace(/^CONTENUTO ALTERNATIVO\s*/i, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+
+    const genres = itemMeta?.item_category3
+      ? itemMeta.item_category3.split(',').map(capitalizeGenre).filter(Boolean)
+      : [];
+
+    if (!filmsBySlug.has(slug)) {
+      filmsBySlug.set(slug, {
+        cinemaId: 'uci-megalo',
+        slug,
+        rawTitle,
+        poster,
+        url: `https://ucicinemas.it/film/${slug}`,
+        durationMinutes: null,
+        genres,
+        synopsis: synopsis.slice(0, 360),
+        events: [],
+        showtimesByDate: {},
+      });
+    }
+
+    const entry = filmsBySlug.get(slug);
+    if (!entry.poster && poster) entry.poster = poster;
+    if (!entry.genres.length && genres.length) entry.genres = genres;
+
+    if (!entry.showtimesByDate[day]) entry.showtimesByDate[day] = [];
+
+    $card.find('.border-t-blue-5 > div > div').each((__, fmtBlock) => {
+      const $blk = $(fmtBlock);
+      const fmtLabel = $blk.find('> div').first().text().replace(/\s+/g, ' ').trim() || '2D';
+      $blk.find(`a[href^="/movies/${slug}/acquista/"]`).each((___, aEl) => {
+        const $a = $(aEl);
+        const time = $a.text().trim();
+        const href = $a.attr('href') || '';
+        const price = $a.parent().find('.text-accent').text().replace(/\s+/g, ' ').trim();
+        if (/^\d{2}:\d{2}$/.test(time)) {
+          entry.showtimesByDate[day].push({
+            time,
+            format: fmtLabel,
+            ...(price ? { price } : {}),
+            bookingUrl: `https://ucicinemas.it${href}`,
+          });
+        }
+      });
+    });
+
+    if (!entry.showtimesByDate[day].length) {
+      $showLinks.each((__, aEl) => {
+        const $a = $(aEl);
+        const time = $a.text().trim();
+        const href = $a.attr('href') || '';
+        const price = $a.parent().find('.text-accent').text().replace(/\s+/g, ' ').trim();
+        if (/^\d{2}:\d{2}$/.test(time)) {
+          entry.showtimesByDate[day].push({
+            time,
+            format: '2D',
+            ...(price ? { price } : {}),
+            bookingUrl: `https://ucicinemas.it${href}`,
+          });
+        }
+      });
+    }
+  });
+}
+
+async function scrapeUciMegaloFetch(allowedDates) {
   const todayISO = allowedDates[0];
   const dateSet = new Set(allowedDates);
 
@@ -642,78 +841,7 @@ async function scrapeUciMegalo(allowedDates) {
   if (!availableDays.length) availableDays = allowedDates;
 
   const caEventSlugs = new Set([...caHtml.matchAll(/\/film\/([a-z0-9-]+)/g)].map((m) => m[1]));
-
-  const offersByMovieSlug = new Map();
-  if (offersHtml) {
-    const offersRsc = extractRscText(offersHtml);
-    const offersIdx = offersRsc.indexOf('"offers":[');
-    if (offersIdx !== -1) {
-      const arrJson = extractBalancedJson(offersRsc, offersIdx + '"offers":'.length);
-      if (arrJson) {
-        try {
-          const offers = JSON.parse(arrJson);
-          for (const off of offers) {
-            if (!off.title) continue;
-            const titleClean = decodeHtmlText(off.title);
-            const abs = decodeHtmlText(off.abstract || '');
-            const cond = decodeHtmlText(off.condensed_abstract || '');
-            const textBlob = `${titleClean} ${abs} ${cond}`;
-
-            const isPromoEvent =
-              /poster|omaggio|gadget|maratona|ticket esclusivo|artwork|cosplay|anteprima|menù da collezione/i.test(
-                textBlob
-              );
-            if (!isPromoEvent) continue;
-
-            if (Array.isArray(off.theatres) && off.theatres.length > 0) {
-              const hasMegalo = off.theatres.some((t) =>
-                /megalo/i.test(typeof t === 'string' ? t : t?.slug || JSON.stringify(t))
-              );
-              if (!hasMegalo) continue;
-            }
-
-            const linkedSlugs = new Set();
-            const ctaSlug = off.cta_link?.match(/\/film\/([a-z0-9-]+)/)?.[1];
-            if (ctaSlug) linkedSlugs.add(ctaSlug);
-            if (Array.isArray(off.movies)) {
-              for (const mv of off.movies) {
-                if (mv?.slug) linkedSlugs.add(mv.slug);
-              }
-            }
-            if (!linkedSlugs.size) continue;
-
-            let badge = 'Promo UCI';
-            if (/poster/i.test(titleClean)) badge = 'Poster esclusivo in omaggio';
-            else if (/menù da collezione/i.test(titleClean)) badge = 'Menù e gadget da collezione';
-            else if (/gadget|ticket esclusivo/i.test(textBlob)) badge = 'Gadget in omaggio';
-            else if (/maratona/i.test(titleClean)) badge = 'Maratona Saga Completa';
-            else if (/anteprima/i.test(titleClean)) badge = 'Anteprima';
-            else if (/cosplay/i.test(titleClean)) badge = 'Evento Cosplay';
-
-            const parsedDates = parseUciOfferDates(`${cond} ${abs}`, todayISO);
-            if (parsedDates.length > 0 && parsedDates.every((d) => d < todayISO)) continue;
-
-            const validity = cond || abs || titleClean;
-
-            for (const slug of linkedSlugs) {
-              if (!offersByMovieSlug.has(slug)) offersByMovieSlug.set(slug, []);
-              offersByMovieSlug.get(slug).push({
-                cinemaId: 'uci-megalo',
-                type: /maratona|cosplay/i.test(titleClean) ? 'evento' : 'promo',
-                badge,
-                validity,
-                dates: parsedDates.filter((d) => dateSet.has(d)),
-                description: abs && cond && abs !== cond ? `${titleClean} — ${abs}` : titleClean,
-                url: `https://ucicinemas.it/promozioni/offerte/${off.slug}`,
-              });
-            }
-          }
-        } catch {
-          // ignore
-        }
-      }
-    }
-  }
+  const offersByMovieSlug = parseUciOffersHtml(offersHtml, todayISO, dateSet);
 
   const dayResults = await mapConcurrent(availableDays, 4, async (day) => {
     const html =
@@ -724,115 +852,8 @@ async function scrapeUciMegalo(allowedDates) {
   });
 
   const filmsBySlug = new Map();
-
   for (const { day, html } of dayResults) {
-    const rsc = extractRscText(html);
-    const itemsMap = new Map();
-    const itemsIdx = rsc.indexOf('"items":[{"item_id":');
-    if (itemsIdx !== -1) {
-      const arrStr = extractBalancedJson(rsc, itemsIdx + '"items":'.length);
-      if (arrStr) {
-        try {
-          for (const it of JSON.parse(arrStr)) {
-            itemsMap.set(it.item_id, it);
-          }
-        } catch {
-          // ignore
-        }
-      }
-    }
-
-    const $ = cheerio.load(html);
-    const processedSlugsForDay = new Set();
-
-    $('div[id]').each((_, el) => {
-      const slug = $(el).attr('id');
-      if (!slug || processedSlugsForDay.has(slug)) return;
-      const $card = $(el);
-      const $showLinks = $card.find(`a[href^="/movies/${slug}/acquista/"]`);
-      if ($showLinks.length === 0) return;
-
-      processedSlugsForDay.add(slug);
-      const itemMeta = itemsMap.get(slug);
-      const rawTitle =
-        itemMeta?.item_name || $card.find('h2').first().text().replace(/\s+/g, ' ').trim();
-      if (!rawTitle) return;
-
-      let poster = '';
-      const bgStyle = $card.find('[style*="background-image"]').first().attr('style') || '';
-      const bgMatch = bgStyle.match(/url\((?:&quot;|"|')?(https?:\/\/[^)"'&]+)(?:&quot;|"|')?\)/i);
-      if (bgMatch) poster = bgMatch[1];
-
-      const synopsis = $card
-        .find('[data-slot="safe-html"]')
-        .first()
-        .text()
-        .replace(/Si ricorda che il film inizia circa \d+ minuti dopo.*$/i, '')
-        .replace(/^CONTENUTO ALTERNATIVO\s*/i, '')
-        .replace(/\s+/g, ' ')
-        .trim();
-
-      const genres = itemMeta?.item_category3
-        ? itemMeta.item_category3.split(',').map(capitalizeGenre).filter(Boolean)
-        : [];
-
-      if (!filmsBySlug.has(slug)) {
-        filmsBySlug.set(slug, {
-          cinemaId: 'uci-megalo',
-          slug,
-          rawTitle,
-          poster,
-          url: `https://ucicinemas.it/film/${slug}`,
-          durationMinutes: null,
-          genres,
-          synopsis: synopsis.slice(0, 360),
-          events: [],
-          showtimesByDate: {},
-        });
-      }
-
-      const entry = filmsBySlug.get(slug);
-      if (!entry.poster && poster) entry.poster = poster;
-      if (!entry.genres.length && genres.length) entry.genres = genres;
-
-      if (!entry.showtimesByDate[day]) entry.showtimesByDate[day] = [];
-
-      $card.find('.border-t-blue-5 > div > div').each((__, fmtBlock) => {
-        const $blk = $(fmtBlock);
-        const fmtLabel = $blk.find('> div').first().text().replace(/\s+/g, ' ').trim() || '2D';
-        $blk.find(`a[href^="/movies/${slug}/acquista/"]`).each((___, aEl) => {
-          const $a = $(aEl);
-          const time = $a.text().trim();
-          const href = $a.attr('href') || '';
-          const price = $a.parent().find('.text-accent').text().replace(/\s+/g, ' ').trim();
-          if (/^\d{2}:\d{2}$/.test(time)) {
-            entry.showtimesByDate[day].push({
-              time,
-              format: fmtLabel,
-              ...(price ? { price } : {}),
-              bookingUrl: `https://ucicinemas.it${href}`,
-            });
-          }
-        });
-      });
-
-      if (!entry.showtimesByDate[day].length) {
-        $showLinks.each((__, aEl) => {
-          const $a = $(aEl);
-          const time = $a.text().trim();
-          const href = $a.attr('href') || '';
-          const price = $a.parent().find('.text-accent').text().replace(/\s+/g, ' ').trim();
-          if (/^\d{2}:\d{2}$/.test(time)) {
-            entry.showtimesByDate[day].push({
-              time,
-              format: '2D',
-              ...(price ? { price } : {}),
-              bookingUrl: `https://ucicinemas.it${href}`,
-            });
-          }
-        });
-      }
-    });
+    parseUciDayHtmlIntoMap(day, html, filmsBySlug);
   }
 
   await mapConcurrent([...filmsBySlug.values()], 5, async (entry) => {
@@ -885,6 +906,135 @@ async function scrapeUciMegalo(allowedDates) {
   return [...filmsBySlug.values()];
 }
 
+async function scrapeUciMegaloBrowser(allowedDates) {
+  const todayISO = allowedDates[0];
+  const dateSet = new Set(allowedDates);
+  const { browser, context } = await launchBrowserContext();
+
+  try {
+    const page = await context.newPage();
+    await page.goto('https://ucicinemas.it/cinema/uci-cinemas-megalo', {
+      waitUntil: 'domcontentloaded',
+      timeout: 30000,
+    });
+    await page.waitForTimeout(3000);
+
+    const baseHtml = await page.content();
+    const baseRsc = extractRscText(baseHtml);
+    const daysMatch = baseRsc.match(/"days":(\[[^\]]+\])/);
+    let availableDays = [];
+    if (daysMatch) {
+      try {
+        availableDays = JSON.parse(daysMatch[1]).filter((d) => dateSet.has(d));
+      } catch {
+        availableDays = [];
+      }
+    }
+    if (!availableDays.length) availableDays = allowedDates;
+
+    const { caHtml, offersHtml, dayHtmls } = await page.evaluate(async (days) => {
+      const fetchStr = async (u) => {
+        try {
+          const r = await fetch(u, { credentials: 'include' });
+          return r.ok ? await r.text() : '';
+        } catch {
+          return '';
+        }
+      };
+      const [caHtml, offersHtml] = await Promise.all([
+        fetchStr('/programs/ca-film-evento'),
+        fetchStr('/offerte'),
+      ]);
+      const dayHtmls = {};
+      for (const d of days) {
+        dayHtmls[d] = await fetchStr(`/cinema/uci-cinemas-megalo?day=${d}`);
+      }
+      return { caHtml, offersHtml, dayHtmls };
+    }, availableDays);
+
+    const caEventSlugs = new Set([...caHtml.matchAll(/\/film\/([a-z0-9-]+)/g)].map((m) => m[1]));
+    const offersByMovieSlug = parseUciOffersHtml(offersHtml, todayISO, dateSet);
+    const filmsBySlug = new Map();
+
+    for (const d of availableDays) {
+      const html = dayHtmls[d] || (d === availableDays[0] ? baseHtml : '');
+      if (html) parseUciDayHtmlIntoMap(d, html, filmsBySlug);
+    }
+
+    const slugs = [...filmsBySlug.keys()];
+    if (slugs.length > 0) {
+      const filmHtmls = await page.evaluate(async (slugList) => {
+        const out = {};
+        for (const slug of slugList) {
+          try {
+            const r = await fetch(`/film/${slug}`, { credentials: 'include' });
+            if (r.ok) out[slug] = await r.text();
+          } catch {
+            // ignore
+          }
+        }
+        return out;
+      }, slugs);
+
+      for (const entry of filmsBySlug.values()) {
+        const fHtml = filmHtmls[entry.slug] || '';
+        const ldMatch = fHtml.match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i);
+        if (ldMatch) {
+          try {
+            const ld = JSON.parse(ldMatch[1]);
+            const dur = parseIsoDuration(ld.duration);
+            if (dur) entry.durationMinutes = dur;
+            if (!entry.genres.length && Array.isArray(ld.genre)) {
+              entry.genres = ld.genre.map(capitalizeGenre).filter(Boolean);
+            }
+            if (!entry.poster && ld.image) entry.poster = ld.image;
+          } catch {
+            // ignore
+          }
+        }
+
+        if (caEventSlugs.has(entry.slug) || /\bC\.A\.$/i.test(entry.rawTitle)) {
+          entry.events.push({
+            cinemaId: 'uci-megalo',
+            type: 'evento',
+            badge: 'Film Evento (C.A.)',
+            validity: 'Proiezione Contenuto Alternativo UCI',
+            dates: Object.keys(entry.showtimesByDate),
+            description: entry.rawTitle,
+            url: entry.url,
+          });
+        }
+
+        const extraOffers = offersByMovieSlug.get(entry.slug) || [];
+        const playingDates = new Set(Object.keys(entry.showtimesByDate));
+        for (const off of extraOffers) {
+          if (!entry.events.some((e) => e.badge === off.badge && e.validity === off.validity)) {
+            const scopedDates = off.dates.length
+              ? off.dates.filter((d) => playingDates.has(d))
+              : [...playingDates];
+            entry.events.push({ ...off, dates: scopedDates });
+          }
+        }
+      }
+    }
+
+    return [...filmsBySlug.values()];
+  } finally {
+    await browser.close();
+  }
+}
+
+async function scrapeUciMegalo(allowedDates) {
+  console.log('Scraping UCI Cinemas Megalò (Chieti)...');
+  try {
+    const entries = await scrapeUciMegaloFetch(allowedDates);
+    if (entries.length > 0) return entries;
+  } catch (err) {
+    console.warn(`[uci-megalo] fetch diretto fallito (${err.message}), provo browser headless...`);
+  }
+  return scrapeUciMegaloBrowser(allowedDates);
+}
+
 // ============================================================================
 // 3. THE SPACE CINEMA (MONTESILVANO) - thespacecinema.it
 // ============================================================================
@@ -912,6 +1062,115 @@ function collectTheSpaceArticles(node, out = []) {
   }
   for (const v of Object.values(node)) collectTheSpaceArticles(v, out);
   return out;
+}
+
+function parseTheSpaceArticleHtml(url, listedTitle, html, todayISO, dateSet) {
+  const promos = [];
+  const ndMatch = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  if (!ndMatch) return promos;
+  const nd = JSON.parse(ndMatch[1]);
+  const mainPl = nd.props?.pageProps?.layoutData?.sitecore?.route?.placeholders?.['jss-main'];
+  const rawTexts = collectSitecoreTexts(mainPl);
+  const cleanTexts = rawTexts
+    .map((t) => decodeHtmlText(t))
+    .filter((t) => t.length > 25 && !/newsletter|cookie|privacy/i.test(t));
+
+  const fullText = cleanTexts.join(' ');
+  if (!fullText) return promos;
+
+  const slug = url.split('/').pop();
+
+  if (slug === 'dune-parte-tre') {
+    if (/Montesilvano/i.test(fullText)) {
+      const mTimes = fullText.match(
+        /Montesilvano[^:]*:\s*Dune Parte Uno ore (\d{2}:\d{2})\s*Dune Parte Due ore (\d{2}:\d{2})\s*Anteprima Dune Parte Tre ore (\d{2}:\d{2})/i
+      );
+      promos.push({
+        filmKey: 'dune parte tre',
+        cinemaId: 'the-space',
+        type: 'evento',
+        badge: 'Maratona Dune (3 film)',
+        validity: mTimes
+          ? `Mar 15 Dic a Montesilvano: Parte 1 (${mTimes[1]}), Parte 2 (${mTimes[2]}), Anteprima Parte 3 (${mTimes[3]})`
+          : 'Mar 15 Dic: intera trilogia di Dune sul grande schermo',
+        dates: dateSet.has('2026-12-15') ? ['2026-12-15'] : [],
+        description:
+          'Biglietto valido per tutti e tre i film della maratona (o anche solo per l’anteprima di Dune: Parte Tre).',
+        url,
+      });
+    }
+    if (/DUNE: PARTE DUE \(RE-RELEASE\)/i.test(fullText)) {
+      promos.push({
+        filmKey: 'dune parte due',
+        cinemaId: 'the-space',
+        type: 'promo',
+        badge: 'Contenuto inedito Dune 3',
+        validity: 'Dal 12 Dic: contenuto inedito di Dune: Parte Tre a fine proiezione',
+        dates: [],
+        description:
+          'Al termine di ogni spettacolo di Dune: Parte Due è incluso un contenuto inedito di Dune: Parte Tre.',
+        url,
+      });
+    }
+    return promos;
+  }
+
+  const singleDayMatch = fullText.match(
+    /Acquista online[^.]{0,90}?(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\s+(\d{1,2})\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)[^.]*?e ricevi\s+([^.!]+)[.!]/i
+  );
+
+  if (singleDayMatch) {
+    const targetISO = resolveItalianDayMonthToISO(singleDayMatch[1], singleDayMatch[2], todayISO);
+    if (targetISO && targetISO < todayISO) return promos;
+
+    const rewardRaw = singleDayMatch[3].replace(/\s+/g, ' ').trim();
+    let badge = 'Gadget in omaggio';
+    if (/character ticket/i.test(rewardRaw)) badge = 'Character Ticket in omaggio';
+    else if (/poster/i.test(rewardRaw)) badge = 'Poster in omaggio';
+    else if (/card/i.test(rewardRaw)) badge = 'Card esclusiva in omaggio';
+    else if (/sticker/i.test(rewardRaw)) badge = 'Sticker in omaggio';
+    else if (/tovaglietta/i.test(rewardRaw)) badge = 'Tovaglietta in omaggio';
+
+    const sentenceMatch = fullText.match(/Acquista online[^.!]+[.!]/i);
+    const targetLabel = targetISO ? formatShortItDate(targetISO) : `${singleDayMatch[1]} ${singleDayMatch[2]}`;
+
+    promos.push({
+      filmKey: normalizeTitleKey(listedTitle.replace(/^(gadget|menù|menu)\s+/i, '')),
+      cinemaId: 'the-space',
+      type: 'promo',
+      badge,
+      validity: `Solo ${targetLabel} (acquisto online)`,
+      dates: targetISO && dateSet.has(targetISO) ? [targetISO] : [],
+      description: sentenceMatch ? sentenceMatch[0].trim() : fullText.slice(0, 200),
+      url,
+    });
+    return promos;
+  }
+
+  if (/^men[uù]/i.test(listedTitle) || slug.startsWith('menu-')) {
+    const startMatch = fullText.match(
+      /Da\s+(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\s+(\d{1,2})\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)/i
+    );
+    const startISO = startMatch
+      ? resolveItalianDayMonthToISO(startMatch[1], startMatch[2], todayISO)
+      : null;
+    if (startISO && startISO < addDaysISO(todayISO, -30)) return promos;
+
+    const menuSentence = fullText.match(/[^.]*(?:menù|bucket|cup|tovaglietta)[^.]*\./i)?.[0]?.trim();
+    const startLabel = startISO ? `dal ${formatShortItDate(startISO)}` : '';
+    promos.push({
+      filmKey: normalizeTitleKey(listedTitle.replace(/^(gadget|menù|menu)\s+/i, '')),
+      cinemaId: 'the-space',
+      type: 'promo',
+      badge: 'Menù / Gadget al bar',
+      validity: `Al bar ${startLabel} fino a esaurimento scorte`.replace(/\s+/g, ' ').trim(),
+      dates: [],
+      description: menuSentence || listedTitle,
+      url,
+    });
+  }
+
+  return promos;
 }
 
 async function fetchTheSpacePromos(todayISO, dateSet, cookieHeader) {
@@ -962,110 +1221,8 @@ async function fetchTheSpacePromos(todayISO, dateSet, cookieHeader) {
   await mapConcurrent(urlsToFetch, 5, async (url) => {
     try {
       const html = await fetchText(url, { headers: extraHeaders });
-      const ndMatch = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
-      if (!ndMatch) return;
-      const nd = JSON.parse(ndMatch[1]);
-      const mainPl = nd.props?.pageProps?.layoutData?.sitecore?.route?.placeholders?.['jss-main'];
-      const rawTexts = collectSitecoreTexts(mainPl);
-      const cleanTexts = rawTexts
-        .map((t) => decodeHtmlText(t))
-        .filter((t) => t.length > 25 && !/newsletter|cookie|privacy/i.test(t));
-
-      const fullText = cleanTexts.join(' ');
-      if (!fullText) return;
-
-      const slug = url.split('/').pop();
-      const listedTitle = candidateUrls.get(url) || slug.replace(/-/g, ' ');
-
-      if (slug === 'dune-parte-tre') {
-        if (/Montesilvano/i.test(fullText)) {
-          const mTimes = fullText.match(
-            /Montesilvano[^:]*:\s*Dune Parte Uno ore (\d{2}:\d{2})\s*Dune Parte Due ore (\d{2}:\d{2})\s*Anteprima Dune Parte Tre ore (\d{2}:\d{2})/i
-          );
-          promos.push({
-            filmKey: 'dune parte tre',
-            cinemaId: 'the-space',
-            type: 'evento',
-            badge: 'Maratona Dune (3 film)',
-            validity: mTimes
-              ? `Mar 15 Dic a Montesilvano: Parte 1 (${mTimes[1]}), Parte 2 (${mTimes[2]}), Anteprima Parte 3 (${mTimes[3]})`
-              : 'Mar 15 Dic: intera trilogia di Dune sul grande schermo',
-            dates: dateSet.has('2026-12-15') ? ['2026-12-15'] : [],
-            description:
-              'Biglietto valido per tutti e tre i film della maratona (o anche solo per l’anteprima di Dune: Parte Tre).',
-            url,
-          });
-        }
-        if (/DUNE: PARTE DUE \(RE-RELEASE\)/i.test(fullText)) {
-          promos.push({
-            filmKey: 'dune parte due',
-            cinemaId: 'the-space',
-            type: 'promo',
-            badge: 'Contenuto inedito Dune 3',
-            validity: 'Dal 12 Dic: contenuto inedito di Dune: Parte Tre a fine proiezione',
-            dates: [],
-            description:
-              'Al termine di ogni spettacolo di Dune: Parte Due è incluso un contenuto inedito di Dune: Parte Tre.',
-            url,
-          });
-        }
-        return;
-      }
-
-      const singleDayMatch = fullText.match(
-        /Acquista online[^.]{0,90}?(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\s+(\d{1,2})\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)[^.]*?e ricevi\s+([^.!]+)[.!]/i
-      );
-
-      if (singleDayMatch) {
-        const targetISO = resolveItalianDayMonthToISO(singleDayMatch[1], singleDayMatch[2], todayISO);
-        if (targetISO && targetISO < todayISO) return;
-
-        const rewardRaw = singleDayMatch[3].replace(/\s+/g, ' ').trim();
-        let badge = 'Gadget in omaggio';
-        if (/character ticket/i.test(rewardRaw)) badge = 'Character Ticket in omaggio';
-        else if (/poster/i.test(rewardRaw)) badge = 'Poster in omaggio';
-        else if (/card/i.test(rewardRaw)) badge = 'Card esclusiva in omaggio';
-        else if (/sticker/i.test(rewardRaw)) badge = 'Sticker in omaggio';
-        else if (/tovaglietta/i.test(rewardRaw)) badge = 'Tovaglietta in omaggio';
-
-        const sentenceMatch = fullText.match(/Acquista online[^.!]+[.!]/i);
-        const targetLabel = targetISO ? formatShortItDate(targetISO) : `${singleDayMatch[1]} ${singleDayMatch[2]}`;
-
-        promos.push({
-          filmKey: normalizeTitleKey(listedTitle.replace(/^(gadget|menù|menu)\s+/i, '')),
-          cinemaId: 'the-space',
-          type: 'promo',
-          badge,
-          validity: `Solo ${targetLabel} (acquisto online)`,
-          dates: targetISO && dateSet.has(targetISO) ? [targetISO] : [],
-          description: sentenceMatch ? sentenceMatch[0].trim() : fullText.slice(0, 200),
-          url,
-        });
-        return;
-      }
-
-      if (/^men[uù]/i.test(listedTitle) || slug.startsWith('menu-')) {
-        const startMatch = fullText.match(
-          /Da\s+(?:lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica)\s+(\d{1,2})\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)/i
-        );
-        const startISO = startMatch
-          ? resolveItalianDayMonthToISO(startMatch[1], startMatch[2], todayISO)
-          : null;
-        if (startISO && startISO < addDaysISO(todayISO, -30)) return;
-
-        const menuSentence = fullText.match(/[^.]*(?:menù|bucket|cup|tovaglietta)[^.]*\./i)?.[0]?.trim();
-        const startLabel = startISO ? `dal ${formatShortItDate(startISO)}` : '';
-        promos.push({
-          filmKey: normalizeTitleKey(listedTitle.replace(/^(gadget|menù|menu)\s+/i, '')),
-          cinemaId: 'the-space',
-          type: 'promo',
-          badge: 'Menù / Gadget al bar',
-          validity: `Al bar ${startLabel} fino a esaurimento scorte`.replace(/\s+/g, ' ').trim(),
-          dates: [],
-          description: menuSentence || listedTitle,
-          url,
-        });
-      }
+      const listedTitle = candidateUrls.get(url) || url.split('/').pop().replace(/-/g, ' ');
+      promos.push(...parseTheSpaceArticleHtml(url, listedTitle, html, todayISO, dateSet));
     } catch {
       // ignore
     }
@@ -1074,12 +1231,164 @@ async function fetchTheSpacePromos(todayISO, dateSet, cookieHeader) {
   return promos;
 }
 
-async function scrapeTheSpaceMontesilvano(allowedDates) {
-  console.log('Scraping The Space Cinema (Montesilvano)...');
+function buildTheSpaceEntriesFromJson(filmsJson, newsPromos, dateSet) {
+  const results = [];
+  for (const f of filmsJson?.result || []) {
+    const showtimesByDate = {};
+    const midnightDates = new Set();
+    const midnightTimes = [];
+    let hasLive = false;
+
+    for (const sg of f.showingGroups || []) {
+      const groupDate = (sg.date || '').slice(0, 10);
+      for (const s of sg.sessions || []) {
+        const sessionDate = (s.startTime || '').slice(0, 10) || groupDate;
+        if (!dateSet.has(sessionDate)) continue;
+
+        const time = (s.startTime || '').slice(11, 16);
+        if (!/^\d{2}:\d{2}$/.test(time)) continue;
+
+        const attrs = s.attributes || [];
+        const formats = attrs
+          .filter((a) => a.attributeType === 'Session' && a.name)
+          .map((a) => a.name.trim());
+        const lang = attrs.find((a) => a.attributeType === 'Language')?.name || '';
+        const specials = attrs
+          .filter((a) => a.attributeType === 'Session_Special' && a.name)
+          .map((a) => a.name.trim());
+
+        const tags = [];
+        if (/lingua originale/i.test(lang)) tags.push('V.O.');
+        if (s.isMidnightSession) {
+          tags.push('Mezzanotte');
+          midnightDates.add(sessionDate);
+          midnightTimes.push(`${formatShortItDate(sessionDate)} ${time}`);
+        }
+        for (const sp of specials) {
+          tags.push(sp);
+          if (/diretta/i.test(sp)) hasLive = true;
+        }
+
+        const formatStr = formats.length ? formats.join(' • ') : '2D';
+        if (!showtimesByDate[sessionDate]) showtimesByDate[sessionDate] = [];
+        showtimesByDate[sessionDate].push({
+          time,
+          format: formatStr,
+          ...(tags.length ? { tags } : {}),
+          ...(s.formattedPrice ? { price: s.formattedPrice } : {}),
+          bookingUrl: s.bookingUrl
+            ? `https://www.thespacecinema.it${s.bookingUrl}`
+            : f.filmUrl || OFFICIAL_CINEMA_URLS['the-space'],
+        });
+      }
+    }
+
+    if (Object.keys(showtimesByDate).length === 0) continue;
+
+    const events = [];
+    const attrNames = new Set((f.filmAttributes || []).map((a) => a.name));
+
+    if (attrNames.has('BACK ON THE BIG SCREEN')) {
+      events.push({
+        cinemaId: 'the-space',
+        type: 'evento',
+        badge: 'Back on the Big Screen',
+        validity: 'Iniziativa classici sul grande schermo',
+        dates: Object.keys(showtimesByDate),
+        description: `${cleanDisplayTitle(f.filmTitle)} torna al cinema per l'iniziativa Back on the Big Screen`,
+        url: 'https://www.thespacecinema.it/iniziative/back-on-the-big-screen',
+      });
+    }
+    if (attrNames.has('EXTRA')) {
+      events.push({
+        cinemaId: 'the-space',
+        type: 'evento',
+        badge: 'Evento Extra',
+        validity: 'Rassegna speciale The Space Extra',
+        dates: Object.keys(showtimesByDate),
+        description: `${cleanDisplayTitle(f.filmTitle)} — Rassegna Extra The Space`,
+        url: f.filmUrl || OFFICIAL_CINEMA_URLS['the-space'],
+      });
+    }
+    if (attrNames.has('CINEMAPARK')) {
+      events.push({
+        cinemaId: 'the-space',
+        type: 'promo',
+        badge: 'CinemaPark Famiglie',
+        validity: 'Tariffa speciale per famiglie',
+        dates: Object.keys(showtimesByDate),
+        description: 'Film per famiglie aderente alla tariffa CinemaPark',
+        url: f.filmUrl || OFFICIAL_CINEMA_URLS['the-space'],
+      });
+    }
+    if (hasLive) {
+      events.push({
+        cinemaId: 'the-space',
+        type: 'evento',
+        badge: 'Diretta Live',
+        validity: 'Proiezione evento in diretta',
+        dates: Object.keys(showtimesByDate),
+        description: `${cleanDisplayTitle(f.filmTitle)} — Evento in diretta`,
+        url: f.filmUrl || OFFICIAL_CINEMA_URLS['the-space'],
+      });
+    }
+    if (midnightDates.size > 0) {
+      events.push({
+        cinemaId: 'the-space',
+        type: 'evento',
+        badge: 'Anteprima Mezzanotte',
+        validity: midnightTimes.join(', '),
+        dates: [...midnightDates],
+        description: `${cleanDisplayTitle(f.filmTitle)} — Proiezione speciale dopo la mezzanotte`,
+        url: f.filmUrl || OFFICIAL_CINEMA_URLS['the-space'],
+      });
+    }
+
+    const filmFullKey = normalizeTitleKey(f.filmTitle);
+    const filmHasPartOrNumber = /\b(parte\s+\w+|\d+|ii|iii|iv)\b/i.test(filmFullKey);
+    const filmMainKey = splitMainAndSubtitle(f.filmTitle).main;
+    for (const np of newsPromos) {
+      const npHasPartOrNumber = /\b(parte\s+\w+|\d+|ii|iii|iv)\b/i.test(np.filmKey);
+      const exactMatch = np.filmKey === filmFullKey;
+      const safePrefixMatch =
+        !filmHasPartOrNumber &&
+        !npHasPartOrNumber &&
+        filmMainKey.length >= 5 &&
+        (np.filmKey === filmMainKey ||
+          np.filmKey.startsWith(filmMainKey + ' ') ||
+          filmFullKey.startsWith(np.filmKey + ' '));
+      if (exactMatch || safePrefixMatch) {
+        events.push({
+          cinemaId: np.cinemaId,
+          type: np.type,
+          badge: np.badge,
+          validity: np.validity,
+          dates: np.dates,
+          description: np.description,
+          url: np.url,
+        });
+      }
+    }
+
+    results.push({
+      cinemaId: 'the-space',
+      rawTitle: f.filmTitle,
+      poster: f.posterImageSrc || '',
+      url: f.filmUrl || OFFICIAL_CINEMA_URLS['the-space'],
+      durationMinutes: f.runningTime && !f.isDurationUnknown ? Number(f.runningTime) : null,
+      genres: (f.genres || []).map(capitalizeGenre).filter(Boolean),
+      synopsis: (f.synopsisShort || '').replace(/\s+/g, ' ').trim().slice(0, 360),
+      events,
+      showtimesByDate,
+    });
+  }
+  return results;
+}
+
+async function scrapeTheSpaceFetch(allowedDates) {
   const todayISO = allowedDates[0];
   const dateSet = new Set(allowedDates);
 
-  // Warm up page cookies first (helps pass Cloudflare/session checks)
   let warmCookies = [];
   try {
     const warmRes = await fetchWithRetry('https://www.thespacecinema.it/cinema/montesilvano/al-cinema');
@@ -1125,160 +1434,111 @@ async function scrapeTheSpaceMontesilvano(allowedDates) {
   if (!filmsRes.ok) throw new Error(`The Space films failed: HTTP ${filmsRes.status}`);
   const filmsJson = await filmsRes.json();
 
-  const results = [];
-  for (const f of filmsJson.result || []) {
-    const showtimesByDate = {};
-    const midnightDates = new Set();
-    const midnightTimes = [];
-    let hasLive = false;
+  return buildTheSpaceEntriesFromJson(filmsJson, newsPromos, dateSet);
+}
 
-    for (const sg of f.showingGroups || []) {
-      const groupDate = (sg.date || '').slice(0, 10);
-      for (const s of sg.sessions || []) {
-        const sessionDate = (s.startTime || '').slice(0, 10) || groupDate;
-        if (!dateSet.has(sessionDate)) continue;
+async function scrapeTheSpaceBrowser(allowedDates) {
+  const todayISO = allowedDates[0];
+  const dateSet = new Set(allowedDates);
+  const { browser, context } = await launchBrowserContext();
 
-        const time = (s.startTime || '').slice(11, 16);
-        if (!/^\d{2}:\d{2}$/.test(time)) continue;
-
-        const attrs = s.attributes || [];
-        const formats = attrs
-          .filter((a) => a.attributeType === 'Session' && a.name)
-          .map((a) => a.name.trim());
-        const lang = attrs.find((a) => a.attributeType === 'Language')?.name || '';
-        const specials = attrs
-          .filter((a) => a.attributeType === 'Session_Special' && a.name)
-          .map((a) => a.name.trim());
-
-        const tags = [];
-        if (/lingua originale/i.test(lang)) tags.push('V.O.');
-        if (s.isMidnightSession) {
-          tags.push('Mezzanotte');
-          midnightDates.add(sessionDate);
-          midnightTimes.push(`${formatShortItDate(sessionDate)} ${time}`);
-        }
-        for (const sp of specials) {
-          tags.push(sp);
-          if (/diretta/i.test(sp)) hasLive = true;
-        }
-
-        const formatStr = formats.length ? formats.join(' • ') : '2D';
-        if (!showtimesByDate[sessionDate]) showtimesByDate[sessionDate] = [];
-        showtimesByDate[sessionDate].push({
-          time,
-          format: formatStr,
-          ...(tags.length ? { tags } : {}),
-          ...(s.formattedPrice ? { price: s.formattedPrice } : {}),
-          bookingUrl: s.bookingUrl ? `https://www.thespacecinema.it${s.bookingUrl}` : f.filmUrl,
-        });
-      }
-    }
-
-    if (Object.keys(showtimesByDate).length === 0) continue;
-
-    const events = [];
-    const attrNames = new Set((f.filmAttributes || []).map((a) => a.name));
-
-    if (attrNames.has('BACK ON THE BIG SCREEN')) {
-      events.push({
-        cinemaId: 'the-space',
-        type: 'evento',
-        badge: 'Back on the Big Screen',
-        validity: 'Iniziativa classici sul grande schermo',
-        dates: Object.keys(showtimesByDate),
-        description: `${cleanDisplayTitle(f.filmTitle)} torna al cinema per l'iniziativa Back on the Big Screen`,
-        url: 'https://www.thespacecinema.it/iniziative/back-on-the-big-screen',
-      });
-    }
-    if (attrNames.has('EXTRA')) {
-      events.push({
-        cinemaId: 'the-space',
-        type: 'evento',
-        badge: 'Evento Extra',
-        validity: 'Rassegna speciale The Space Extra',
-        dates: Object.keys(showtimesByDate),
-        description: `${cleanDisplayTitle(f.filmTitle)} — Rassegna Extra The Space`,
-        url: f.filmUrl || 'https://www.thespacecinema.it/cinema/montesilvano/al-cinema',
-      });
-    }
-    if (attrNames.has('CINEMAPARK')) {
-      events.push({
-        cinemaId: 'the-space',
-        type: 'promo',
-        badge: 'CinemaPark Famiglie',
-        validity: 'Tariffa speciale per famiglie',
-        dates: Object.keys(showtimesByDate),
-        description: 'Film per famiglie aderente alla tariffa CinemaPark',
-        url: f.filmUrl || 'https://www.thespacecinema.it/cinema/montesilvano/al-cinema',
-      });
-    }
-    if (hasLive) {
-      events.push({
-        cinemaId: 'the-space',
-        type: 'evento',
-        badge: 'Diretta Live',
-        validity: 'Proiezione evento in diretta',
-        dates: Object.keys(showtimesByDate),
-        description: `${cleanDisplayTitle(f.filmTitle)} — Evento in diretta`,
-        url: f.filmUrl,
-      });
-    }
-    if (midnightDates.size > 0) {
-      events.push({
-        cinemaId: 'the-space',
-        type: 'evento',
-        badge: 'Anteprima Mezzanotte',
-        validity: midnightTimes.join(', '),
-        dates: [...midnightDates],
-        description: `${cleanDisplayTitle(f.filmTitle)} — Proiezione speciale dopo la mezzanotte`,
-        url: f.filmUrl,
-      });
-    }
-
-    const filmFullKey = normalizeTitleKey(f.filmTitle);
-    const filmHasPartOrNumber = /\b(parte\s+\w+|\d+|ii|iii|iv)\b/i.test(filmFullKey);
-    const filmMainKey = splitMainAndSubtitle(f.filmTitle).main;
-    for (const np of newsPromos) {
-      const npHasPartOrNumber = /\b(parte\s+\w+|\d+|ii|iii|iv)\b/i.test(np.filmKey);
-      const exactMatch = np.filmKey === filmFullKey;
-      const safePrefixMatch =
-        !filmHasPartOrNumber &&
-        !npHasPartOrNumber &&
-        filmMainKey.length >= 5 &&
-        (np.filmKey === filmMainKey ||
-          np.filmKey.startsWith(filmMainKey + ' ') ||
-          filmFullKey.startsWith(np.filmKey + ' '));
-      if (exactMatch || safePrefixMatch) {
-        events.push({
-          cinemaId: np.cinemaId,
-          type: np.type,
-          badge: np.badge,
-          validity: np.validity,
-          dates: np.dates,
-          description: np.description,
-          url: np.url,
-        });
-      }
-    }
-
-    results.push({
-      cinemaId: 'the-space',
-      rawTitle: f.filmTitle,
-      poster: f.posterImageSrc || '',
-      url: f.filmUrl || 'https://www.thespacecinema.it/cinema/montesilvano/al-cinema',
-      durationMinutes: f.runningTime && !f.isDurationUnknown ? Number(f.runningTime) : null,
-      genres: (f.genres || []).map(capitalizeGenre).filter(Boolean),
-      synopsis: (f.synopsisShort || '').replace(/\s+/g, ' ').trim().slice(0, 360),
-      events,
-      showtimesByDate,
+  try {
+    const page = await context.newPage();
+    await page.goto('https://www.thespacecinema.it/cinema/montesilvano/al-cinema', {
+      waitUntil: 'domcontentloaded',
+      timeout: 30000,
     });
-  }
+    await page.waitForTimeout(3500);
 
-  return results;
+    const payload = await page.evaluate(async () => {
+      const auth = await fetch('/api/microservice/auth/token', {
+        method: 'POST',
+        credentials: 'include',
+        headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+      });
+      if (!auth.ok) return { error: `auth ${auth.status}` };
+      const films = await fetch('/api/microservice/showings/cinemas/1026/films', {
+        credentials: 'include',
+        headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+      });
+      if (!films.ok) return { error: `films ${films.status}` };
+      const filmsJson = await films.json();
+      let ncHtml = '';
+      try {
+        const nc = await fetch('/notizie-concorsi', { credentials: 'include' });
+        if (nc.ok) ncHtml = await nc.text();
+      } catch {
+        // ignore
+      }
+      return { filmsJson, ncHtml };
+    });
+
+    if (payload.error || !payload.filmsJson?.result?.length) {
+      throw new Error(payload.error || 'Empty filmsJson in browser');
+    }
+
+    const newsPromos = [];
+    if (payload.ncHtml) {
+      const ndMatch = payload.ncHtml.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+      if (ndMatch) {
+        try {
+          const nd = JSON.parse(ndMatch[1]);
+          const articles = collectTheSpaceArticles(nd).filter((a) =>
+            /^(gadget|menù|menu|dune:|saluti)/i.test(a.title)
+          );
+          const articleHtmls = await page.evaluate(async (hrefs) => {
+            const out = {};
+            for (const h of hrefs) {
+              try {
+                const r = await fetch(h, { credentials: 'include' });
+                if (r.ok) out[h] = await r.text();
+              } catch {
+                // ignore
+              }
+            }
+            return out;
+          }, articles.map((a) => a.href));
+
+          for (const art of articles) {
+            const html = articleHtmls[art.href];
+            if (html) {
+              newsPromos.push(
+                ...parseTheSpaceArticleHtml(
+                  `https://www.thespacecinema.it${art.href}`,
+                  art.title,
+                  html,
+                  todayISO,
+                  dateSet
+                )
+              );
+            }
+          }
+        } catch {
+          // ignore
+        }
+      }
+    }
+
+    return buildTheSpaceEntriesFromJson(payload.filmsJson, newsPromos, dateSet);
+  } finally {
+    await browser.close();
+  }
+}
+
+async function scrapeTheSpaceMontesilvano(allowedDates) {
+  console.log('Scraping The Space Cinema (Montesilvano)...');
+  try {
+    const entries = await scrapeTheSpaceFetch(allowedDates);
+    if (entries.length > 0) return entries;
+  } catch (err) {
+    console.warn(`[the-space] fetch diretto fallito (${err.message}), provo browser headless...`);
+  }
+  return scrapeTheSpaceBrowser(allowedDates);
 }
 
 // ============================================================================
 // 4. FALLBACK AGGREGATORI ITALIANI (ComingSoon.it + MYmovies.it)
+//    Nota: i link di prenotazione puntano SEMPRE ai siti ufficiali richiesti.
 // ============================================================================
 
 const COMINGSOON_URLS = {
@@ -1291,12 +1551,10 @@ const MYMOVIES_CONFIG = {
   'uci-megalo': {
     url: 'https://www.mymovies.it/cinema/chieti/21416/',
     mappaPrefix: 'mappa_21416_',
-    cinemaOfficialUrl: 'https://ucicinemas.it/cinema/uci-cinemas-megalo',
   },
   'the-space': {
     url: 'https://www.mymovies.it/cinema/pescara/5680/',
     mappaPrefix: 'mappa_5680_',
-    cinemaOfficialUrl: 'https://www.thespacecinema.it/cinema/montesilvano/al-cinema',
   },
 };
 
@@ -1306,6 +1564,7 @@ async function scrapeComingSoonFallback(cinemaId, todayISO) {
   const html = await fetchText(url);
   const $ = cheerio.load(html);
   const results = [];
+  const officialUrl = OFFICIAL_CINEMA_URLS[cinemaId] || url;
 
   $('.header-scheda').each((_, el) => {
     const $el = $(el);
@@ -1319,8 +1578,6 @@ async function scrapeComingSoonFallback(cinemaId, todayISO) {
       : [];
     const durMatch = $el.find('.meta .p:contains("Durata") span').text().match(/(\d{2,3})/);
     const durationMinutes = durMatch ? Number(durMatch[1]) : null;
-    const ticketHref = $el.find('a[href*="/ticket/"]').attr('href') || '';
-    const bookingUrl = ticketHref ? `https://www.comingsoon.it${ticketHref}` : url;
 
     const times = [];
     $el.find('.cs-btn.sala .row-between span:last-child').each((__, s) => {
@@ -1334,7 +1591,7 @@ async function scrapeComingSoonFallback(cinemaId, todayISO) {
           time,
           format: '2D',
           ...(priceM ? { price: priceM[1].replace(/\s+/g, '') } : {}),
-          bookingUrl,
+          bookingUrl: officialUrl,
         });
       }
     });
@@ -1345,7 +1602,7 @@ async function scrapeComingSoonFallback(cinemaId, todayISO) {
       cinemaId,
       rawTitle,
       poster,
-      url,
+      url: officialUrl,
       durationMinutes,
       genres,
       synopsis: '',
@@ -1363,6 +1620,7 @@ async function scrapeMymoviesFallback(cinemaId, todayISO) {
   const html = await fetchText(cfg.url);
   const $ = cheerio.load(html);
   const results = [];
+  const officialUrl = OFFICIAL_CINEMA_URLS[cinemaId];
 
   $(`[id^="${cfg.mappaPrefix}"]`).each((_, el) => {
     const $mappa = $(el);
@@ -1381,7 +1639,7 @@ async function scrapeMymoviesFallback(cinemaId, todayISO) {
           times.push({
             time: t,
             format: '2D',
-            bookingUrl: cfg.cinemaOfficialUrl,
+            bookingUrl: officialUrl,
           });
         }
       });
@@ -1407,7 +1665,7 @@ async function scrapeMymoviesFallback(cinemaId, todayISO) {
       cinemaId,
       rawTitle,
       poster,
-      url: cfg.cinemaOfficialUrl,
+      url: officialUrl,
       durationMinutes,
       genres,
       synopsis: '',
@@ -1420,7 +1678,7 @@ async function scrapeMymoviesFallback(cinemaId, todayISO) {
 }
 
 // ============================================================================
-// 5. PRESERVE PREVIOUS DATA PROTECTION
+// 5. PRESERVE PREVIOUS DATA & EARLIER TODAY SHOWTIMES PROTECTION
 // ============================================================================
 
 async function loadPreviousJson(outPath) {
@@ -1433,8 +1691,9 @@ async function loadPreviousJson(outPath) {
   }
 }
 
-function extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, minDate = null) {
+function extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, opts = {}) {
   if (!prevData?.films) return [];
+  const { minDate = null, onlyTodayBeforeTime = null, todayISO = null } = opts;
   const dateSet = new Set(allowedDates);
   const entries = [];
 
@@ -1443,8 +1702,17 @@ function extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, minDa
     for (const [d, byCinema] of Object.entries(film.showtimesByDate || {})) {
       if (!dateSet.has(d)) continue;
       if (minDate && d < minDate) continue;
-      if (Array.isArray(byCinema?.[cinemaId]) && byCinema[cinemaId].length > 0) {
-        showtimesByDate[d] = byCinema[cinemaId];
+      const slots = byCinema?.[cinemaId];
+      if (!Array.isArray(slots) || slots.length === 0) continue;
+
+      if (onlyTodayBeforeTime && todayISO) {
+        if (d !== todayISO) continue;
+        const pastSlots = slots.filter(
+          (s) => s.time >= '05:00' && s.time < onlyTodayBeforeTime
+        );
+        if (pastSlots.length > 0) showtimesByDate[d] = pastSlots;
+      } else {
+        showtimesByDate[d] = slots;
       }
     }
     if (Object.keys(showtimesByDate).length === 0) continue;
@@ -1454,7 +1722,7 @@ function extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, minDa
       cinemaId,
       rawTitle: film.title,
       poster: film.poster || '',
-      url: '',
+      url: OFFICIAL_CINEMA_URLS[cinemaId] || '',
       durationMinutes: film.durationMinutes || null,
       genres: [...(film.genres || [])],
       synopsis: film.synopsis || '',
@@ -1474,12 +1742,13 @@ function findMatchingFilm(mergedList, rawTitle) {
   const fullKey = normalizeTitleKey(rawTitle);
   const tokenKey = normalizeTokenKey(rawTitle);
   const { main: mainKey, sub: subKey } = splitMainAndSubtitle(rawTitle);
+  const noTheKey = fullKey.replace(/^the\s+/, '');
 
   for (const film of mergedList) {
-    if (film._keys.has(fullKey)) return film;
+    if (film._keys.has(fullKey) || film._keys.has(noTheKey)) return film;
   }
 
-  if (tokenKey.length >= 8) {
+  if (tokenKey.length >= 6) {
     for (const film of mergedList) {
       if (film._tokenKeys.has(tokenKey)) return film;
     }
@@ -1495,11 +1764,24 @@ function findMatchingFilm(mergedList, rawTitle) {
   return null;
 }
 
+function preferBetterTitle(currentTitle, candidateTitle) {
+  if (!candidateTitle) return currentTitle;
+  const curIsAllCaps = currentTitle === currentTitle.toUpperCase();
+  const candIsAllCaps = candidateTitle === candidateTitle.toUpperCase();
+  if (curIsAllCaps && !candIsAllCaps) return candidateTitle;
+  const hasProperAccent = /[àèéìòóù]/i;
+  if (!hasProperAccent.test(currentTitle) && hasProperAccent.test(candidateTitle)) {
+    return candidateTitle;
+  }
+  return currentTitle;
+}
+
 function mergeCinemaData(cinemaEntries, allowedDates) {
   const merged = [];
 
   for (const item of cinemaEntries) {
     const fullKey = normalizeTitleKey(item.rawTitle);
+    const noTheKey = fullKey.replace(/^the\s+/, '');
     const tokenKey = normalizeTokenKey(item.rawTitle);
     const { main: mainKey } = splitMainAndSubtitle(item.rawTitle);
     const displayTitle = cleanDisplayTitle(item.rawTitle);
@@ -1516,22 +1798,18 @@ function mergeCinemaData(cinemaEntries, allowedDates) {
         isEvent: false,
         events: [],
         showtimesByDate: {},
-        _keys: new Set([fullKey]),
+        _keys: new Set([fullKey, noTheKey]),
         _tokenKeys: new Set(tokenKey ? [tokenKey] : []),
         _mainKeys: new Set(mainKey ? [mainKey] : []),
       };
       merged.push(film);
     } else {
       film._keys.add(fullKey);
+      film._keys.add(noTheKey);
       if (tokenKey) film._tokenKeys.add(tokenKey);
       if (mainKey) film._mainKeys.add(mainKey);
-      if (
-        displayTitle.length > 0 &&
-        film.title === film.title.toUpperCase() &&
-        displayTitle !== displayTitle.toUpperCase()
-      ) {
-        film.title = displayTitle;
-      }
+
+      film.title = preferBetterTitle(film.title, displayTitle);
       if (!film.poster && item.poster) film.poster = item.poster;
       if (!film.durationMinutes && item.durationMinutes) film.durationMinutes = item.durationMinutes;
       if (!film.synopsis && item.synopsis) film.synopsis = item.synopsis;
@@ -1562,8 +1840,15 @@ function mergeCinemaData(cinemaEntries, allowedDates) {
 
       for (const st of times) {
         const list = film.showtimesByDate[date][item.cinemaId];
-        if (!list.some((x) => x.time === st.time && x.format === st.format)) {
+        const existingIdx = list.findIndex((x) => x.time === st.time && x.format === st.format);
+        if (existingIdx === -1) {
           list.push(st);
+        } else if (
+          st.bookingUrl &&
+          st.bookingUrl.length > (list[existingIdx].bookingUrl || '').length
+        ) {
+          // Prefer more specific showtime link (e.g. direct session/18tickets UUID link)
+          list[existingIdx] = st;
         }
       }
       film.showtimesByDate[date][item.cinemaId].sort((a, b) => a.time.localeCompare(b.time));
@@ -1595,7 +1880,7 @@ function mergeCinemaData(cinemaEntries, allowedDates) {
 // MAIN
 // ============================================================================
 
-async function scrapeCinemaWithFallbacks(cinemaId, primaryFn, allowedDates, prevData) {
+async function scrapeCinemaWithFallbacks(cinemaId, primaryFn, allowedDates, prevData, currentRomeTime) {
   const todayISO = allowedDates[0];
   let entries = [];
   let source = 'official';
@@ -1603,7 +1888,7 @@ async function scrapeCinemaWithFallbacks(cinemaId, primaryFn, allowedDates, prev
   try {
     entries = await primaryFn(allowedDates);
   } catch (err) {
-    console.warn(`[${cinemaId}] Sito ufficiale fallito (${err.message}). Provo fallback aggregatori...`);
+    console.warn(`[${cinemaId}] Fonte ufficiale fallita (${err.message}). Provo fallback aggregatori...`);
   }
 
   if (entries.length === 0) {
@@ -1630,9 +1915,22 @@ async function scrapeCinemaWithFallbacks(cinemaId, primaryFn, allowedDates, prev
     }
   }
 
-  // Protection: if fallback only got todayISO, preserve future days & events from previous JSON
+  // Preserve earlier today's showtimes (time < currentRomeTime) so mid-day/evening runs don't delete morning/afternoon shows
+  if (entries.length > 0 && prevData) {
+    const earlierToday = extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, {
+      onlyTodayBeforeTime: currentRomeTime,
+      todayISO,
+    });
+    if (earlierToday.length > 0) {
+      entries = [...entries, ...earlierToday];
+    }
+  }
+
+  // If aggregator fallback only got todayISO, preserve future days & events from previous JSON
   if (entries.length > 0 && source !== 'official' && prevData) {
-    const futurePrev = extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, addDaysISO(todayISO, 1));
+    const futurePrev = extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, {
+      minDate: addDaysISO(todayISO, 1),
+    });
     if (futurePrev.length > 0) {
       entries = [...entries, ...futurePrev];
       source += '+preserved-future';
@@ -1656,14 +1954,21 @@ async function scrapeCinemaWithFallbacks(cinemaId, primaryFn, allowedDates, prev
 
 async function main() {
   const todayISO = getRomeTodayISO();
+  const currentRomeTime = getRomeTimeHHMM();
   const allowedDates = Array.from({ length: DAYS_WINDOW }, (_, i) => addDaysISO(todayISO, i));
   const outPath = path.resolve(process.cwd(), 'public', 'programmazione.json');
   const prevData = await loadPreviousJson(outPath);
 
   const results = await Promise.all([
-    scrapeCinemaWithFallbacks('arca', scrapeMultiplexArca, allowedDates, prevData),
-    scrapeCinemaWithFallbacks('uci-megalo', scrapeUciMegalo, allowedDates, prevData),
-    scrapeCinemaWithFallbacks('the-space', scrapeTheSpaceMontesilvano, allowedDates, prevData),
+    scrapeCinemaWithFallbacks('arca', scrapeArca18Tickets, allowedDates, prevData, currentRomeTime),
+    scrapeCinemaWithFallbacks('uci-megalo', scrapeUciMegalo, allowedDates, prevData, currentRomeTime),
+    scrapeCinemaWithFallbacks(
+      'the-space',
+      scrapeTheSpaceMontesilvano,
+      allowedDates,
+      prevData,
+      currentRomeTime
+    ),
   ]);
 
   const allEntries = [];
@@ -1680,7 +1985,6 @@ async function main() {
     process.exit(1);
   }
 
-  // Count distinct unified films per cinema
   for (const c of CINEMAS) {
     const count = films.filter((f) =>
       Object.values(f.showtimesByDate).some((d) => (d[c.id]?.length || 0) > 0)
@@ -1710,7 +2014,9 @@ async function main() {
     console.log(`- ${c.name} (${c.id}): ${info.films} film [fonte: ${info.source}]`);
   }
   console.log(`Film unificati totali: ${films.length} (di cui ${eventsCount} con eventi/promo)`);
-  console.log(`Giorni coperti (${activeDates.length}): ${activeDates.map((d) => `${d.label} (${d.date})`).join(', ')}`);
+  console.log(
+    `Giorni coperti (${activeDates.length}): ${activeDates.map((d) => `${d.label} (${d.date})`).join(', ')}`
+  );
   console.log(`Salvato in: ${outPath}`);
 }
 
