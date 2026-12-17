@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:54:16.021Z",
+  "generatedAt": "2026-12-17T18:58:49.755Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -1121,11 +1121,6 @@
               "bookingUrl": "https://multicinema.it/Film/Scheda/6890?titolo=Avengers--Doomsday-3D"
             },
             {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
-            },
-            {
               "time": "20:30",
               "format": "2D",
               "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
@@ -1185,11 +1180,6 @@
               "bookingUrl": "https://multicinema.it/Film/Scheda/6890?titolo=Avengers--Doomsday-3D"
             },
             {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
-            },
-            {
               "time": "20:30",
               "format": "2D",
               "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
@@ -1247,11 +1237,6 @@
               "time": "19:00",
               "format": "3D",
               "bookingUrl": "https://multicinema.it/Film/Scheda/6890?titolo=Avengers--Doomsday-3D"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://multicinema.it/Film/Scheda/6816?titolo=Avengers--Doomsday"
             },
             {
               "time": "20:30",
@@ -1939,7 +1924,7 @@
     {
       "id": "nella-gioia-e-nel-dolore",
       "title": "Nella gioia e nel dolore",
-      "poster": "https://multicinema.it/img-uploads/cenanellagioiaeneldolore_loc_piccola.jpg",
+      "poster": "https://multicinema.it/img-uploads/nellagioiaeneldolore_loc_piccola.jpg",
       "durationMinutes": 134,
       "genres": [
         "Drammatico"
@@ -2649,6 +2634,61 @@
       }
     },
     {
+      "id": "avengers-doomsday-original-version",
+      "title": "Avengers: Doomsday - Original Version",
+      "poster": "https://multicinema.it/img-uploads/avengersdoomsdaydoom_loc_piccola.jpg",
+      "durationMinutes": 150,
+      "genres": [
+        "Azione"
+      ],
+      "synopsis": "Il multiverso è ormai sull'orlo del collasso. Eroi provenienti da tre universi differenti hanno deciso di unire le loro forze. Gli Avengers, i Wakandiani, i Fantastici Quattro e gli X-Men dovranno affrontare la minaccia incarnata dal misterioso Doctor Doom e dai suoi alleati.",
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "arca",
+          "type": "evento",
+          "badge": "Evento Speciale",
+          "validity": "Lun 21 Dic, Mar 22 Dic, Mer 23 Dic • ore 20:00",
+          "dates": [
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23"
+          ],
+          "description": "Avengers: Doomsday - Original Version",
+          "url": "https://multicinema.it/Eventi?cinema=arca"
+        }
+      ],
+      "showtimesByDate": {
+        "2026-12-21": {
+          "arca": [
+            {
+              "time": "20:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6896?titolo=Avengers--Doomsday---Original-Version"
+            }
+          ]
+        },
+        "2026-12-22": {
+          "arca": [
+            {
+              "time": "20:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6896?titolo=Avengers--Doomsday---Original-Version"
+            }
+          ]
+        },
+        "2026-12-23": {
+          "arca": [
+            {
+              "time": "20:00",
+              "format": "2D",
+              "bookingUrl": "https://multicinema.it/Film/Scheda/6896?titolo=Avengers--Doomsday---Original-Version"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "dune-parte-tre-original-version",
       "title": "Dune - Parte tre Original version",
       "poster": "https://multicinema.it/img-uploads/dunepartetredef_loc_piccola.jpg",
@@ -2657,8 +2697,20 @@
         "Azione"
       ],
       "synopsis": "Paul Atreides è diventato Imperatore, ma il suo dominio è minacciato da numerosi nemici. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
-      "isEvent": false,
-      "events": [],
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "arca",
+          "type": "evento",
+          "badge": "Evento Speciale",
+          "validity": "Mer 23 Dic • ore 18:00 / 21:20",
+          "dates": [
+            "2026-12-23"
+          ],
+          "description": "Dune - Parte tre Original version",
+          "url": "https://multicinema.it/Eventi?cinema=arca"
+        }
+      ],
       "showtimesByDate": {
         "2026-12-23": {
           "arca": [
