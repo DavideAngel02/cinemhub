@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:33:51.823Z",
+  "generatedAt": "2026-12-18T18:52:09.043Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -109,6 +109,21 @@
           ],
           "description": "Avengers: Doomsday — Infinity Vision",
           "url": "https://arca.multicinema.18tickets.it/film/193523?ref_date=2026-12-18"
+        },
+        {
+          "cinemaId": "arca",
+          "type": "evento",
+          "badge": "Anteprima",
+          "validity": "Sab 19 Dic, Dom 20 Dic, Lun 21 Dic, Mar 22 Dic, Mer 23 Dic (Multiplex Arca)",
+          "dates": [
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23"
+          ],
+          "description": "Avengers: Doomsday — Anteprima",
+          "url": "https://arca.multicinema.18tickets.it/film/229037?ref_date=2026-12-19"
         },
         {
           "cinemaId": "arca",
@@ -3949,29 +3964,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-18": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/28c25554-fc02-456e-891e-a050098e1503#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "09:40",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            },
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            }
-          ]
-        },
         "2026-12-19": {
           "arca": [
             {
@@ -4157,6 +4149,29 @@
             }
           ]
         },
+        "2026-12-18": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/28c25554-fc02-456e-891e-a050098e1503#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "09:40",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
+            },
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
+            }
+          ]
+        },
         "2026-12-24": {
           "the-space": [
             {
@@ -4301,15 +4316,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-18": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/b8b60c12-cc19-40ad-ae62-553098125d78#theater-init"
-            }
-          ]
-        },
         "2026-12-19": {
           "arca": [
             {
@@ -4352,6 +4358,15 @@
               "time": "18:00",
               "format": "2D",
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/c09d833a-8154-427d-9029-444838c4c052#theater-init"
+            }
+          ]
+        },
+        "2026-12-18": {
+          "arca": [
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/b8b60c12-cc19-40ad-ae62-553098125d78#theater-init"
             }
           ]
         }
