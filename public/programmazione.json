@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:55:29.462Z",
+  "generatedAt": "2026-12-19T18:22:33.403Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -63,7 +63,7 @@
     {
       "id": "avengers-doomsday",
       "title": "Avengers: Doomsday",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/193523/standard_ef77fa29-9912-4f71-891b-9a93cf3b3cd7.jpg",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/229037/standard_e0ca7f23-e286-48ab-94f2-5d963089c7db.jpg",
       "durationMinutes": 150,
       "genres": [
         "Azione",
@@ -73,21 +73,6 @@
       "synopsis": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
       "isEvent": true,
       "events": [
-        {
-          "cinemaId": "arca",
-          "type": "evento",
-          "badge": "Anteprima",
-          "validity": "Sab 19 Dic, Dom 20 Dic, Lun 21 Dic, Mar 22 Dic, Mer 23 Dic (Multiplex Arca)",
-          "dates": [
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23"
-          ],
-          "description": "Avengers: Doomsday — Anteprima",
-          "url": "https://arca.multicinema.18tickets.it/film/193523?ref_date=2026-12-19"
-        },
         {
           "cinemaId": "arca",
           "type": "evento",
@@ -115,6 +100,21 @@
           ],
           "description": "Avengers: Doomsday - V. O — LinguaOriginale",
           "url": "https://arca.multicinema.18tickets.it/film/235037?ref_date=2026-12-21"
+        },
+        {
+          "cinemaId": "arca",
+          "type": "evento",
+          "badge": "Anteprima",
+          "validity": "Sab 19 Dic, Dom 20 Dic, Lun 21 Dic, Mar 22 Dic, Mer 23 Dic (Multiplex Arca)",
+          "dates": [
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23"
+          ],
+          "description": "Avengers: Doomsday — Anteprima",
+          "url": "https://arca.multicinema.18tickets.it/film/193523?ref_date=2026-12-19"
         },
         {
           "cinemaId": "uci-megalo",
@@ -214,73 +214,46 @@
             {
               "time": "19:00",
               "format": "3D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229037/6bd37cea-4183-475a-8c6b-b720f332adc3#theater-init"
             },
             {
               "time": "20:00",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/d0f33ae4-4cf0-48f2-b030-52f0c204ad84#theater-init"
             },
             {
               "time": "20:30",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/2d9022b9-98bc-42d3-9262-2d4e251f4f61#theater-init"
             },
             {
               "time": "20:50",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/7708e760-5b19-4f88-8cc7-e50f1c29791a#theater-init"
             },
             {
               "time": "21:30",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/6986c2f6-30de-496f-9d08-c3e6ab44b6cf#theater-init"
             },
             {
               "time": "22:10",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/14ffabae-c63d-4d7e-bdc0-11eb277ec1a8#theater-init"
             },
             {
               "time": "22:40",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/a105b107-c8df-4637-b802-365a20af490d#theater-init"
             },
             {
               "time": "23:00",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/ec0fde7c-3d9d-4d65-b1b0-2b50c8d5f6d7#theater-init"
             },
             {
               "time": "23:30",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/0a7ec3e0-4535-4125-bf22-418438a97977#theater-init"
             }
           ],
@@ -402,121 +375,76 @@
             {
               "time": "10:20",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/6956d838-c77d-4dc6-a4e4-03ff3af412c4#theater-init"
             },
             {
               "time": "15:30",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/af4d44c3-03b3-48de-ab5f-ff36fee5ba3a#theater-init"
             },
             {
               "time": "16:00",
               "format": "3D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229037/9527cf8e-0859-46b9-b4cb-da2a8db89347#theater-init"
             },
             {
               "time": "16:30",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/e2e2bf92-dd93-4e74-b831-c55db9c1baa4#theater-init"
             },
             {
               "time": "17:20",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/711a8bda-3691-44d0-8a30-e761186c9c0e#theater-init"
             },
             {
               "time": "17:50",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/20095ba6-eabe-4815-8b01-6c6df34bb9aa#theater-init"
             },
             {
               "time": "18:20",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/00141308-78c7-4a86-bb35-5da64dc8d0e3#theater-init"
             },
             {
               "time": "19:00",
               "format": "3D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229037/e30f29d4-24fc-4e99-a649-f1c2e4e3a74a#theater-init"
             },
             {
               "time": "20:00",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/aa5b3eff-2b93-478f-9508-0c224ea8e585#theater-init"
             },
             {
               "time": "20:30",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/9e4b4ec8-b64f-43da-bcd7-082b45b1be6e#theater-init"
             },
             {
               "time": "20:50",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/06ec6c45-70d0-4aaa-9ea2-ebbc21a10987#theater-init"
             },
             {
               "time": "21:30",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/f092e6e9-0327-4246-9dfa-b8d91c028607#theater-init"
             },
             {
               "time": "22:10",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/b435849f-ffce-4337-b0b5-fc8bc2d8e94a#theater-init"
             },
             {
               "time": "22:40",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/41f039f4-38d0-4bb7-933f-673673a01f7a#theater-init"
             },
             {
               "time": "23:00",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/2c483ee6-b57d-46a2-9762-6378902c448f#theater-init"
             }
           ],
@@ -769,41 +697,26 @@
             {
               "time": "16:30",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/cced5609-8ab1-409a-a7ca-55e6050f7782#theater-init"
             },
             {
               "time": "17:20",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/231a2daa-bd87-43a9-a91a-84253c5d85b8#theater-init"
             },
             {
               "time": "17:50",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/678031a6-ab7d-49f9-a2b0-6c1b1f85d82d#theater-init"
             },
             {
               "time": "18:20",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/3b0c9df4-d053-4252-8412-496eef8459a4#theater-init"
             },
             {
               "time": "19:00",
               "format": "3D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229037/bce065c7-f183-4a33-8534-33e5402a80cd#theater-init"
             },
             {
@@ -814,49 +727,31 @@
             {
               "time": "20:30",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/bba625f7-aa87-4963-ac9d-07a61f870f3a#theater-init"
             },
             {
               "time": "20:50",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/d9074ef1-077d-4641-b733-f795fb324b8f#theater-init"
             },
             {
               "time": "21:30",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/998af0da-bc81-4d9a-8469-55e5a1a14391#theater-init"
             },
             {
               "time": "22:10",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/339ae24f-1ea0-40a2-93fb-6182f7b4d3ec#theater-init"
             },
             {
               "time": "22:40",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/9c88fbf2-e540-4b4c-98af-bfce82ce6526#theater-init"
             },
             {
               "time": "23:00",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/d6948011-1a6b-4694-8819-6b79b97fd83f#theater-init"
             }
           ],
@@ -1032,41 +927,26 @@
             {
               "time": "16:30",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/c35fe4a4-0975-4b01-974f-a04d4706141e#theater-init"
             },
             {
               "time": "17:20",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/82f60805-2565-40b8-8547-c10311e53525#theater-init"
             },
             {
               "time": "17:50",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/e3d2da66-5a01-458a-a559-8953553162c2#theater-init"
             },
             {
               "time": "18:20",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/22894a6b-1852-423c-9287-b7933e911db9#theater-init"
             },
             {
               "time": "19:00",
               "format": "3D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229037/697854a8-fe69-4b0c-86d3-5a2c17fc4501#theater-init"
             },
             {
@@ -1077,49 +957,31 @@
             {
               "time": "20:30",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/b2bf2d5f-3781-4f96-b564-0d7e0e07e4dd#theater-init"
             },
             {
               "time": "20:50",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/18534412-d22e-4376-bfd5-ce662bde6eb9#theater-init"
             },
             {
               "time": "21:30",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/b61812b7-8a0c-4728-bf5a-0d92901d01ad#theater-init"
             },
             {
               "time": "22:10",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/4f77fc6c-126d-4940-bd56-71d5377f8a78#theater-init"
             },
             {
               "time": "22:40",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/f6923f4e-5dd8-465a-9d27-a9fbba0094d7#theater-init"
             },
             {
               "time": "23:00",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/5d6ac37f-a875-4d23-a51e-541b5b34b9b8#theater-init"
             }
           ],
@@ -1295,41 +1157,26 @@
             {
               "time": "16:30",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/3f2552c2-4c64-4c7c-8036-b5bf3717a978#theater-init"
             },
             {
               "time": "17:20",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/665b2ee3-08a8-4ab7-8062-9fd9f8c27a00#theater-init"
             },
             {
               "time": "17:50",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/944a83fb-5b57-4e27-8fbe-8a75dbde7dab#theater-init"
             },
             {
               "time": "18:20",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/8db0ddfa-3922-428a-a4cb-a111b658841a#theater-init"
             },
             {
               "time": "19:00",
               "format": "3D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229037/61993d6d-8677-46b1-81b5-e357225b7364#theater-init"
             },
             {
@@ -1340,49 +1187,31 @@
             {
               "time": "20:30",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/7a8c6feb-9e65-4321-aebb-a16e201bc0ad#theater-init"
             },
             {
               "time": "20:50",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/0032d947-6564-4d2c-8d11-e700e2933e9a#theater-init"
             },
             {
               "time": "21:30",
               "format": "Infinity Vision",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/21e4ecd0-8090-4bcb-83b4-60ee66ccbb55#theater-init"
             },
             {
               "time": "22:10",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/50c7dffb-4f54-4d44-a432-0c8dc666809c#theater-init"
             },
             {
               "time": "22:40",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/b9403a33-6d35-4f2e-85e6-d621907931db#theater-init"
             },
             {
               "time": "23:00",
               "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/ace436e5-ef67-41aa-94b0-3152420581a0#theater-init"
             }
           ],
@@ -2419,48 +2248,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-19": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/456ad94d-dd8d-41e9-8d3b-75dd3d0a6d65#theater-init"
-            },
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/c07ee908-1ce6-4133-8e7b-20d62dd1d32b#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "09:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47077"
-            },
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "14:35",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            },
-            {
-              "time": "15:30",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            }
-          ]
-        },
         "2026-12-20": {
           "arca": [
             {
@@ -2595,6 +2382,48 @@
               "format": "2D",
               "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69602"
+            }
+          ]
+        },
+        "2026-12-19": {
+          "arca": [
+            {
+              "time": "15:20",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/456ad94d-dd8d-41e9-8d3b-75dd3d0a6d65#theater-init"
+            },
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/c07ee908-1ce6-4133-8e7b-20d62dd1d32b#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "09:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47077"
+            },
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "14:35",
+              "format": "2D",
+              "price": "7,50€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
+            },
+            {
+              "time": "15:30",
+              "format": "2D",
+              "price": "7,50€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             }
           ]
         },
@@ -3542,23 +3371,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-19": {
-          "arca": [
-            {
-              "time": "15:45",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/224985/744dfe8c-979b-4fbe-a113-6d2a952695ba#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:50",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-re-dei-re/acquista/5664/3120/47080"
-            }
-          ]
-        },
         "2026-12-20": {
           "arca": [
             {
@@ -3581,6 +3393,23 @@
               "format": "2D",
               "price": "8,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69505"
+            }
+          ]
+        },
+        "2026-12-19": {
+          "arca": [
+            {
+              "time": "15:45",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/224985/744dfe8c-979b-4fbe-a113-6d2a952695ba#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "10:50",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/il-re-dei-re/acquista/5664/3120/47080"
             }
           ]
         },
@@ -3709,15 +3538,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-19": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/81893f89-665d-455c-bab9-0b354d0d0b86#theater-init"
-            }
-          ]
-        },
         "2026-12-20": {
           "arca": [
             {
@@ -3751,6 +3571,15 @@
               "time": "18:00",
               "format": "2D",
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/c09d833a-8154-427d-9029-444838c4c052#theater-init"
+            }
+          ]
+        },
+        "2026-12-19": {
+          "arca": [
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/81893f89-665d-455c-bab9-0b354d0d0b86#theater-init"
             }
           ]
         }
