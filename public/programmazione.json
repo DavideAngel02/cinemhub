@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:02:02.866Z",
+  "generatedAt": "2026-12-20T18:19:11.475Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -58,7 +58,7 @@
     {
       "id": "avengers-doomsday",
       "title": "Avengers: Doomsday",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/193523/standard_ef77fa29-9912-4f71-891b-9a93cf3b3cd7.jpg",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/229037/standard_e0ca7f23-e286-48ab-94f2-5d963089c7db.jpg",
       "durationMinutes": 150,
       "genres": [
         "Azione",
@@ -1793,48 +1793,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/0aa0fa96-bbc2-40a2-9a16-47ca975b16ec#theater-init"
-            },
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/fea8f2dd-0be1-4f79-bfbe-728d783b8ac4#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "09:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47078"
-            },
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:15",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69503"
-            },
-            {
-              "time": "14:05",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            }
-          ]
-        },
         "2026-12-21": {
           "arca": [
             {
@@ -1921,6 +1879,48 @@
               "format": "2D",
               "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69602"
+            }
+          ]
+        },
+        "2026-12-20": {
+          "arca": [
+            {
+              "time": "15:20",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/0aa0fa96-bbc2-40a2-9a16-47ca975b16ec#theater-init"
+            },
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/fea8f2dd-0be1-4f79-bfbe-728d783b8ac4#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "09:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47078"
+            },
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:15",
+              "format": "2D",
+              "price": "4,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69503"
+            },
+            {
+              "time": "14:05",
+              "format": "2D",
+              "price": "7,50€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             }
           ]
         },
@@ -2843,15 +2843,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/4f3f27d0-d982-4cf0-a94b-1d0047cb04de#theater-init"
-            }
-          ]
-        },
         "2026-12-21": {
           "arca": [
             {
@@ -2876,6 +2867,15 @@
               "time": "18:00",
               "format": "2D",
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/c09d833a-8154-427d-9029-444838c4c052#theater-init"
+            }
+          ]
+        },
+        "2026-12-20": {
+          "arca": [
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/4f3f27d0-d982-4cf0-a94b-1d0047cb04de#theater-init"
             }
           ]
         }
