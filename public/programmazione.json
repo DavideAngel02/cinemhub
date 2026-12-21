@@ -1,20 +1,15 @@
 {
-  "generatedAt": "2026-12-20T18:19:11.475Z",
+  "generatedAt": "2026-12-21T13:34:53.716Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
-      "date": "2026-12-20",
-      "label": "Oggi",
-      "shortLabel": "Dom 20 Dic"
-    },
-    {
       "date": "2026-12-21",
-      "label": "Domani",
+      "label": "Oggi",
       "shortLabel": "Lun 21 Dic"
     },
     {
       "date": "2026-12-22",
-      "label": "Mar 22 Dic",
+      "label": "Domani",
       "shortLabel": "Mar 22 Dic"
     },
     {
@@ -58,7 +53,7 @@
     {
       "id": "avengers-doomsday",
       "title": "Avengers: Doomsday",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/229037/standard_e0ca7f23-e286-48ab-94f2-5d963089c7db.jpg",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/229034/standard_0a1c6813-47c7-4f3c-9188-43e145418ccd.jpg",
       "durationMinutes": 150,
       "genres": [
         "Azione",
@@ -72,15 +67,14 @@
           "cinemaId": "arca",
           "type": "evento",
           "badge": "Infinity Vision",
-          "validity": "Dom 20 Dic, Lun 21 Dic, Mar 22 Dic, Mer 23 Dic (Multiplex Arca)",
+          "validity": "Lun 21 Dic, Mar 22 Dic, Mer 23 Dic (Multiplex Arca)",
           "dates": [
-            "2026-12-20",
             "2026-12-21",
             "2026-12-22",
             "2026-12-23"
           ],
           "description": "Avengers: Doomsday — Infinity Vision",
-          "url": "https://arca.multicinema.18tickets.it/film/193523?ref_date=2026-12-20"
+          "url": "https://arca.multicinema.18tickets.it/film/193523?ref_date=2026-12-21"
         },
         {
           "cinemaId": "arca",
@@ -94,36 +88,6 @@
           ],
           "description": "Avengers: Doomsday - V. O — LinguaOriginale",
           "url": "https://arca.multicinema.18tickets.it/film/235037?ref_date=2026-12-21"
-        },
-        {
-          "cinemaId": "arca",
-          "type": "evento",
-          "badge": "Infinity Vision",
-          "validity": "Sab 19 Dic, Dom 20 Dic, Lun 21 Dic, Mar 22 Dic, Mer 23 Dic (Multiplex Arca)",
-          "dates": [
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23"
-          ],
-          "description": "Avengers: Doomsday — Infinity Vision",
-          "url": "https://arca.multicinema.18tickets.it/film/193523?ref_date=2026-12-19"
-        },
-        {
-          "cinemaId": "arca",
-          "type": "evento",
-          "badge": "Anteprima",
-          "validity": "Sab 19 Dic, Dom 20 Dic, Lun 21 Dic, Mar 22 Dic, Mer 23 Dic (Multiplex Arca)",
-          "dates": [
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23"
-          ],
-          "description": "Avengers: Doomsday — Anteprima",
-          "url": "https://arca.multicinema.18tickets.it/film/193523?ref_date=2026-12-19"
         },
         {
           "cinemaId": "uci-megalo",
@@ -170,197 +134,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "10:20",
-              "format": "Infinity Vision",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/6956d838-c77d-4dc6-a4e4-03ff3af412c4#theater-init"
-            },
-            {
-              "time": "15:30",
-              "format": "Infinity Vision",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/af4d44c3-03b3-48de-ab5f-ff36fee5ba3a#theater-init"
-            },
-            {
-              "time": "16:00",
-              "format": "3D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229037/9527cf8e-0859-46b9-b4cb-da2a8db89347#theater-init"
-            },
-            {
-              "time": "16:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/e2e2bf92-dd93-4e74-b831-c55db9c1baa4#theater-init"
-            },
-            {
-              "time": "17:20",
-              "format": "Infinity Vision",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/711a8bda-3691-44d0-8a30-e761186c9c0e#theater-init"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/20095ba6-eabe-4815-8b01-6c6df34bb9aa#theater-init"
-            },
-            {
-              "time": "18:20",
-              "format": "Infinity Vision",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/00141308-78c7-4a86-bb35-5da64dc8d0e3#theater-init"
-            },
-            {
-              "time": "19:00",
-              "format": "3D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229037/e30f29d4-24fc-4e99-a649-f1c2e4e3a74a#theater-init"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/aa5b3eff-2b93-478f-9508-0c224ea8e585#theater-init"
-            },
-            {
-              "time": "20:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/9e4b4ec8-b64f-43da-bcd7-082b45b1be6e#theater-init"
-            },
-            {
-              "time": "20:50",
-              "format": "Infinity Vision",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/06ec6c45-70d0-4aaa-9ea2-ebbc21a10987#theater-init"
-            },
-            {
-              "time": "21:30",
-              "format": "Infinity Vision",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/193523/f092e6e9-0327-4246-9dfa-b8d91c028607#theater-init"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/b435849f-ffce-4337-b0b5-fc8bc2d8e94a#theater-init"
-            },
-            {
-              "time": "22:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/41f039f4-38d0-4bb7-933f-673673a01f7a#theater-init"
-            },
-            {
-              "time": "23:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/2c483ee6-b57d-46a2-9762-6378902c448f#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "09:40",
-              "format": "2D",
-              "price": "10,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            },
-            {
-              "time": "09:40",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44368"
-            },
-            {
-              "time": "10:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44396"
-            },
-            {
-              "time": "11:40",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            },
-            {
-              "time": "12:20",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            },
-            {
-              "time": "15:30",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            },
-            {
-              "time": "17:40",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            },
-            {
-              "time": "20:40",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            },
-            {
-              "time": "23:40",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66783"
-            },
-            {
-              "time": "11:40",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66729"
-            },
-            {
-              "time": "12:40",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            },
-            {
-              "time": "13:10",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            },
-            {
-              "time": "13:40",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            },
-            {
-              "time": "13:50",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            },
-            {
-              "time": "14:10",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            },
-            {
-              "time": "16:50",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            },
-            {
-              "time": "18:10",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            }
-          ]
-        },
         "2026-12-21": {
           "arca": [
             {
@@ -427,6 +200,12 @@
           "uci-megalo": [
             {
               "time": "13:30",
+              "format": "2D",
+              "price": "10,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
+            },
+            {
+              "time": "13:30",
               "format": "ISENSE - INFINITY VISION",
               "price": "Da 9,90 €",
               "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44423"
@@ -440,154 +219,82 @@
             {
               "time": "15:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44455"
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
             },
             {
               "time": "16:10",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44432"
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
             },
             {
               "time": "17:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/45127"
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
             },
             {
-              "time": "17:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44424"
-            },
-            {
-              "time": "18:20",
+              "time": "20:40",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44444"
-            },
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44456"
-            },
-            {
-              "time": "20:00",
-              "format": "2D - INFINITY VISION",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2953/44433"
-            },
-            {
-              "time": "21:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44425"
-            },
-            {
-              "time": "22:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44445"
-            },
-            {
-              "time": "23:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/44457"
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
             }
           ],
           "the-space": [
             {
               "time": "16:00",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69489"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "16:20",
               "format": "2D",
-              "tags": [
-                "3D"
-              ],
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66763"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "16:55",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69461"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "17:20",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66747"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "17:50",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67070"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "18:20",
               "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66781"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "18:40",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69518"
-            },
-            {
-              "time": "19:25",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69490"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66764"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "20:40",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69596"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66748"
-            },
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/67071"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "21:45",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69568"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66782"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             }
           ]
         },
@@ -1364,75 +1071,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "10:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/180983/f40cac1d-e3b9-40a7-a754-1e924bb2fd2c#theater-init"
-            },
-            {
-              "time": "15:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/180983/3b4543f2-2b5e-4c3d-b004-9b2b073923e3#theater-init"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/180983/35af49d6-e7ab-4ff1-acbf-f7f8fd44e516#theater-init"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/180983/78e3ebac-af4e-45cc-a3ab-0c20a1e5e0bb#theater-init"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/180983/4d5bf8f3-6f72-4f12-9510-a8bd4164087d#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/45071"
-            },
-            {
-              "time": "11:20",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            },
-            {
-              "time": "11:20",
-              "format": "2DENGsottotitoli ITA",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2855/45145"
-            },
-            {
-              "time": "13:00",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:30",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67466"
-            },
-            {
-              "time": "14:00",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            }
-          ]
-        },
         "2026-12-21": {
           "arca": [
             {
@@ -1461,52 +1099,22 @@
             {
               "time": "16:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/45106"
-            },
-            {
-              "time": "17:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/45076"
-            },
-            {
-              "time": "20:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/45107"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/45077"
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
             }
           ],
           "the-space": [
             {
               "time": "17:30",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67485"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "18:30",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67464"
-            },
-            {
-              "time": "20:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67486"
-            },
-            {
-              "time": "21:50",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/67465"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             }
           ]
         },
@@ -1768,261 +1376,6 @@
       }
     },
     {
-      "id": "hexe-il-regno-delle-streghe",
-      "title": "Hexe: Il Regno Delle Streghe",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/220883/standard_675192b6-d90e-4294-9774-63c636bcb269.jpg",
-      "durationMinutes": 109,
-      "genres": [
-        "Animazione",
-        "Avventura",
-        "Commedia",
-        "Fantasy",
-        "Famiglia"
-      ],
-      "synopsis": "La protagonista, Billie, è un'adolescente impulsiva e anticonformista che scopre di avere segrete doti magiche che una volta scatenate la catapultano fuori dalla periferia residenziale in cui vive, in uno spettacolare viaggio nel vasto regno delle streghe chiamato Hexe. Costretta a fare squadra con la iper-prudente madre Alice, scoprirà dei misteri di famigl",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "the-space",
-          "type": "promo",
-          "badge": "Menù / Gadget al bar",
-          "validity": "Al bar dal Gio 26 Nov fino a esaurimento scorte",
-          "dates": [],
-          "description": "Fermati al bar e scopri il menù dedicato: bucket e cup e topper a scelta.",
-          "url": "https://www.thespacecinema.it/notizie-concorsi/menu-hexe-il-regno-delle-streghe"
-        }
-      ],
-      "showtimesByDate": {
-        "2026-12-21": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/d5e762cc-693c-4f6f-b04f-e8adc93b21a4#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47099"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47100"
-            }
-          ]
-        },
-        "2026-12-22": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/ad0551f7-bfb2-485d-b162-64d54cc99f25#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47104"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47105"
-            }
-          ]
-        },
-        "2026-12-23": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/7ca1f9f4-f621-4a5a-9067-8aeec8948ab5#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47109"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47110"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:25",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69462"
-            },
-            {
-              "time": "14:35",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69511"
-            },
-            {
-              "time": "15:25",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69602"
-            }
-          ]
-        },
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/0aa0fa96-bbc2-40a2-9a16-47ca975b16ec#theater-init"
-            },
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/fea8f2dd-0be1-4f79-bfbe-728d783b8ac4#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "09:40",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47078"
-            },
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:15",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69503"
-            },
-            {
-              "time": "14:05",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            }
-          ]
-        },
-        "2026-12-24": {
-          "the-space": [
-            {
-              "time": "11:25",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69604"
-            },
-            {
-              "time": "14:35",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69627"
-            },
-            {
-              "time": "15:15",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69611"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
-      "title": "Il Re Dei Re. La Più Grande Storia Mai Raccontata",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/224985/standard_0b075ee6-74d8-4bd9-b6f7-32653e282958.jpg",
-      "durationMinutes": 103,
-      "genres": [
-        "Animazione",
-        "Famiglia"
-      ],
-      "synopsis": "Protagonisti sono Charles Dickens, suo figlio Walter e l’inseparabile gatta Willa proprio nei giorni della messa in scena del Canto di Natale. Tutto comincia quando Dickens narra al piccolo Walter la storia più grande mai raccontata, quando quella che sembrava una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Tra",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "the-space",
-          "type": "evento",
-          "badge": "Evento Extra",
-          "validity": "Rassegna speciale The Space Extra",
-          "dates": [
-            "2026-12-20",
-            "2026-12-23",
-            "2026-12-24"
-          ],
-          "description": "Il Re Dei Re. La Più Grande Storia Mai Raccontata — Rassegna Extra The Space",
-          "url": "https://www.thespacecinema.it/film/il-re-dei-re-la-piu-grande-storia-mai-raccontata"
-        }
-      ],
-      "showtimesByDate": {
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "15:45",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/224985/8d5c3f52-5cf3-4b98-b0ff-6e3b95af1d67#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:50",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-re-dei-re/acquista/5664/3120/47087"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:05",
-              "format": "2D",
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69505"
-            }
-          ]
-        },
-        "2026-12-23": {
-          "the-space": [
-            {
-              "time": "11:25",
-              "format": "2D",
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69502"
-            }
-          ]
-        },
-        "2026-12-24": {
-          "the-space": [
-            {
-              "time": "11:25",
-              "format": "2D",
-              "price": "8,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69605"
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "la-notte-delle-fragole",
       "title": "La Notte Delle Fragole",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/220880/standard_d98a2f44-54cb-40cf-a8fe-7205d426efdf.jpg",
@@ -2034,54 +1387,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "18:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220880/ce5542b8-fad3-49cf-982e-8fbb04eb86d2#theater-init"
-            },
-            {
-              "time": "20:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220880/a787e5b7-f969-4e5c-b082-db97b28b5124#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "00:10",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            },
-            {
-              "time": "10:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/la-notte-delle-fragole/acquista/5664/3141/47091"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:05",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69595"
-            },
-            {
-              "time": "12:35",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            },
-            {
-              "time": "22:40",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            }
-          ]
-        },
         "2026-12-21": {
           "arca": [
             {
@@ -2099,8 +1404,8 @@
             {
               "time": "00:10",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/la-notte-delle-fragole/acquista/5664/3141/47101"
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
             },
             {
               "time": "14:00",
@@ -2113,14 +1418,14 @@
             {
               "time": "16:05",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69501"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "22:50",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003833/69491"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             }
           ]
         },
@@ -2226,86 +1531,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "10:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/4162c491-0186-4cb2-bd65-de64f9d8071f#theater-init"
-            },
-            {
-              "time": "15:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/f1bb9cc2-024e-4c34-9f14-b60de0e5b077#theater-init"
-            },
-            {
-              "time": "17:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/822bcf85-6970-4dfc-90b0-a80848e1576d#theater-init"
-            },
-            {
-              "time": "18:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/bb57cfa0-aadc-429b-a71a-75e093f5ab71#theater-init"
-            },
-            {
-              "time": "20:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/f28a4988-43f5-45e7-9b0d-c04d1f154937#theater-init"
-            },
-            {
-              "time": "21:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/27907eba-e27e-4804-84f2-d1c7ff8eecd7#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3212/47085"
-            },
-            {
-              "time": "23:30",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:00",
-              "format": "2D",
-              "price": "4,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69531"
-            },
-            {
-              "time": "14:55",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            },
-            {
-              "time": "19:10",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            },
-            {
-              "time": "20:30",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            }
-          ]
-        },
         "2026-12-21": {
           "arca": [
             {
@@ -2333,52 +1558,40 @@
             {
               "time": "14:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3212/47093"
-            },
-            {
-              "time": "18:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3212/46989"
-            },
-            {
-              "time": "21:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3212/46990"
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
             },
             {
               "time": "23:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3212/47096"
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
             }
           ],
           "the-space": [
             {
               "time": "16:00",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69469"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "17:30",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69597"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "20:30",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69372"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "22:05",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69519"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             }
           ]
         },
@@ -2584,41 +1797,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/224977/27e2b8ea-aee9-4542-8081-702c55ead6fc#theater-init"
-            },
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/224977/ddb35f8b-eb92-4702-afe0-57dccd5fb694#theater-init"
-            },
-            {
-              "time": "20:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/224977/95198a3b-92b8-4e48-8101-56e6e51a8d4c#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "14:50",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:35",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            }
-          ]
-        },
         "2026-12-21": {
           "arca": [
             {
@@ -2636,22 +1814,22 @@
             {
               "time": "14:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/succedera-questa-notte/acquista/5664/3161/45126"
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
             }
           ],
           "the-space": [
             {
               "time": "16:05",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69517"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
               "time": "19:05",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69569"
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             }
           ]
         },
@@ -2758,6 +1936,139 @@
       }
     },
     {
+      "id": "hexe-il-regno-delle-streghe",
+      "title": "Hexe: Il Regno Delle Streghe",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/220883/standard_675192b6-d90e-4294-9774-63c636bcb269.jpg",
+      "durationMinutes": 109,
+      "genres": [
+        "Animazione",
+        "Avventura",
+        "Commedia",
+        "Fantasy",
+        "Famiglia"
+      ],
+      "synopsis": "La protagonista, Billie, è un'adolescente impulsiva e anticonformista che scopre di avere segrete doti magiche che una volta scatenate la catapultano fuori dalla periferia residenziale in cui vive, in uno spettacolare viaggio nel vasto regno delle streghe chiamato Hexe. Costretta a fare squadra con la iper-prudente madre Alice, scoprirà dei misteri di famigl",
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "the-space",
+          "type": "promo",
+          "badge": "Menù / Gadget al bar",
+          "validity": "Al bar dal Gio 26 Nov fino a esaurimento scorte",
+          "dates": [],
+          "description": "Fermati al bar e scopri il menù dedicato: bucket e cup e topper a scelta.",
+          "url": "https://www.thespacecinema.it/notizie-concorsi/menu-hexe-il-regno-delle-streghe"
+        }
+      ],
+      "showtimesByDate": {
+        "2026-12-21": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/d5e762cc-693c-4f6f-b04f-e8adc93b21a4#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
+            }
+          ]
+        },
+        "2026-12-22": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/ad0551f7-bfb2-485d-b162-64d54cc99f25#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47104"
+            },
+            {
+              "time": "17:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47105"
+            }
+          ]
+        },
+        "2026-12-23": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/7ca1f9f4-f621-4a5a-9067-8aeec8948ab5#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47109"
+            },
+            {
+              "time": "17:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47110"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:25",
+              "format": "2D",
+              "price": "4,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69462"
+            },
+            {
+              "time": "14:35",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69511"
+            },
+            {
+              "time": "15:25",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69602"
+            }
+          ]
+        },
+        "2026-12-24": {
+          "the-space": [
+            {
+              "time": "11:25",
+              "format": "2D",
+              "price": "4,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69604"
+            },
+            {
+              "time": "14:35",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69627"
+            },
+            {
+              "time": "15:15",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69611"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "scrooge-e-gli-spiriti-del-natale",
       "title": "Scrooge E Gli Spiriti Del Natale",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/212135/standard_3322d42b-762d-4c21-814a-5e5c4dec5cf7.jpg",
@@ -2771,15 +2082,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "20:45",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/212135/e850db6b-c4f2-422e-ad08-7c4dca4b9f9c#theater-init"
-            }
-          ]
-        },
         "2026-12-21": {
           "arca": [
             {
@@ -2792,8 +2094,8 @@
             {
               "time": "23:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/scrooge-gli-spiriti-del-natale/acquista/5664/3085/47103"
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
             }
           ]
         },
@@ -2869,77 +2171,6 @@
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/c09d833a-8154-427d-9029-444838c4c052#theater-init"
             }
           ]
-        },
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/4f3f27d0-d982-4cf0-a94b-1d0047cb04de#theater-init"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "oceania",
-      "title": "Oceania",
-      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/63272.jpg",
-      "durationMinutes": 115,
-      "genres": [
-        "Avventura",
-        "Commedia",
-        "Famiglia"
-      ],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-20": {
-          "the-space": [
-            {
-              "time": "11:10",
-              "format": "2D",
-              "price": "7,50€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "oceania-live-action-2026",
-      "title": "Oceania (live Action 2026)",
-      "poster": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/08/oceania-live-action/locandina_oceania.jpg?rev=448acb4286df4f2dbd1ead9cb4e01a9d",
-      "durationMinutes": 116,
-      "genres": [
-        "Animazione"
-      ],
-      "synopsis": "Nell'adattamento live-action Disney dell'acclamata avventura animata candidata all'Oscar®, Vaiana (Catherine Lagaʻaia) risponde al richiamo dell'oceano e, per la prima volta, viaggia oltre la barriera corallina dell’isola di Motunui con il famigerato semidio Maui (Dwayne Johnson) in un viaggio indimenticabile per riportare la prosperità al suo popolo.",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "the-space",
-          "type": "promo",
-          "badge": "CinemaPark Famiglie",
-          "validity": "Tariffa speciale per famiglie",
-          "dates": [
-            "2026-12-20"
-          ],
-          "description": "Film per famiglie aderente alla tariffa CinemaPark",
-          "url": "https://www.thespacecinema.it/film/oceania-live-action-2026"
-        }
-      ],
-      "showtimesByDate": {
-        "2026-12-20": {
-          "the-space": [
-            {
-              "time": "11:10",
-              "format": "2D",
-              "price": "3,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003471/69492"
-            }
-          ]
         }
       }
     },
@@ -2953,15 +2184,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-20": {
-          "arca": [
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229000/85fec3c4-8b94-4282-86e5-805e924040a2#theater-init"
-            }
-          ]
-        },
         "2026-12-21": {
           "arca": [
             {
@@ -3010,6 +2232,55 @@
               "format": "2D",
               "price": "Da 7,90 €",
               "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/47197"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
+      "title": "Il Re Dei Re. La Più Grande Storia Mai Raccontata",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/224985/standard_0b075ee6-74d8-4bd9-b6f7-32653e282958.jpg",
+      "durationMinutes": 103,
+      "genres": [
+        "Animazione",
+        "Famiglia"
+      ],
+      "synopsis": "Protagonisti sono Charles Dickens, suo figlio Walter e l’inseparabile gatta Willa proprio nei giorni della messa in scena del Canto di Natale. Tutto comincia quando Dickens narra al piccolo Walter la storia più grande mai raccontata, quando quella che sembrava una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Tra",
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "the-space",
+          "type": "evento",
+          "badge": "Evento Extra",
+          "validity": "Rassegna speciale The Space Extra",
+          "dates": [
+            "2026-12-20",
+            "2026-12-23",
+            "2026-12-24"
+          ],
+          "description": "Il Re Dei Re. La Più Grande Storia Mai Raccontata — Rassegna Extra The Space",
+          "url": "https://www.thespacecinema.it/film/il-re-dei-re-la-piu-grande-storia-mai-raccontata"
+        }
+      ],
+      "showtimesByDate": {
+        "2026-12-23": {
+          "the-space": [
+            {
+              "time": "11:25",
+              "format": "2D",
+              "price": "8,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69502"
+            }
+          ]
+        },
+        "2026-12-24": {
+          "the-space": [
+            {
+              "time": "11:25",
+              "format": "2D",
+              "price": "8,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69605"
             }
           ]
         }
