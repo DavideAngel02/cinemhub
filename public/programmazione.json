@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:53:12.255Z",
+  "generatedAt": "2026-12-22T20:24:19.707Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -73,7 +73,7 @@
     {
       "id": "avengers-doomsday",
       "title": "Avengers: Doomsday",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/229034/standard_0a1c6813-47c7-4f3c-9188-43e145418ccd.jpg",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/193523/standard_ef77fa29-9912-4f71-891b-9a93cf3b3cd7.jpg",
       "durationMinutes": 150,
       "genres": [
         "Azione",
@@ -94,6 +94,17 @@
           ],
           "description": "Avengers: Doomsday — Infinity Vision",
           "url": "https://arca.multicinema.18tickets.it/film/193523?ref_date=2026-12-22"
+        },
+        {
+          "cinemaId": "arca",
+          "type": "evento",
+          "badge": "LinguaOriginale",
+          "validity": "Mer 23 Dic (Multiplex Arca)",
+          "dates": [
+            "2026-12-23"
+          ],
+          "description": "Avengers: Doomsday - V. O — LinguaOriginale",
+          "url": "https://arca.multicinema.18tickets.it/film/235037?ref_date=2026-12-23"
         },
         {
           "cinemaId": "arca",
@@ -1505,8 +1516,20 @@
         "Drammatico"
       ],
       "synopsis": "Dopo il grande successo di DIAMANTI, che ha registrato oltre 2,4 milioni di spettatori in Italia e distribuito in più di 100 Paesi nel mondo, il nuovo progetto segna il ritorno di collaborazioni come quelle con Vanessa Scalera e Luca Argentero, Mara Venier e Geppi Cucciari e accoglie nuove presenze tra cui Miguel Ángel Silvestre, attore spagnolo di fama inte",
-      "isEvent": false,
-      "events": [],
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "arca",
+          "type": "evento",
+          "badge": "Evento",
+          "validity": "Dom 27 Dic (Multiplex Arca)",
+          "dates": [
+            "2026-12-27"
+          ],
+          "description": "Nella Gioia E Nel Dolore — Evento",
+          "url": "https://arca.multicinema.18tickets.it/film/238139?ref_date=2026-12-27"
+        }
+      ],
       "showtimesByDate": {
         "2026-12-22": {
           "arca": [
@@ -1755,14 +1778,14 @@
         "2026-12-27": {
           "arca": [
             {
-              "time": "15:30",
+              "time": "15:15",
               "format": "2D",
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/e2ef6e43-f2e6-4156-947a-c7ec28363623#theater-init"
             },
             {
-              "time": "18:15",
+              "time": "18:00",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/3d9cbdbc-6dbc-4448-aa79-40f27ebdf6d8#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/238139/72e9080b-b178-4ae3-a3e6-f312ff002b57#theater-init"
             },
             {
               "time": "19:30",
@@ -1855,42 +1878,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-22": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/224977/d553b9c2-6082-4761-b311-52060d7d3bc2#theater-init"
-            },
-            {
-              "time": "20:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/224977/918444d3-eea7-49f3-b1e6-f9901cddbed7#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "14:20",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:05",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            },
-            {
-              "time": "19:10",
-              "format": "2D",
-              "price": "6,00€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            }
-          ]
-        },
         "2026-12-23": {
           "arca": [
             {
@@ -2011,6 +1998,42 @@
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/224977/40523105-3059-4d70-8aea-818fd679e589#theater-init"
             }
           ]
+        },
+        "2026-12-22": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/224977/d553b9c2-6082-4761-b311-52060d7d3bc2#theater-init"
+            },
+            {
+              "time": "20:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/224977/918444d3-eea7-49f3-b1e6-f9901cddbed7#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "14:20",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "16:05",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
+            },
+            {
+              "time": "19:10",
+              "format": "2D",
+              "price": "6,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
+            }
+          ]
         }
       }
     },
@@ -2040,23 +2063,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-22": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/ad0551f7-bfb2-485d-b162-64d54cc99f25#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "14:40",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            }
-          ]
-        },
         "2026-12-23": {
           "arca": [
             {
@@ -2203,6 +2209,23 @@
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/9feb9982-cfbc-4fce-aaa9-1fdc33904391#theater-init"
             }
           ]
+        },
+        "2026-12-22": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/ad0551f7-bfb2-485d-b162-64d54cc99f25#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "14:40",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
+            }
+          ]
         }
       }
     },
@@ -2220,23 +2243,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-22": {
-          "arca": [
-            {
-              "time": "20:45",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/212135/6e8541d1-6b34-412e-8c89-1c8807690f43#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "23:50",
-              "format": "2D",
-              "price": "8,70€",
-              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
-            }
-          ]
-        },
         "2026-12-23": {
           "arca": [
             {
@@ -2307,6 +2313,23 @@
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/212135/5e322228-5820-4c55-86c1-395941cd6251#theater-init"
             }
           ]
+        },
+        "2026-12-22": {
+          "arca": [
+            {
+              "time": "20:45",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/212135/6e8541d1-6b34-412e-8c89-1c8807690f43#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "23:50",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
+            }
+          ]
         }
       }
     },
@@ -2320,21 +2343,21 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-22": {
-          "arca": [
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/a4334be2-153f-4976-a707-4a91706ff34d#theater-init"
-            }
-          ]
-        },
         "2026-12-23": {
           "arca": [
             {
               "time": "18:00",
               "format": "2D",
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/c09d833a-8154-427d-9029-444838c4c052#theater-init"
+            }
+          ]
+        },
+        "2026-12-22": {
+          "arca": [
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229001/a4334be2-153f-4976-a707-4a91706ff34d#theater-init"
             }
           ]
         }
