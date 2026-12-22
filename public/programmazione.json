@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:27:23.486Z",
+  "generatedAt": "2026-12-22T12:59:38.428Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -1553,7 +1553,7 @@
               "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
-              "time": "17:30",
+              "time": "17:25",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
@@ -1870,7 +1870,7 @@
           ],
           "uci-megalo": [
             {
-              "time": "14:50",
+              "time": "14:20",
               "format": "2D",
               "price": "8,70€",
               "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
@@ -1884,7 +1884,7 @@
               "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             },
             {
-              "time": "19:05",
+              "time": "19:10",
               "format": "2D",
               "price": "6,00€",
               "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
@@ -2822,8 +2822,20 @@
       "durationMinutes": null,
       "genres": [],
       "synopsis": "",
-      "isEvent": false,
-      "events": [],
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "arca",
+          "type": "evento",
+          "badge": "Evento",
+          "validity": "Dom 27 Dic (Multiplex Arca)",
+          "dates": [
+            "2026-12-27"
+          ],
+          "description": "Salute! — Evento",
+          "url": "https://arca.multicinema.18tickets.it/film/237512?ref_date=2026-12-27"
+        }
+      ],
       "showtimesByDate": {
         "2026-12-25": {
           "arca": [
@@ -2908,7 +2920,7 @@
             {
               "time": "18:30",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237250/87293088-ab78-422d-b546-299d23cbaf06#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237512/0b2b0023-96ef-4f91-a2eb-a891b66349fe#theater-init"
             },
             {
               "time": "20:10",
