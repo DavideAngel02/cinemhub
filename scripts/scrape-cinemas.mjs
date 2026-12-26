@@ -55,17 +55,29 @@ const DEFAULT_HEADERS = {
 
 const IT_MONTHS = {
   gennaio: 1,
+  gen: 1,
   febbraio: 2,
+  feb: 2,
   marzo: 3,
+  mar: 3,
   aprile: 4,
+  apr: 4,
   maggio: 5,
+  mag: 5,
   giugno: 6,
+  giu: 6,
   luglio: 7,
+  lug: 7,
   agosto: 8,
+  ago: 8,
   settembre: 9,
+  set: 9,
   ottobre: 10,
+  ott: 10,
   novembre: 11,
+  nov: 11,
   dicembre: 12,
+  dic: 12,
 };
 
 // --- Date helpers (Europe/Rome) ---
@@ -1558,7 +1570,20 @@ const MYMOVIES_CONFIG = {
   },
 };
 
-async function scrapeComingSoonFallback(cinemaId, todayISO) {
+function parseComingSoonFormatLabel(rawLabel) {
+  const s = (rawLabel || '').trim();
+  const tags = [];
+  if (/\bO\.?V\.?\b|lingua originale/i.test(s)) tags.push('V.O.');
+  let format = '2D';
+  if (/isens|isense/i.test(s)) format = 'iSense';
+  else if (/\bimax\b/i.test(s)) format = 'IMAX';
+  else if (/\b3d\b/i.test(s)) format = '3D';
+  return { format, tags };
+}
+
+async function scrapeComingSoonFallback(cinemaId, allowedDates) {
+  const todayISO = allowedDates[0];
+  const dateSet = new Set(allowedDates);
   const url = COMINGSOON_URLS[cinemaId];
   if (!url) return [];
   const html = await fetchText(url);
@@ -1566,6 +1591,7 @@ async function scrapeComingSoonFallback(cinemaId, todayISO) {
   const results = [];
   const officialUrl = OFFICIAL_CINEMA_URLS[cinemaId] || url;
 
+  const filmCards = [];
   $('.header-scheda').each((_, el) => {
     const $el = $(el);
     const rawTitle = $el.find('.tit_olo').first().text().replace(/\s+/g, ' ').trim();
@@ -1578,16 +1604,17 @@ async function scrapeComingSoonFallback(cinemaId, todayISO) {
       : [];
     const durMatch = $el.find('.meta .p:contains("Durata") span').text().match(/(\d{2,3})/);
     const durationMinutes = durMatch ? Number(durMatch[1]) : null;
+    const ticketHref = $el.find('a[href*="/ticket/"]').attr('href') || '';
 
-    const times = [];
+    const todayTimes = [];
     $el.find('.cs-btn.sala .row-between span:last-child').each((__, s) => {
       const txt = $(s).text().replace(/\s+/g, ' ').trim();
       const tm = txt.match(/(\d{2})[.:](\d{2})/);
       if (!tm) return;
       const time = `${tm[1]}:${tm[2]}`;
       const priceM = txt.match(/([\d,]+\s*€)/);
-      if (!times.some((x) => x.time === time)) {
-        times.push({
+      if (!todayTimes.some((x) => x.time === time)) {
+        todayTimes.push({
           time,
           format: '2D',
           ...(priceM ? { price: priceM[1].replace(/\s+/g, '') } : {}),
@@ -1596,19 +1623,87 @@ async function scrapeComingSoonFallback(cinemaId, todayISO) {
       }
     });
 
-    if (!times.length) return;
-
-    results.push({
-      cinemaId,
+    filmCards.push({
       rawTitle,
       poster,
-      url: officialUrl,
-      durationMinutes,
       genres,
-      synopsis: '',
-      events: [],
-      showtimesByDate: { [todayISO]: times },
+      durationMinutes,
+      ticketHref,
+      todayTimes,
     });
+  });
+
+  // Fetch multi-day /ticket/?idf=... pages in parallel to get all upcoming days + direct checkout URLs
+  await mapConcurrent(filmCards, 4, async (card) => {
+    const showtimesByDate = {};
+    if (card.ticketHref) {
+      try {
+        const tHtml = await fetchText(`https://www.comingsoon.it${card.ticketHref}`);
+        const $t = cheerio.load(tHtml);
+
+        $t('h3.c.mbl').each((_, hEl) => {
+          const $h = $t(hEl);
+          const formatHeader = $h.prev().text().replace(/\s+/g, ' ').trim();
+          const { format, tags } = parseComingSoonFormatLabel(formatHeader);
+
+          // Collect .media blocks belonging to this format section until the next h3.c.mbl
+          let $cur = $h.next();
+          while ($cur.length > 0 && !$cur.is('h3.c.mbl')) {
+            const $medias = $cur.is('.media') ? $cur : $cur.find('.media');
+            $medias.each((__, mEl) => {
+              const $m = $t(mEl);
+              const dayNum = $m.find('.calendar-icon .day').text().trim();
+              const monthStr = $m.find('.calendar-icon .month').text().trim();
+              const isoDate = resolveItalianDayMonthToISO(dayNum, monthStr, todayISO);
+              if (!isoDate || !dateSet.has(isoDate)) return;
+
+              $m.find('button[data-url]').each((___, bEl) => {
+                const $b = $t(bEl);
+                const time = $b.text().trim();
+                if (!/^\d{2}:\d{2}$/.test(time)) return;
+                let dataUrl = ($b.attr('data-url') || '').replace(/[?&]SC_CMP=[^&]+/, '');
+                // Keep direct The Space / Webtic UCI URLs, otherwise official cinema page
+                const bookingUrl =
+                  dataUrl && /thespacecinema\.it|ucicinemas\.it|webtic\.it|18tickets\.it/i.test(dataUrl)
+                    ? dataUrl
+                    : officialUrl;
+
+                if (!showtimesByDate[isoDate]) showtimesByDate[isoDate] = [];
+                if (!showtimesByDate[isoDate].some((x) => x.time === time && x.format === format)) {
+                  showtimesByDate[isoDate].push({
+                    time,
+                    format,
+                    ...(tags.length ? { tags } : {}),
+                    bookingUrl,
+                  });
+                }
+              });
+            });
+            $cur = $cur.next();
+          }
+        });
+      } catch {
+        // Fallback to todayTimes from cinema main page
+      }
+    }
+
+    if (Object.keys(showtimesByDate).length === 0 && card.todayTimes.length > 0) {
+      showtimesByDate[todayISO] = card.todayTimes;
+    }
+
+    if (Object.keys(showtimesByDate).length > 0) {
+      results.push({
+        cinemaId,
+        rawTitle: card.rawTitle,
+        poster: card.poster,
+        url: officialUrl,
+        durationMinutes: card.durationMinutes,
+        genres: card.genres,
+        synopsis: '',
+        events: [],
+        showtimesByDate,
+      });
+    }
   });
 
   return results;
@@ -1893,10 +1988,13 @@ async function scrapeCinemaWithFallbacks(cinemaId, primaryFn, allowedDates, prev
 
   if (entries.length === 0) {
     try {
-      const csEntries = await scrapeComingSoonFallback(cinemaId, todayISO);
+      const csEntries = await scrapeComingSoonFallback(cinemaId, allowedDates);
       if (csEntries.length > 0) {
         entries = csEntries;
-        source = 'fallback-comingsoon';
+        const multiDayCount = new Set(
+          csEntries.flatMap((e) => Object.keys(e.showtimesByDate || {}))
+        ).size;
+        source = multiDayCount > 1 ? 'fallback-comingsoon-multiday' : 'fallback-comingsoon';
       }
     } catch (err) {
       console.warn(`[${cinemaId}] Fallback ComingSoon fallito (${err.message}).`);
@@ -1926,8 +2024,11 @@ async function scrapeCinemaWithFallbacks(cinemaId, primaryFn, allowedDates, prev
     }
   }
 
-  // If aggregator fallback only got todayISO, preserve future days & events from previous JSON
-  if (entries.length > 0 && source !== 'official' && prevData) {
+  // Preserve future days from previous JSON ONLY when fallback returned 1 day (today only)
+  const uniqueFallbackDays = new Set(
+    entries.flatMap((e) => Object.keys(e.showtimesByDate || {}))
+  );
+  if (entries.length > 0 && source !== 'official' && uniqueFallbackDays.size <= 1 && prevData) {
     const futurePrev = extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, {
       minDate: addDaysISO(todayISO, 1),
     });
