@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:59:35.999Z",
+  "generatedAt": "2026-12-27T11:26:37.997Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -3240,6 +3240,32 @@
               "time": "15:30",
               "format": "2D",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69771"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "oceania",
+      "title": "Oceania",
+      "poster": "https://mr.comingsoon.it/imgdb/locandine/235x336/63272.jpg",
+      "durationMinutes": 115,
+      "genres": [
+        "Avventura",
+        "Commedia",
+        "Famiglia"
+      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2026-12-27": {
+          "the-space": [
+            {
+              "time": "11:00",
+              "format": "2D",
+              "price": "7,50€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             }
           ]
         }
