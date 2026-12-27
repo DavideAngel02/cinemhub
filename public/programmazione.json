@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:26:37.997Z",
+  "generatedAt": "2026-12-27T18:14:16.356Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -803,6 +803,11 @@
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47322"
             },
             {
+              "time": "21:50",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47421"
+            },
+            {
               "time": "22:40",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46777"
@@ -916,9 +921,24 @@
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47349"
             },
             {
+              "time": "17:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47388"
+            },
+            {
+              "time": "18:50",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47362"
+            },
+            {
               "time": "20:00",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46778"
+            },
+            {
+              "time": "21:40",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47363"
             },
             {
               "time": "22:40",
@@ -1634,39 +1654,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-27": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/eab5136b-20cc-4602-abe5-917621a1283d#theater-init"
-            },
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/87ba6f40-0029-4d17-b8e8-95b0d8d9235b#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47020"
-            },
-            {
-              "time": "13:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47284"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:05",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69757"
-            }
-          ]
-        },
         "2026-12-28": {
           "arca": [
             {
@@ -1775,6 +1762,39 @@
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69782"
             }
           ]
+        },
+        "2026-12-27": {
+          "arca": [
+            {
+              "time": "15:20",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/eab5136b-20cc-4602-abe5-917621a1283d#theater-init"
+            },
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/87ba6f40-0029-4d17-b8e8-95b0d8d9235b#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "10:50",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47020"
+            },
+            {
+              "time": "13:50",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47284"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69757"
+            }
+          ]
         }
       }
     },
@@ -1791,34 +1811,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-27": {
-          "arca": [
-            {
-              "time": "15:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/be8e2d90-a253-4f73-9c32-39a833474d4f#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:40",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3120/47012"
-            },
-            {
-              "time": "13:20",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3120/47204"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:10",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69705"
-            }
-          ]
-        },
         "2026-12-28": {
           "arca": [
             {
@@ -1902,6 +1894,34 @@
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69827"
             }
           ]
+        },
+        "2026-12-27": {
+          "arca": [
+            {
+              "time": "15:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/be8e2d90-a253-4f73-9c32-39a833474d4f#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "10:40",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3120/47012"
+            },
+            {
+              "time": "13:20",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3120/47204"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69705"
+            }
+          ]
         }
       }
     },
@@ -1974,9 +1994,9 @@
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47286"
             },
             {
-              "time": "22:10",
+              "time": "22:45",
               "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47287"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47420"
             }
           ],
           "the-space": [
@@ -2050,6 +2070,11 @@
               "time": "17:00",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/46566"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47333"
             },
             {
               "time": "19:10",
@@ -2734,11 +2759,6 @@
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47277"
             },
             {
-              "time": "19:20",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/46999"
-            },
-            {
               "time": "20:30",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47316"
@@ -2855,6 +2875,11 @@
               "time": "19:20",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47001"
+            },
+            {
+              "time": "20:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47422"
             },
             {
               "time": "22:00",
