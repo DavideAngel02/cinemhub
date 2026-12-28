@@ -1845,6 +1845,21 @@ function extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, opts 
 // MERGE & DEDUPLICATE
 // ============================================================================
 
+function ensureTitleKeys(obj, rawTitle) {
+  const fullKey = normalizeTitleKey(rawTitle);
+  const noTheKey = fullKey.replace(/^the\s+/, '');
+  const tokenKey = normalizeTokenKey(rawTitle);
+  const { main: mainKey } = splitMainAndSubtitle(rawTitle);
+  if (!obj._keys) obj._keys = new Set();
+  if (!obj._tokenKeys) obj._tokenKeys = new Set();
+  if (!obj._mainKeys) obj._mainKeys = new Set();
+  obj._keys.add(fullKey);
+  obj._keys.add(noTheKey);
+  if (tokenKey) obj._tokenKeys.add(tokenKey);
+  if (mainKey) obj._mainKeys.add(mainKey);
+  return obj;
+}
+
 function findMatchingFilm(mergedList, rawTitle) {
   const fullKey = normalizeTitleKey(rawTitle);
   const tokenKey = normalizeTokenKey(rawTitle);
@@ -1871,6 +1886,73 @@ function findMatchingFilm(mergedList, rawTitle) {
   return null;
 }
 
+function mergeFallbackWithPrevious(fallbackEntries, prevData, cinemaId, allowedDates, todayISO) {
+  const prevEntries = extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, {
+    minDate: todayISO,
+  });
+  if (prevEntries.length === 0) return { entries: fallbackEntries, restored: 0 };
+
+  const allowedDateSet = new Set(allowedDates);
+  const indexed = fallbackEntries.map((entry) =>
+    ensureTitleKeys(
+      {
+        ...entry,
+        events: [...(entry.events || [])],
+        showtimesByDate: { ...(entry.showtimesByDate || {}) },
+      },
+      entry.rawTitle
+    )
+  );
+  let restored = 0;
+
+  for (const prevEntry of prevEntries) {
+    const validEvents = (prevEntry.events || []).filter(
+      (ev) => !ev.dates?.length || ev.dates.some((d) => allowedDateSet.has(d))
+    );
+    const match = findMatchingFilm(indexed, prevEntry.rawTitle);
+
+    if (!match) {
+      indexed.push(ensureTitleKeys({ ...prevEntry, events: validEvents }, prevEntry.rawTitle));
+      restored++;
+      continue;
+    }
+
+    // Fallback aggregators miss metadata, events/promos, and extra release days
+    if (!match.poster && prevEntry.poster) match.poster = prevEntry.poster;
+    if (!match.durationMinutes && prevEntry.durationMinutes) {
+      match.durationMinutes = prevEntry.durationMinutes;
+    }
+    if ((!match.genres || match.genres.length === 0) && prevEntry.genres?.length) {
+      match.genres = [...prevEntry.genres];
+    }
+    if (!match.synopsis && prevEntry.synopsis) match.synopsis = prevEntry.synopsis;
+
+    let restoredForFilm = false;
+    for (const ev of validEvents) {
+      const dup = match.events.some(
+        (e) => e.cinemaId === ev.cinemaId && e.badge === ev.badge && e.validity === ev.validity
+      );
+      if (!dup) {
+        match.events.push(ev);
+        restoredForFilm = true;
+      }
+    }
+
+    for (const [date, slots] of Object.entries(prevEntry.showtimesByDate || {})) {
+      if (!match.showtimesByDate[date]?.length && slots?.length) {
+        match.showtimesByDate[date] = slots;
+        restoredForFilm = true;
+      }
+    }
+    if (restoredForFilm) restored++;
+  }
+
+  return {
+    entries: indexed.map(({ _keys, _tokenKeys, _mainKeys, ...clean }) => clean),
+    restored,
+  };
+}
+
 function preferBetterTitle(currentTitle, candidateTitle) {
   if (!candidateTitle) return currentTitle;
   const curIsAllCaps = currentTitle === currentTitle.toUpperCase();
@@ -1887,34 +1969,27 @@ function mergeCinemaData(cinemaEntries, allowedDates) {
   const merged = [];
 
   for (const item of cinemaEntries) {
-    const fullKey = normalizeTitleKey(item.rawTitle);
-    const noTheKey = fullKey.replace(/^the\s+/, '');
-    const tokenKey = normalizeTokenKey(item.rawTitle);
-    const { main: mainKey } = splitMainAndSubtitle(item.rawTitle);
     const displayTitle = cleanDisplayTitle(item.rawTitle);
 
     let film = findMatchingFilm(merged, item.rawTitle);
     if (!film) {
-      film = {
-        id: slugifyId(displayTitle || fullKey),
-        title: displayTitle,
-        poster: item.poster || '',
-        durationMinutes: item.durationMinutes || null,
-        genres: [...item.genres],
-        synopsis: item.synopsis || '',
-        isEvent: false,
-        events: [],
-        showtimesByDate: {},
-        _keys: new Set([fullKey, noTheKey]),
-        _tokenKeys: new Set(tokenKey ? [tokenKey] : []),
-        _mainKeys: new Set(mainKey ? [mainKey] : []),
-      };
+      film = ensureTitleKeys(
+        {
+          id: slugifyId(displayTitle || normalizeTitleKey(item.rawTitle)),
+          title: displayTitle,
+          poster: item.poster || '',
+          durationMinutes: item.durationMinutes || null,
+          genres: [...item.genres],
+          synopsis: item.synopsis || '',
+          isEvent: false,
+          events: [],
+          showtimesByDate: {},
+        },
+        item.rawTitle
+      );
       merged.push(film);
     } else {
-      film._keys.add(fullKey);
-      film._keys.add(noTheKey);
-      if (tokenKey) film._tokenKeys.add(tokenKey);
-      if (mainKey) film._mainKeys.add(mainKey);
+      ensureTitleKeys(film, item.rawTitle);
 
       film.title = preferBetterTitle(film.title, displayTitle);
       if (!film.poster && item.poster) film.poster = item.poster;
@@ -2025,6 +2100,22 @@ async function scrapeCinemaWithFallbacks(cinemaId, primaryFn, allowedDates, prev
     }
   }
 
+  // When using fallback aggregators (e.g. datacenter IP blocked), merge missing future films,
+  // extra days, events/promos, and metadata from previous official data in programmazione.json
+  if (entries.length > 0 && source !== 'official' && prevData) {
+    const mergedPrev = mergeFallbackWithPrevious(
+      entries,
+      prevData,
+      cinemaId,
+      allowedDates,
+      todayISO
+    );
+    entries = mergedPrev.entries;
+    if (mergedPrev.restored > 0) {
+      source += `+merged-prev(${mergedPrev.restored})`;
+    }
+  }
+
   // Preserve earlier today's showtimes (time < currentRomeTime) so mid-day/evening runs don't delete morning/afternoon shows
   if (entries.length > 0 && prevData) {
     const earlierToday = extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, {
@@ -2033,20 +2124,6 @@ async function scrapeCinemaWithFallbacks(cinemaId, primaryFn, allowedDates, prev
     });
     if (earlierToday.length > 0) {
       entries = [...entries, ...earlierToday];
-    }
-  }
-
-  // Preserve future days from previous JSON ONLY when fallback returned 1 day (today only)
-  const uniqueFallbackDays = new Set(
-    entries.flatMap((e) => Object.keys(e.showtimesByDate || {}))
-  );
-  if (entries.length > 0 && source !== 'official' && uniqueFallbackDays.size <= 1 && prevData) {
-    const futurePrev = extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, {
-      minDate: addDaysISO(todayISO, 1),
-    });
-    if (futurePrev.length > 0) {
-      entries = [...entries, ...futurePrev];
-      source += '+preserved-future';
     }
   }
 
