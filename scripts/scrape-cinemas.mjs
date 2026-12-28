@@ -4,7 +4,7 @@ import path from 'node:path';
 import * as cheerio from 'cheerio';
 
 const TIMEZONE = 'Europe/Rome';
-const DAYS_WINDOW = 8; // Oggi + 7 giorni
+const DAYS_WINDOW = 10; // Oggi + 9 giorni (copre sempre anche la nuova settimana cinematografica)
 
 const CINEMAS = [
   {
@@ -285,17 +285,18 @@ function cleanDisplayTitle(title) {
   let t = title
     .replace(/\s+/g, ' ')
     .replace(/\bC\.?A\.?\b/gi, '')
-    .replace(/\s*-\s*Lingua originale\b/gi, '')
-    .replace(/\s*\(V\.?O\.?\)/gi, '')
+    .replace(/\s*[-–—]\s*Lingua originale\b/gi, '')
+    .replace(/\s*[-–—]\s*V\.?\s*O\.?\b/gi, '')
+    .replace(/\s*\(V\.?\s*O\.?\)/gi, '')
     .replace(/\s*\(re-?release\)/gi, '')
     .replace(/\s*\(ebenezer\)/gi, '')
     .replace(/^Anteprima:\s*/i, '')
     .replace(/^Una cena al cinema:\s*/i, '')
-    .replace(/\s*-\s*Infinity Vision\b/gi, '')
+    .replace(/\s*[-–—]\s*Infinity Vision\b/gi, '')
     .replace(/\s*[-–—]\s*3D\b/gi, '')
     .replace(/\s+4K\b/gi, '')
     .replace(/\s+3D\b/gi, '')
-    .replace(/\s*-\s*\d+(?:°|º|mo|esimo)?\s*Anniversario\b/gi, '')
+    .replace(/\s*[-–—]\s*\d+(?:°|º|mo|esimo)?\s*Anniversario\b/gi, '')
     .replace(/\s+/g, ' ')
     .replace(/[\s\-–—:.]+$/, (m) => (m.includes('!') ? '!' : ''))
     .trim();
@@ -304,7 +305,7 @@ function cleanDisplayTitle(title) {
   if (letters.length > 3 && letters === letters.toUpperCase()) {
     t = t
       .toLowerCase()
-      .replace(/(^|\s|['’:-])([a-zà-ÿ])/g, (_, sep, ch) => sep + ch.toUpperCase());
+      .replace(/(^|\s|['’‘:-])([a-zà-ÿ])/g, (_, sep, ch) => sep + ch.toUpperCase());
   }
   return t;
 }
@@ -324,7 +325,7 @@ function normalizeTitleKey(title) {
     .replace(/\b\d+\s*(?:°|º|mo|esimo|o)?\s*anniversario\b/gi, '')
     .replace(/\bthe movie\b/gi, '')
     .replace(/\bspider[\s-]+man\b/gi, 'spiderman')
-    .replace(/['’`"“”.,!?;:()\[\]]+/g, ' ')
+    .replace(/['’‘`'"“”.,!?;:()\[\]]+/g, ' ')
     .replace(/[-–—/]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
@@ -929,7 +930,12 @@ async function scrapeUciMegaloBrowser(allowedDates) {
       waitUntil: 'domcontentloaded',
       timeout: 30000,
     });
-    await page.waitForTimeout(3000);
+    await page
+      .waitForFunction(() => !document.title.includes('Just a moment') && document.body.innerHTML.length > 10000, {
+        timeout: 8000,
+      })
+      .catch(() => {});
+    await page.waitForTimeout(1000);
 
     const baseHtml = await page.content();
     const baseRsc = extractRscText(baseHtml);
@@ -1460,7 +1466,13 @@ async function scrapeTheSpaceBrowser(allowedDates) {
       waitUntil: 'domcontentloaded',
       timeout: 30000,
     });
-    await page.waitForTimeout(3500);
+    await page
+      .waitForFunction(
+        () => !document.title.includes('Just a moment') && Boolean(document.getElementById('__NEXT_DATA__')),
+        { timeout: 8000 }
+      )
+      .catch(() => {});
+    await page.waitForTimeout(1000);
 
     const payload = await page.evaluate(async () => {
       const auth = await fetch('/api/microservice/auth/token', {
