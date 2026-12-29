@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:47:01.724Z",
+  "generatedAt": "2026-12-29T12:59:42.343Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -86,9 +86,9 @@
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/229034/standard_0a1c6813-47c7-4f3c-9188-43e145418ccd.jpg",
       "durationMinutes": 150,
       "genres": [
+        "Azione",
         "Avventura",
-        "Fantascienza",
-        "Azione"
+        "Fantascienza"
       ],
       "synopsis": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
       "isEvent": false,
@@ -154,32 +154,27 @@
             {
               "time": "14:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/47403"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47403"
             },
             {
               "time": "17:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44481"
+              "format": "iSense",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/44481"
             },
             {
               "time": "18:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/47404"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47404"
             },
             {
               "time": "21:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44482"
+              "format": "iSense",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/44482"
             },
             {
               "time": "22:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/47405"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47405"
             }
           ],
           "the-space": [
@@ -207,52 +202,41 @@
             {
               "time": "14:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69799"
             },
             {
               "time": "15:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69820"
             },
             {
               "time": "16:50",
               "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69788"
             },
             {
               "time": "17:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66798"
             },
             {
               "time": "18:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69821"
             },
             {
               "time": "20:25",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69846"
             },
             {
               "time": "21:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66799"
             },
             {
               "time": "22:15",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69822"
             }
           ]
@@ -298,124 +282,102 @@
           "uci-megalo": [
             {
               "time": "10:00",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/47348"
+              "format": "iSense",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/47348"
             },
             {
               "time": "11:30",
-              "format": "2DENGsottotitoli ITA",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2952/47394"
+              "format": "2D",
+              "tags": [
+                "V.O."
+              ],
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2952/47394"
             },
             {
               "time": "13:30",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44483"
+              "format": "iSense",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/44483"
             },
             {
               "time": "14:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/47407"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47407"
             },
             {
               "time": "17:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44484"
+              "format": "iSense",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/44484"
             },
             {
               "time": "18:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/47408"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47408"
             },
             {
               "time": "21:20",
-              "format": "ISENSE - INFINITY VISION",
-              "price": "Da 9,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2944/44485"
+              "format": "iSense",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/44485"
             },
             {
               "time": "22:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/avengers-doomsday/acquista/5664/2954/47409"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47409"
             }
           ],
           "the-space": [
             {
               "time": "11:30",
               "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69879"
             },
             {
               "time": "11:55",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69815"
             },
             {
               "time": "13:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69828"
             },
             {
               "time": "14:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69795"
             },
             {
               "time": "15:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69816"
             },
             {
               "time": "16:50",
               "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69784"
             },
             {
               "time": "17:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66796"
             },
             {
               "time": "18:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69817"
             },
             {
               "time": "21:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66797"
             },
             {
               "time": "21:45",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69868"
             },
             {
               "time": "22:15",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69818"
             }
           ]
@@ -432,13 +394,11 @@
             {
               "time": "15:10",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69538"
             },
             {
               "time": "18:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69539"
             }
           ]
@@ -463,15 +423,18 @@
           ],
           "the-space": [
             {
+              "time": "14:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70025"
+            },
+            {
               "time": "18:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69550"
             },
             {
               "time": "21:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69551"
             }
           ]
@@ -496,15 +459,23 @@
           ],
           "the-space": [
             {
+              "time": "11:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70023"
+            },
+            {
+              "time": "14:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70024"
+            },
+            {
               "time": "18:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69548"
             },
             {
               "time": "21:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69549"
             }
           ]
@@ -529,15 +500,23 @@
           ],
           "the-space": [
             {
+              "time": "11:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70021"
+            },
+            {
+              "time": "14:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70022"
+            },
+            {
               "time": "18:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69546"
             },
             {
               "time": "21:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69547"
             }
           ]
@@ -562,15 +541,23 @@
           ],
           "the-space": [
             {
+              "time": "11:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70019"
+            },
+            {
+              "time": "14:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70020"
+            },
+            {
               "time": "18:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69544"
             },
             {
               "time": "21:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69545"
             }
           ]
@@ -597,13 +584,11 @@
             {
               "time": "18:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69542"
             },
             {
               "time": "21:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69543"
             }
           ]
@@ -665,38 +650,37 @@
             {
               "time": "15:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/47391"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47391"
             },
             {
               "time": "16:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/47016"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47016"
             },
             {
               "time": "18:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/47367"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47367"
             },
             {
               "time": "20:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/46780"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46780"
             },
             {
               "time": "21:40",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/47368"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47368"
             },
             {
               "time": "22:40",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/46781"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46781"
+            },
+            {
+              "time": "22:50",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47439"
             }
           ],
           "the-space": [
@@ -713,51 +697,38 @@
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69838"
             },
             {
-              "time": "14:05",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69870"
-            },
-            {
               "time": "16:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69195"
             },
             {
               "time": "17:10",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69856"
             },
             {
               "time": "18:10",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69800"
             },
             {
               "time": "19:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69196"
             },
             {
               "time": "19:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69857"
             },
             {
               "time": "21:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69197"
             },
             {
               "time": "22:25",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69858"
             }
           ]
@@ -799,105 +770,88 @@
             {
               "time": "15:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/47395"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47395"
             },
             {
               "time": "16:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/47018"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47018"
             },
             {
               "time": "17:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/47396"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47396"
             },
             {
               "time": "20:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/46782"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46782"
             },
             {
               "time": "22:40",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/46783"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46783"
             }
           ],
           "the-space": [
             {
               "time": "12:00",
               "format": "2D",
-              "price": "4,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69794"
             },
             {
               "time": "13:00",
               "format": "2D",
-              "price": "4,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69833"
             },
             {
               "time": "13:40",
               "format": "2D",
-              "price": "4,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69844"
             },
             {
               "time": "14:05",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69865"
             },
             {
               "time": "15:45",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69834"
             },
             {
               "time": "16:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69186"
             },
             {
               "time": "17:10",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69851"
             },
             {
               "time": "18:10",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69796"
             },
             {
               "time": "19:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69187"
             },
             {
               "time": "19:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69852"
             },
             {
               "time": "21:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69188"
             },
             {
               "time": "22:25",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69853"
             }
           ]
@@ -914,39 +868,33 @@
             {
               "time": "16:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/47019"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47019"
             },
             {
               "time": "20:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/46784"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46784"
             },
             {
               "time": "22:40",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/46785"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46785"
             }
           ],
           "the-space": [
             {
               "time": "14:10",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69908"
             },
             {
               "time": "16:45",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69909"
             },
             {
               "time": "19:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69910"
             }
           ]
@@ -986,22 +934,39 @@
           ],
           "the-space": [
             {
+              "time": "14:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70038"
+            },
+            {
               "time": "16:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69905"
+            },
+            {
+              "time": "17:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70039"
             },
             {
               "time": "18:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69906"
+            },
+            {
+              "time": "19:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70040"
             },
             {
               "time": "21:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69907"
+            },
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70041"
             }
           ]
         },
@@ -1040,22 +1005,49 @@
           ],
           "the-space": [
             {
+              "time": "11:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70005"
+            },
+            {
+              "time": "13:15",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70037"
+            },
+            {
+              "time": "14:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70006"
+            },
+            {
               "time": "16:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69911"
+            },
+            {
+              "time": "17:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70007"
             },
             {
               "time": "18:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69912"
+            },
+            {
+              "time": "19:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70008"
             },
             {
               "time": "21:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69913"
+            },
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70009"
             }
           ]
         },
@@ -1094,21 +1086,23 @@
           ],
           "the-space": [
             {
+              "time": "13:15",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70014"
+            },
+            {
               "time": "16:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69902"
             },
             {
               "time": "18:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69903"
             },
             {
               "time": "21:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69904"
             }
           ]
@@ -1148,22 +1142,44 @@
           ],
           "the-space": [
             {
+              "time": "11:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70027"
+            },
+            {
+              "time": "14:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70028"
+            },
+            {
               "time": "16:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69899"
+            },
+            {
+              "time": "17:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70029"
             },
             {
               "time": "18:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69900"
+            },
+            {
+              "time": "19:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70030"
             },
             {
               "time": "21:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69901"
+            },
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70031"
             }
           ]
         },
@@ -1204,19 +1220,16 @@
             {
               "time": "16:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69896"
             },
             {
               "time": "18:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69897"
             },
             {
               "time": "21:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69898"
             }
           ]
@@ -1227,11 +1240,11 @@
       "id": "dune-parte-tre",
       "title": "Dune – Parte Tre",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/180983/standard_368999ec-0f41-470c-a63f-7792796c0f6e.jpg",
-      "durationMinutes": 140,
+      "durationMinutes": 151,
       "genres": [
+        "Azione",
         "Avventura",
-        "Fantascienza",
-        "Azione"
+        "Fantascienza"
       ],
       "synopsis": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme",
       "isEvent": true,
@@ -1275,20 +1288,17 @@
             {
               "time": "14:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/47379"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47379"
             },
             {
               "time": "18:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/47380"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47380"
             },
             {
               "time": "21:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/47381"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47381"
             }
           ],
           "the-space": [
@@ -1301,13 +1311,11 @@
             {
               "time": "18:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69778"
             },
             {
               "time": "22:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69417"
             }
           ]
@@ -1334,51 +1342,43 @@
             {
               "time": "10:20",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/47202"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47202"
             },
             {
               "time": "11:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/47382"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47382"
             },
             {
               "time": "14:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/47383"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47383"
             },
             {
               "time": "18:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/47384"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47384"
             },
             {
               "time": "21:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/dune-parte-tre/acquista/5664/2859/47385"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47385"
             }
           ],
           "the-space": [
             {
               "time": "13:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69850"
             },
             {
               "time": "18:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69775"
             },
             {
               "time": "22:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69183"
             }
           ]
@@ -1395,7 +1395,6 @@
             {
               "time": "18:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69926"
             }
           ]
@@ -1459,7 +1458,6 @@
             {
               "time": "21:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69930"
             }
           ]
@@ -1481,7 +1479,6 @@
             {
               "time": "22:10",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69928"
             }
           ]
@@ -1492,13 +1489,13 @@
       "id": "hexe-il-regno-delle-streghe",
       "title": "Hexe: Il Regno Delle Streghe",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/220883/standard_675192b6-d90e-4294-9774-63c636bcb269.jpg",
-      "durationMinutes": 93,
+      "durationMinutes": 109,
       "genres": [
         "Animazione",
         "Avventura",
         "Commedia",
-        "Famiglia",
-        "Fantasy"
+        "Fantasy",
+        "Famiglia"
       ],
       "synopsis": "La protagonista, Billie, è un'adolescente impulsiva e anticonformista che scopre di avere segrete doti magiche che una volta scatenate la catapultano fuori dalla periferia residenziale in cui vive, in uno spettacolare viaggio nel vasto regno delle streghe chiamato Hexe. Costretta a fare squadra con la iper-prudente madre Alice, scoprirà dei misteri di famigl",
       "isEvent": false,
@@ -1527,8 +1524,7 @@
             {
               "time": "16:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47366"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47366"
             }
           ],
           "the-space": [
@@ -1557,27 +1553,23 @@
             {
               "time": "10:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47345"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47345"
             },
             {
               "time": "13:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47410"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47410"
             },
             {
               "time": "16:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/hexe-il-regno-delle-streghe/acquista/5664/3118/47371"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47371"
             }
           ],
           "the-space": [
             {
               "time": "11:35",
               "format": "2D",
-              "price": "4,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69782"
             }
           ]
@@ -1658,11 +1650,11 @@
       "id": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
       "title": "Il Re Dei Re. La Più Grande Storia Mai Raccontata",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237249/standard_5cbe28fc-320c-4977-8424-bdcbe09d13d8.jpg",
-      "durationMinutes": 104,
+      "durationMinutes": 103,
       "genres": [
         "Animazione",
-        "Avventura",
         "Famiglia",
+        "Avventura",
         "Fantasy"
       ],
       "synopsis": "Protagonisti sono Charles Dickens, suo figlio Walter e l’inseparabile gatta Willa proprio nei giorni della messa in scena del Canto di Natale. Tutto comincia quando Dickens narra al piccolo Walter la storia più grande mai raccontata, quando quella che sembrava una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Tra",
@@ -1725,21 +1717,18 @@
             {
               "time": "10:40",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-re-dei-re/acquista/5664/3120/47369"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3120/47369"
             },
             {
               "time": "13:20",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/il-re-dei-re/acquista/5664/3120/47370"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3120/47370"
             }
           ],
           "the-space": [
             {
               "time": "11:10",
               "format": "2D",
-              "price": "8,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69827"
             }
           ]
@@ -1795,12 +1784,12 @@
       "id": "jumanji-open-world",
       "title": "Jumanji: Open World",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237248/standard_bab4ef43-5f9a-4a2e-99ff-582f24b945f5.jpg",
-      "durationMinutes": 117,
+      "durationMinutes": 121,
       "genres": [
         "Avventura",
-        "Commedia",
         "Fantasy",
-        "Azione"
+        "Azione",
+        "Commedia"
       ],
       "synopsis": "Questo Natale, Dwayne Johnson, Kevin Hart, Jack Black e Karen Gillan si ritrovano in Jumanji: Open World, il nuovo travolgente capitolo del franchise action-adventure che ha conquistato il pubblico di tutto il mondo. I nostri eroi sono già sfuggiti alle pericolose giungle di Jumanji, ma questa volta il gioco evade dalla sua console, scatenando il caos nel no",
       "isEvent": true,
@@ -1851,34 +1840,24 @@
           ],
           "uci-megalo": [
             {
-              "time": "14:00",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/46567"
-            },
-            {
               "time": "17:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/46568"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/46568"
             },
             {
               "time": "17:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/47438"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47438"
             },
             {
               "time": "19:10",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/47029"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47029"
             },
             {
               "time": "22:10",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/47030"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47030"
             }
           ],
           "the-space": [
@@ -1897,25 +1876,21 @@
             {
               "time": "15:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69810"
             },
             {
               "time": "18:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/68972"
             },
             {
               "time": "20:15",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69789"
             },
             {
               "time": "21:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69811"
             }
           ]
@@ -1957,63 +1932,53 @@
             {
               "time": "14:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/46569"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/46569"
             },
             {
               "time": "17:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/46570"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/46570"
             },
             {
               "time": "19:10",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/47031"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47031"
             },
             {
               "time": "22:10",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/47032"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47032"
             }
           ],
           "the-space": [
             {
               "time": "11:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69864"
             },
             {
               "time": "12:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69806"
             },
             {
               "time": "15:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69807"
             },
             {
               "time": "18:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/68971"
             },
             {
               "time": "20:15",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69785"
             },
             {
               "time": "21:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69808"
             }
           ]
@@ -2035,39 +2000,33 @@
             {
               "time": "14:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/46571"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/46571"
             },
             {
               "time": "17:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/46572"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/46572"
             },
             {
               "time": "19:10",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/47206"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47206"
             },
             {
               "time": "22:10",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/jumanji-open-world/acquista/5664/3187/47207"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47207"
             }
           ],
           "the-space": [
             {
               "time": "15:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69914"
             },
             {
               "time": "18:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69915"
             }
           ]
@@ -2104,13 +2063,11 @@
             {
               "time": "17:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69924"
             },
             {
               "time": "20:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69942"
             }
           ]
@@ -2147,13 +2104,11 @@
             {
               "time": "17:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69922"
             },
             {
               "time": "20:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69941"
             }
           ]
@@ -2190,13 +2145,11 @@
             {
               "time": "17:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69920"
             },
             {
               "time": "20:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69940"
             }
           ]
@@ -2233,13 +2186,11 @@
             {
               "time": "17:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69918"
             },
             {
               "time": "20:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69939"
             }
           ]
@@ -2276,13 +2227,11 @@
             {
               "time": "17:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69916"
             },
             {
               "time": "20:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69938"
             }
           ]
@@ -2334,14 +2283,12 @@
             {
               "time": "14:40",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3212/47336"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3212/47336"
             },
             {
               "time": "21:30",
-              "format": "ISENSE",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3210/47338"
+              "format": "iSense",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3210/47338"
             }
           ],
           "the-space": [
@@ -2354,19 +2301,16 @@
             {
               "time": "15:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69777"
             },
             {
               "time": "17:05",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69845"
             },
             {
               "time": "20:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69801"
             }
           ]
@@ -2398,45 +2342,38 @@
             {
               "time": "10:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3212/47339"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3212/47339"
             },
             {
               "time": "14:40",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3212/47340"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3212/47340"
             },
             {
               "time": "21:30",
-              "format": "ISENSE",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3210/47342"
+              "format": "iSense",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3210/47342"
             }
           ],
           "the-space": [
             {
               "time": "12:20",
               "format": "2D",
-              "price": "4,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69773"
             },
             {
               "time": "15:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69774"
             },
             {
               "time": "18:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69835"
             },
             {
               "time": "20:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69797"
             }
           ]
@@ -2453,7 +2390,6 @@
             {
               "time": "18:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69893"
             }
           ]
@@ -2480,7 +2416,6 @@
             {
               "time": "19:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69936"
             }
           ]
@@ -2507,7 +2442,6 @@
             {
               "time": "19:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69934"
             }
           ]
@@ -2553,7 +2487,6 @@
             {
               "time": "18:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69929"
             }
           ]
@@ -2580,7 +2513,6 @@
             {
               "time": "19:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69927"
             }
           ]
@@ -2591,7 +2523,7 @@
       "id": "salute",
       "title": "Salute!",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237250/standard_43aaf4a4-f91d-4e00-9d08-6bea5d638acc.jpg",
-      "durationMinutes": 90,
+      "durationMinutes": 97,
       "genres": [
         "Commedia"
       ],
@@ -2660,38 +2592,32 @@
             {
               "time": "14:20",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47354"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47354"
             },
             {
               "time": "16:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47355"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47355"
             },
             {
               "time": "18:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47392"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47392"
             },
             {
               "time": "19:20",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47003"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47003"
             },
             {
               "time": "20:30",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47393"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47393"
             },
             {
               "time": "22:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47004"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47004"
             }
           ],
           "the-space": [
@@ -2704,49 +2630,41 @@
             {
               "time": "14:20",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69787"
             },
             {
               "time": "15:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69884"
             },
             {
               "time": "16:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69871"
             },
             {
               "time": "17:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69885"
             },
             {
               "time": "19:10",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69872"
             },
             {
               "time": "20:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69419"
             },
             {
               "time": "21:45",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69873"
             },
             {
               "time": "22:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69886"
             }
           ]
@@ -2793,93 +2711,78 @@
             {
               "time": "11:40",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47356"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47356"
             },
             {
               "time": "14:20",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47357"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47357"
             },
             {
               "time": "16:50",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47358"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47358"
             },
             {
               "time": "19:20",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47005"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47005"
             },
             {
               "time": "20:10",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47397"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47397"
             },
             {
               "time": "22:00",
               "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47006"
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47006"
             }
           ],
           "the-space": [
             {
               "time": "11:10",
               "format": "2D",
-              "price": "4,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69849"
             },
             {
               "time": "14:15",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69783"
             },
             {
               "time": "15:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69880"
             },
             {
               "time": "16:40",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69866"
             },
             {
               "time": "17:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69881"
             },
             {
               "time": "19:10",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69867"
             },
             {
               "time": "20:00",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69418"
             },
             {
               "time": "21:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69836"
             },
             {
               "time": "22:30",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69882"
             }
           ]
@@ -2896,7 +2799,6 @@
             {
               "time": "19:10",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69895"
             }
           ]
@@ -2933,7 +2835,6 @@
             {
               "time": "20:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69925"
             }
           ]
@@ -2970,7 +2871,6 @@
             {
               "time": "20:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69923"
             }
           ]
@@ -3007,7 +2907,6 @@
             {
               "time": "20:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69921"
             }
           ]
@@ -3044,7 +2943,6 @@
             {
               "time": "20:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69919"
             }
           ]
@@ -3076,7 +2974,6 @@
             {
               "time": "20:50",
               "format": "2D",
-              "price": "5,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69917"
             }
           ]
@@ -3148,8 +3045,8 @@
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/224977/standard_ee52b6e5-af5b-45a8-8f1c-344813287b23.jpg",
       "durationMinutes": 103,
       "genres": [
-        "Commedia",
         "Drammatico",
+        "Commedia",
         "Romance"
       ],
       "synopsis": "Succederà questa notte il nuovo film di Nanni Moretti, dal 3 dicembre al cinema. Una storia d’amore intima e vibrante, tratta dal libro \"Legami\" di Eshkol Nevo (Gramma Feltrinelli Editore): due vite che continuano a sfiorarsi, cercarsi e perdersi, sempre in bilico tra il desiderio e il momento giusto.",
@@ -3185,7 +3082,6 @@
             {
               "time": "11:05",
               "format": "2D",
-              "price": "4,99 €",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69843"
             }
           ]
@@ -3241,11 +3137,8 @@
       "id": "scrooge-e-gli-spiriti-del-natale",
       "title": "Scrooge E Gli Spiriti Del Natale",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/212135/standard_3322d42b-762d-4c21-814a-5e5c4dec5cf7.jpg",
-      "durationMinutes": 118,
-      "genres": [
-        "Commedia",
-        "Fantasy"
-      ],
+      "durationMinutes": null,
+      "genres": [],
       "synopsis": "",
       "isEvent": false,
       "events": [],
@@ -3301,12 +3194,8 @@
       "id": "un-talento-per-il-crimine-a-talent-for-murder",
       "title": "Un Talento Per Il Crimine (a Talent For Murder)",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237251/standard_f53f6cc9-9de9-4f68-8412-cf4a9419a4f4.jpg",
-      "durationMinutes": 106,
-      "genres": [
-        "Thriller",
-        "Crime",
-        "Drammatico"
-      ],
+      "durationMinutes": null,
+      "genres": [],
       "synopsis": "",
       "isEvent": false,
       "events": [],
