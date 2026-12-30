@@ -1,20 +1,15 @@
 {
-  "generatedAt": "2026-12-30T12:12:14.727Z",
+  "generatedAt": "2026-12-30T23:30:08.515Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
-      "date": "2026-12-30",
-      "label": "Oggi",
-      "shortLabel": "Mer 30 Dic"
-    },
-    {
       "date": "2026-12-31",
-      "label": "Domani",
+      "label": "Oggi",
       "shortLabel": "Gio 31 Dic"
     },
     {
       "date": "2027-01-01",
-      "label": "Ven 1 Gen",
+      "label": "Domani",
       "shortLabel": "Ven 1 Gen"
     },
     {
@@ -76,6 +71,301 @@
   ],
   "films": [
     {
+      "id": "angry-birds-3-terremoto-in-famiglia",
+      "title": "Angry Birds 3 - Terremoto In Famiglia",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240156/standard_593d21f0-1698-4329-b316-f0519d623893.jpg",
+      "durationMinutes": 98,
+      "genres": [
+        "Animazione",
+        "Avventura",
+        "Famiglia"
+      ],
+      "synopsis": "L'eroe più irascibile di sempre dovrà affrontare la sfida più grande della sua vita: diventare padre... mentre cerca di salvare il mondo!",
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "the-space",
+          "type": "promo",
+          "badge": "Menù / Gadget al bar",
+          "validity": "Al bar dal Ven 1 Gen fino a esaurimento scorte",
+          "dates": [],
+          "description": "Fermati al bar e scegli il menù dedicato: CUP & TOPPER OLLY BOTTLE RED CONTAINER Disponibile fino a esaurimento scorte.",
+          "url": "https://www.thespacecinema.it/notizie-concorsi/menu-angry-birds-3"
+        }
+      ],
+      "showtimesByDate": {
+        "2026-12-31": {
+          "arca": [
+            {
+              "time": "15:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/2edaec8c-bf8c-4296-95b3-96d1b64c465b#theater-init"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/081ee55b-7ff3-4c4b-a909-c2161def7b2b#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "14:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47209"
+            },
+            {
+              "time": "16:50",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47210"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "16:30",
+              "format": "2D",
+              "tags": [
+                "ANTEPRIMA"
+              ],
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69582"
+            }
+          ]
+        },
+        "2027-01-01": {
+          "arca": [
+            {
+              "time": "15:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/6ab7e5bb-2d56-4194-b756-8e07a051a2df#theater-init"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/68abded3-a113-47ac-a39c-3ad4124de446#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "14:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47171"
+            },
+            {
+              "time": "16:50",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47172"
+            },
+            {
+              "time": "19:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47173"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "17:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69588"
+            }
+          ]
+        },
+        "2027-01-02": {
+          "arca": [
+            {
+              "time": "15:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/4d3e5537-edf9-411c-a151-20fafd923141#theater-init"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/b2be85bd-5e44-4917-9938-0bdf243b5630#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "11:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47183"
+            },
+            {
+              "time": "14:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47174"
+            },
+            {
+              "time": "16:50",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47175"
+            },
+            {
+              "time": "19:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47176"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "17:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69587"
+            }
+          ]
+        },
+        "2027-01-03": {
+          "arca": [
+            {
+              "time": "15:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/ce7aaf36-5175-4021-8213-44484ffb3145#theater-init"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/6ddbfc2e-73b7-4183-86dc-645392edc25c#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "11:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47184"
+            },
+            {
+              "time": "14:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47177"
+            },
+            {
+              "time": "16:50",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47178"
+            },
+            {
+              "time": "19:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47179"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "17:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69586"
+            }
+          ]
+        },
+        "2027-01-04": {
+          "arca": [
+            {
+              "time": "15:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/08cd8984-ec25-42bc-9c04-c757b690a1cd#theater-init"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/2f4705ac-c7ac-47fd-9b96-3d46de59f136#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "11:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47185"
+            },
+            {
+              "time": "14:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47180"
+            },
+            {
+              "time": "16:50",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47181"
+            },
+            {
+              "time": "19:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47182"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "17:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69585"
+            }
+          ]
+        },
+        "2027-01-05": {
+          "arca": [
+            {
+              "time": "15:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/b1e50cb6-b171-4bf5-a62e-a46700a8b104#theater-init"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/e73844a0-4e85-418d-85fa-d1038b6c3a38#theater-init"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "17:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69584"
+            }
+          ]
+        },
+        "2027-01-06": {
+          "arca": [
+            {
+              "time": "15:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/fad0d29c-f57e-40c5-955c-9612b626d005#theater-init"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/e6024c9d-c060-4756-8157-a9bf2f3025ca#theater-init"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "17:30",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69583"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "avengers-doomsday",
       "title": "Avengers: Doomsday",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/229034/standard_0a1c6813-47c7-4f3c-9188-43e145418ccd.jpg",
@@ -89,147 +379,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-30": {
-          "arca": [
-            {
-              "time": "15:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/5195a0de-b72e-44c0-a95a-90cc30dcf55b#theater-init"
-            },
-            {
-              "time": "16:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/061391ce-4dd4-42b9-b515-3e2a4f6b1ac2#theater-init"
-            },
-            {
-              "time": "17:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/3632b22c-7e8a-4c4d-be21-da7752b7f6b9#theater-init"
-            },
-            {
-              "time": "18:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/4a2c613d-3caa-4476-a51a-c9fe256734db#theater-init"
-            },
-            {
-              "time": "20:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/b7f5c727-70b5-4f78-9ec2-7ae4dc430e95#theater-init"
-            },
-            {
-              "time": "21:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/6f65f5bc-280d-4272-860a-fb15da357729#theater-init"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/d9b68a21-2ac8-4150-8c86-880d26744fa3#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:00",
-              "format": "iSense",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/47348"
-            },
-            {
-              "time": "11:30",
-              "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2952/47394"
-            },
-            {
-              "time": "13:30",
-              "format": "iSense",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/44483"
-            },
-            {
-              "time": "14:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47407"
-            },
-            {
-              "time": "17:20",
-              "format": "iSense",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/44484"
-            },
-            {
-              "time": "18:30",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47408"
-            },
-            {
-              "time": "21:20",
-              "format": "iSense",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/44485"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47409"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69879"
-            },
-            {
-              "time": "11:55",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69815"
-            },
-            {
-              "time": "13:50",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69828"
-            },
-            {
-              "time": "14:40",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69795"
-            },
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69816"
-            },
-            {
-              "time": "16:50",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69784"
-            },
-            {
-              "time": "17:20",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66796"
-            },
-            {
-              "time": "18:50",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69817"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/66797"
-            },
-            {
-              "time": "21:45",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69868"
-            },
-            {
-              "time": "22:15",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69818"
-            }
-          ]
-        },
         "2026-12-31": {
           "arca": [
             {
@@ -786,144 +935,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-30": {
-          "arca": [
-            {
-              "time": "15:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237215/8e365a4b-581d-4764-9ad4-9fc8cb4d4f4c#theater-init"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237215/38337c6b-acf5-47d1-8540-b0356b409e2d#theater-init"
-            },
-            {
-              "time": "19:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237215/d170e44a-1cd7-43d5-82a3-33d812347328#theater-init"
-            },
-            {
-              "time": "20:45",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237215/5b90830c-53d5-4f07-a660-462bf0a41cdd#theater-init"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237215/2b962c2c-97fb-49b1-9f91-3346b1e90768#theater-init"
-            },
-            {
-              "time": "23:05",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237215/3362f8b9-3f29-4281-94b9-eaa95905be05#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "15:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47395"
-            },
-            {
-              "time": "16:30",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47018"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47396"
-            },
-            {
-              "time": "18:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47372"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46782"
-            },
-            {
-              "time": "21:40",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47373"
-            },
-            {
-              "time": "22:40",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46783"
-            },
-            {
-              "time": "22:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47441"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "12:00",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69794"
-            },
-            {
-              "time": "13:00",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69833"
-            },
-            {
-              "time": "13:40",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69844"
-            },
-            {
-              "time": "14:05",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69865"
-            },
-            {
-              "time": "15:45",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69834"
-            },
-            {
-              "time": "16:20",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69186"
-            },
-            {
-              "time": "17:10",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69851"
-            },
-            {
-              "time": "18:10",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69796"
-            },
-            {
-              "time": "19:00",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69187"
-            },
-            {
-              "time": "19:50",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69852"
-            },
-            {
-              "time": "21:40",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69188"
-            },
-            {
-              "time": "22:25",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69853"
-            }
-          ]
-        },
         "2026-12-31": {
           "arca": [
             {
@@ -949,6 +960,11 @@
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47019"
             },
             {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47451"
+            },
+            {
               "time": "19:20",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47464"
@@ -959,9 +975,19 @@
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46784"
             },
             {
+              "time": "20:20",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47452"
+            },
+            {
               "time": "21:40",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47472"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47463"
             },
             {
               "time": "22:40",
@@ -1729,69 +1755,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-30": {
-          "arca": [
-            {
-              "time": "14:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/180983/69554066-8319-4c07-8378-b323ec145634#theater-init"
-            },
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/180983/5d4f5edb-457e-4346-a1f4-a3488f34895d#theater-init"
-            },
-            {
-              "time": "21:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/180983/854be2c7-924f-470a-9c76-9f2e081d7ce9#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:20",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47202"
-            },
-            {
-              "time": "11:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47382"
-            },
-            {
-              "time": "14:30",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47383"
-            },
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47384"
-            },
-            {
-              "time": "21:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47385"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "13:50",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69850"
-            },
-            {
-              "time": "18:40",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69775"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69183"
-            }
-          ]
-        },
         "2026-12-31": {
           "arca": [
             {
@@ -2020,51 +1983,12 @@
         "Animazione",
         "Avventura",
         "Commedia",
-        "Fantasy",
-        "Famiglia"
+        "Fantasy"
       ],
       "synopsis": "La protagonista, Billie, è un'adolescente impulsiva e anticonformista che scopre di avere segrete doti magiche che una volta scatenate la catapultano fuori dalla periferia residenziale in cui vive, in uno spettacolare viaggio nel vasto regno delle streghe chiamato Hexe. Costretta a fare squadra con la iper-prudente madre Alice, scoprirà dei misteri di famigl",
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-30": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/2fb74af7-96d8-4860-b294-c6e2be0de47d#theater-init"
-            },
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/15eb2e4d-5e59-419b-9f92-fec20b8c7db4#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47345"
-            },
-            {
-              "time": "13:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47410"
-            },
-            {
-              "time": "16:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47371"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:35",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003604/69782"
-            }
-          ]
-        },
         "2026-12-31": {
           "arca": [
             {
@@ -2088,6 +2012,14 @@
               "time": "13:50",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47458"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:35",
+              "format": "2D",
+              "price": "5,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
             }
           ]
         },
@@ -2221,104 +2153,6 @@
       }
     },
     {
-      "id": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
-      "title": "Il Re Dei Re. La Più Grande Storia Mai Raccontata",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237249/standard_5cbe28fc-320c-4977-8424-bdcbe09d13d8.jpg",
-      "durationMinutes": 103,
-      "genres": [
-        "Animazione",
-        "Famiglia",
-        "Avventura",
-        "Fantasy"
-      ],
-      "synopsis": "Protagonisti sono Charles Dickens, suo figlio Walter e l’inseparabile gatta Willa proprio nei giorni della messa in scena del Canto di Natale. Tutto comincia quando Dickens narra al piccolo Walter la storia più grande mai raccontata, quando quella che sembrava una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Tra",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "the-space",
-          "type": "evento",
-          "badge": "Evento Extra",
-          "validity": "Rassegna speciale The Space Extra",
-          "dates": [
-            "2026-12-29",
-            "2026-12-30"
-          ],
-          "description": "Il Re Dei Re. La Più Grande Storia Mai Raccontata — Rassegna Extra The Space",
-          "url": "https://www.thespacecinema.it/film/il-re-dei-re-la-piu-grande-storia-mai-raccontata"
-        }
-      ],
-      "showtimesByDate": {
-        "2026-12-30": {
-          "arca": [
-            {
-              "time": "15:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/698ab13a-2110-4200-82e3-aba9d442b441#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:40",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3120/47369"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:10",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003845/69827"
-            }
-          ]
-        },
-        "2027-01-01": {
-          "arca": [
-            {
-              "time": "15:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/47baba32-d085-49ce-8152-756111fc5818#theater-init"
-            }
-          ]
-        },
-        "2027-01-02": {
-          "arca": [
-            {
-              "time": "15:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/2b4e1859-bae6-4890-95fe-870790019d4c#theater-init"
-            }
-          ]
-        },
-        "2027-01-03": {
-          "arca": [
-            {
-              "time": "15:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/c840756d-e595-41a8-b268-4ce46e973299#theater-init"
-            }
-          ]
-        },
-        "2027-01-04": {
-          "arca": [
-            {
-              "time": "15:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/760f8f8b-b5a7-4433-910e-a9d4f9d73f38#theater-init"
-            }
-          ]
-        },
-        "2027-01-05": {
-          "arca": [
-            {
-              "time": "15:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/c51330e0-d738-407e-8cb9-81a443796e9a#theater-init"
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "jumanji-open-world",
       "title": "Jumanji: Open World",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237248/standard_bab4ef43-5f9a-4a2e-99ff-582f24b945f5.jpg",
@@ -2326,8 +2160,7 @@
       "genres": [
         "Avventura",
         "Fantasy",
-        "Azione",
-        "Commedia"
+        "Azione"
       ],
       "synopsis": "Questo Natale, Dwayne Johnson, Kevin Hart, Jack Black e Karen Gillan si ritrovano in Jumanji: Open World, il nuovo travolgente capitolo del franchise action-adventure che ha conquistato il pubblico di tutto il mondo. I nostri eroi sono già sfuggiti alle pericolose giungle di Jumanji, ma questa volta il gioco evade dalla sua console, scatenando il caos nel no",
       "isEvent": true,
@@ -2343,99 +2176,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-30": {
-          "arca": [
-            {
-              "time": "15:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237248/44012e46-1f1c-4b65-86e6-591fb341a8ae#theater-init"
-            },
-            {
-              "time": "17:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237248/37b51dcf-4c29-4163-bdff-92cb4515bc3d#theater-init"
-            },
-            {
-              "time": "18:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237248/a6566de7-8a40-44c0-9c12-ab343f23c7b3#theater-init"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237248/5bc0564a-107b-4dc1-8c1b-b73f6f0013aa#theater-init"
-            },
-            {
-              "time": "21:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237248/2250bf50-36ab-4cf5-a783-131b876f6612#theater-init"
-            },
-            {
-              "time": "22:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237248/b8c48e1d-3bb7-4700-8f99-e73965c2eedd#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "14:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/46569"
-            },
-            {
-              "time": "17:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/46570"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47341"
-            },
-            {
-              "time": "19:10",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47031"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47032"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:00",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69864"
-            },
-            {
-              "time": "12:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69806"
-            },
-            {
-              "time": "15:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69807"
-            },
-            {
-              "time": "18:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/68971"
-            },
-            {
-              "time": "20:15",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69785"
-            },
-            {
-              "time": "21:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69808"
-            }
-          ]
-        },
         "2026-12-31": {
           "arca": [
             {
@@ -2919,69 +2659,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-30": {
-          "arca": [
-            {
-              "time": "15:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/b41a47b2-5ee3-4852-be49-04434fabe57c#theater-init"
-            },
-            {
-              "time": "18:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/4745c68f-2c39-4922-9f65-ff4614d6dd7a#theater-init"
-            },
-            {
-              "time": "21:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/672b969b-eb91-479e-9915-9d2ba917812a#theater-init"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/1f183566-e190-41ac-868c-46f3bfa1e2db#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:30",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3212/47339"
-            },
-            {
-              "time": "14:40",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3212/47340"
-            },
-            {
-              "time": "21:30",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3212/47342"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "12:20",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69773"
-            },
-            {
-              "time": "15:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69774"
-            },
-            {
-              "time": "18:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69835"
-            },
-            {
-              "time": "20:50",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69797"
-            }
-          ]
-        },
         "2026-12-31": {
           "arca": [
             {
@@ -2992,7 +2669,7 @@
           ],
           "uci-megalo": [
             {
-              "time": "12:50",
+              "time": "13:00",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3212/47467"
             }
@@ -3215,6 +2892,276 @@
       }
     },
     {
+      "id": "rocky-sono-io",
+      "title": "Rocky Sono Io",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240185/standard_b1914447-7ea4-4f40-a033-008e36835b16.jpg",
+      "durationMinutes": 127,
+      "genres": [
+        "Drammatico",
+        "Storia",
+        "Biografia"
+      ],
+      "synopsis": "Il film racconta l'incredibile storia vera di Sylvester Stallone, interpretato da Anthony Ippolito, un attore sconosciuto con una convinzione incrollabile: non era destinato soltanto a scrivere Rocky, doveva essere lui Rocky Balboa.Di fronte a una porta chiusa dopo l'altra, Stallone decide di rischiare tutto e scommettere su se stesso, insistendo per interpr",
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "the-space",
+          "type": "promo",
+          "badge": "Menù / Gadget al bar",
+          "validity": "Al bar dal Lun 7 Dic fino a esaurimento scorte",
+          "dates": [],
+          "description": "Fermati e scegli il menù Rocky con il figural bucket.",
+          "url": "https://www.thespacecinema.it/notizie-concorsi/menu-rocky-50esimo-anniversario"
+        }
+      ],
+      "showtimesByDate": {
+        "2026-12-31": {
+          "arca": [
+            {
+              "time": "17:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/41df4271-c6f3-4f29-8afd-de6767a2b946#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "19:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46971"
+            },
+            {
+              "time": "22:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46972"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "19:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69378"
+            }
+          ]
+        },
+        "2027-01-01": {
+          "arca": [
+            {
+              "time": "15:20",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/ea624e53-e8c3-436c-83bb-9f157bd08149#theater-init"
+            },
+            {
+              "time": "18:15",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/a2d7315f-010f-47ba-a155-0df4ecb1201e#theater-init"
+            },
+            {
+              "time": "21:15",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/ecdf7447-33e7-45e1-9c7e-28719ccac318#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "19:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46973"
+            },
+            {
+              "time": "22:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46974"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69384"
+            }
+          ]
+        },
+        "2027-01-02": {
+          "arca": [
+            {
+              "time": "15:20",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/f48bd303-cb98-4e13-ad2f-4a69f85944dd#theater-init"
+            },
+            {
+              "time": "18:15",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/4d6c4593-01f3-4016-ba8d-0f318580ffb1#theater-init"
+            },
+            {
+              "time": "21:15",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/1ae599d8-ae2d-47ed-a0c8-1c8e92c7cd82#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "19:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46975"
+            },
+            {
+              "time": "22:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46976"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69383"
+            }
+          ]
+        },
+        "2027-01-03": {
+          "arca": [
+            {
+              "time": "15:20",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/62dfdd07-2931-4f18-8687-4847e388a3b3#theater-init"
+            },
+            {
+              "time": "18:15",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/4283d9bd-91d5-42f4-bd48-243dae511792#theater-init"
+            },
+            {
+              "time": "21:15",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/65205e26-53af-4138-ab33-43faac733463#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "19:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46977"
+            },
+            {
+              "time": "22:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46978"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69382"
+            }
+          ]
+        },
+        "2027-01-04": {
+          "arca": [
+            {
+              "time": "15:20",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/f2f42fa8-32cc-4a50-bafc-7c409a4656f5#theater-init"
+            },
+            {
+              "time": "18:15",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/74c415c3-e849-4db1-87f1-d6451c789a46#theater-init"
+            },
+            {
+              "time": "21:15",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/22d05695-bc4a-44b2-b2ff-d51b0b324633#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "19:20",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46979"
+            },
+            {
+              "time": "22:30",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46980"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69381"
+            }
+          ]
+        },
+        "2027-01-05": {
+          "arca": [
+            {
+              "time": "15:20",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/4d958fed-899b-4368-93ea-0b82e229bea4#theater-init"
+            },
+            {
+              "time": "18:15",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/7fe59455-95b8-4b3b-bfc1-0a477636e504#theater-init"
+            },
+            {
+              "time": "21:15",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/6aaadab0-2537-40e7-b81a-e21d1bba2683#theater-init"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69380"
+            }
+          ]
+        },
+        "2027-01-06": {
+          "arca": [
+            {
+              "time": "18:15",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/553010d9-d7f9-42ec-95f5-31e0f88acc75#theater-init"
+            },
+            {
+              "time": "21:15",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/14cf1620-9865-49d5-922b-0f8c35b92348#theater-init"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "21:00",
+              "format": "2D",
+              "price": "5,99 €",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69379"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "salute",
       "title": "Salute!",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237250/standard_43aaf4a4-f91d-4e00-9d08-6bea5d638acc.jpg",
@@ -3223,140 +3170,9 @@
         "Commedia"
       ],
       "synopsis": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo pop",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "uci-megalo",
-          "type": "promo",
-          "badge": "Anteprima",
-          "validity": "Una serie di appuntamenti speciali per incontrare il regista e gli attori",
-          "dates": [
-            "2026-12-29",
-            "2026-12-30"
-          ],
-          "description": "Anteprima e incontri con il cast in sala — In occasione dell'uscita di Salute, ti aspettano un'anteprima e tanti appuntamenti speciali per incontrare il regista Milani e gli attori del film.",
-          "url": "https://ucicinemas.it/promozioni/offerte/anteprima-e-incontri-con-il-cast-in-sala"
-        }
-      ],
+      "isEvent": false,
+      "events": [],
       "showtimesByDate": {
-        "2026-12-30": {
-          "arca": [
-            {
-              "time": "16:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237250/dd27b396-8758-48d3-8dd4-bbe4c1431c32#theater-init"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237250/a3b5508c-7118-4edd-9e75-0ba59bd95120#theater-init"
-            },
-            {
-              "time": "18:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237250/d279c224-19fd-4c79-96ac-812716aa44e7#theater-init"
-            },
-            {
-              "time": "20:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237250/88833add-2b06-4c10-b462-73040a2fdc23#theater-init"
-            },
-            {
-              "time": "20:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237250/4d1e9a4b-f001-47ea-8f1c-70274cc7ee00#theater-init"
-            },
-            {
-              "time": "22:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237250/45e7fad9-5718-4b34-8eac-a0ec8aff8b08#theater-init"
-            },
-            {
-              "time": "23:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237250/affdaa4e-880b-4213-b2f5-af4cd8e7585b#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "11:40",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47356"
-            },
-            {
-              "time": "14:20",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47357"
-            },
-            {
-              "time": "16:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47358"
-            },
-            {
-              "time": "19:20",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47005"
-            },
-            {
-              "time": "20:10",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47397"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47006"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:10",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69849"
-            },
-            {
-              "time": "14:15",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69783"
-            },
-            {
-              "time": "15:00",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69880"
-            },
-            {
-              "time": "16:40",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69866"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69881"
-            },
-            {
-              "time": "19:10",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69867"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69418"
-            },
-            {
-              "time": "21:50",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69836"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69882"
-            }
-          ]
-        },
         "2026-12-31": {
           "arca": [
             {
@@ -3385,6 +3201,11 @@
               "time": "22:00",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47465"
+            },
+            {
+              "time": "22:45",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47688"
             }
           ],
           "the-space": [
@@ -3834,35 +3655,95 @@
       }
     },
     {
+      "id": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
+      "title": "Il Re Dei Re. La Più Grande Storia Mai Raccontata",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237249/standard_5cbe28fc-320c-4977-8424-bdcbe09d13d8.jpg",
+      "durationMinutes": 103,
+      "genres": [
+        "Animazione",
+        "Famiglia"
+      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
+      "showtimesByDate": {
+        "2027-01-01": {
+          "arca": [
+            {
+              "time": "15:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/47baba32-d085-49ce-8152-756111fc5818#theater-init"
+            }
+          ]
+        },
+        "2027-01-02": {
+          "arca": [
+            {
+              "time": "15:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/2b4e1859-bae6-4890-95fe-870790019d4c#theater-init"
+            }
+          ]
+        },
+        "2027-01-03": {
+          "arca": [
+            {
+              "time": "15:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/c840756d-e595-41a8-b268-4ce46e973299#theater-init"
+            }
+          ]
+        },
+        "2027-01-04": {
+          "arca": [
+            {
+              "time": "15:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/760f8f8b-b5a7-4433-910e-a9d4f9d73f38#theater-init"
+            }
+          ]
+        },
+        "2027-01-05": {
+          "arca": [
+            {
+              "time": "15:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237249/c51330e0-d738-407e-8cb9-81a443796e9a#theater-init"
+            }
+          ]
+        },
+        "2026-12-31": {
+          "uci-megalo": [
+            {
+              "time": "10:40",
+              "format": "2D",
+              "price": "8,70€",
+              "bookingUrl": "https://ucicinemas.it/cinema/uci-cinemas-megalo"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:10",
+              "format": "2D",
+              "price": "5,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "succedera-questa-notte",
       "title": "Succederà Questa Notte",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/224977/standard_ee52b6e5-af5b-45a8-8f1c-344813287b23.jpg",
       "durationMinutes": 103,
       "genres": [
-        "Drammatico",
-        "Commedia",
-        "Romance"
+        "Drammatico"
       ],
-      "synopsis": "Succederà questa notte il nuovo film di Nanni Moretti, dal 3 dicembre al cinema. Una storia d’amore intima e vibrante, tratta dal libro \"Legami\" di Eshkol Nevo (Gramma Feltrinelli Editore): due vite che continuano a sfiorarsi, cercarsi e perdersi, sempre in bilico tra il desiderio e il momento giusto.",
+      "synopsis": "",
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-30": {
-          "arca": [
-            {
-              "time": "18:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/224977/e4372175-d07f-40bd-aeef-a2acbbb8bdab#theater-init"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:05",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003495/69843"
-            }
-          ]
-        },
         "2027-01-01": {
           "arca": [
             {
@@ -3907,54 +3788,29 @@
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/224977/ee607444-b2ae-4a1d-801e-1e810c6c0da5#theater-init"
             }
           ]
+        },
+        "2026-12-31": {
+          "the-space": [
+            {
+              "time": "11:05",
+              "format": "2D",
+              "price": "5,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
+            }
+          ]
         }
       }
     },
     {
       "id": "the-debut-la-grande-occasione",
       "title": "The Debut - La Grande Occasione",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237281/standard_87009b96-d989-46b2-8949-c21439d0d736.jpg",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240256/standard_f3dd6dcd-bb12-407c-b5ce-6df8cf266164.jpg",
       "durationMinutes": null,
       "genres": [],
       "synopsis": "",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "arca",
-          "type": "evento",
-          "badge": "Anteprima",
-          "validity": "Mer 30 Dic (Multiplex Arca)",
-          "dates": [
-            "2026-12-30"
-          ],
-          "description": "The Debut - La Grande Occasione — Anteprima",
-          "url": "https://arca.multicinema.18tickets.it/film/237281?ref_date=2026-12-30"
-        },
-        {
-          "cinemaId": "arca",
-          "type": "evento",
-          "badge": "LinguaOriginale",
-          "validity": "Mer 30 Dic (Multiplex Arca)",
-          "dates": [
-            "2026-12-30"
-          ],
-          "description": "The Debut - La Grande Occasione — LinguaOriginale",
-          "url": "https://arca.multicinema.18tickets.it/film/237281?ref_date=2026-12-30"
-        }
-      ],
+      "isEvent": false,
+      "events": [],
       "showtimesByDate": {
-        "2026-12-30": {
-          "arca": [
-            {
-              "time": "20:20",
-              "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237281/48839e24-6167-491c-91bf-fd9a21098d79#theater-init"
-            }
-          ]
-        },
         "2026-12-31": {
           "arca": [
             {
@@ -4080,592 +3936,6 @@
               "time": "20:20",
               "format": "2D",
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/0ef245c1-a26c-4dfd-be13-226bba53341e#theater-init"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "un-talento-per-il-crimine-a-talent-for-murder",
-      "title": "Un Talento Per Il Crimine (a Talent For Murder)",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237251/standard_f53f6cc9-9de9-4f68-8412-cf4a9419a4f4.jpg",
-      "durationMinutes": null,
-      "genres": [],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2026-12-30": {
-          "arca": [
-            {
-              "time": "16:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237251/4bde4ea5-feb4-4e5c-8bd7-b1421bd7acdb#theater-init"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "angry-birds-3-terremoto-in-famiglia",
-      "title": "Angry Birds 3 - Terremoto In Famiglia",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240156/standard_593d21f0-1698-4329-b316-f0519d623893.jpg",
-      "durationMinutes": 98,
-      "genres": [
-        "Animazione",
-        "Avventura",
-        "Famiglia"
-      ],
-      "synopsis": "L'eroe più irascibile di sempre dovrà affrontare la sfida più grande della sua vita: diventare padre... mentre cerca di salvare il mondo!",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "the-space",
-          "type": "promo",
-          "badge": "Menù / Gadget al bar",
-          "validity": "Al bar dal Ven 1 Gen fino a esaurimento scorte",
-          "dates": [],
-          "description": "Fermati al bar e scegli il menù dedicato: CUP & TOPPER OLLY BOTTLE RED CONTAINER Disponibile fino a esaurimento scorte.",
-          "url": "https://www.thespacecinema.it/notizie-concorsi/menu-angry-birds-3"
-        }
-      ],
-      "showtimesByDate": {
-        "2026-12-31": {
-          "arca": [
-            {
-              "time": "15:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/2edaec8c-bf8c-4296-95b3-96d1b64c465b#theater-init"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/081ee55b-7ff3-4c4b-a909-c2161def7b2b#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "14:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47209"
-            },
-            {
-              "time": "16:50",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47210"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:30",
-              "format": "2D",
-              "tags": [
-                "ANTEPRIMA"
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69582"
-            }
-          ]
-        },
-        "2027-01-01": {
-          "arca": [
-            {
-              "time": "15:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/6ab7e5bb-2d56-4194-b756-8e07a051a2df#theater-init"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/68abded3-a113-47ac-a39c-3ad4124de446#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "14:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47171"
-            },
-            {
-              "time": "16:50",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47172"
-            },
-            {
-              "time": "19:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47173"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69588"
-            }
-          ]
-        },
-        "2027-01-02": {
-          "arca": [
-            {
-              "time": "15:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/4d3e5537-edf9-411c-a151-20fafd923141#theater-init"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/b2be85bd-5e44-4917-9938-0bdf243b5630#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "11:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47183"
-            },
-            {
-              "time": "14:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47174"
-            },
-            {
-              "time": "16:50",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47175"
-            },
-            {
-              "time": "19:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47176"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69587"
-            }
-          ]
-        },
-        "2027-01-03": {
-          "arca": [
-            {
-              "time": "15:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/ce7aaf36-5175-4021-8213-44484ffb3145#theater-init"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/6ddbfc2e-73b7-4183-86dc-645392edc25c#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "11:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47184"
-            },
-            {
-              "time": "14:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47177"
-            },
-            {
-              "time": "16:50",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47178"
-            },
-            {
-              "time": "19:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47179"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69586"
-            }
-          ]
-        },
-        "2027-01-04": {
-          "arca": [
-            {
-              "time": "15:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/08cd8984-ec25-42bc-9c04-c757b690a1cd#theater-init"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/2f4705ac-c7ac-47fd-9b96-3d46de59f136#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "11:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47185"
-            },
-            {
-              "time": "14:10",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47180"
-            },
-            {
-              "time": "16:50",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47181"
-            },
-            {
-              "time": "19:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/angry-birds-3-terremoto-in-famiglia/acquista/5664/3229/47182"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69585"
-            }
-          ]
-        },
-        "2027-01-05": {
-          "arca": [
-            {
-              "time": "15:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/b1e50cb6-b171-4bf5-a62e-a46700a8b104#theater-init"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/e73844a0-4e85-418d-85fa-d1038b6c3a38#theater-init"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69584"
-            }
-          ]
-        },
-        "2027-01-06": {
-          "arca": [
-            {
-              "time": "15:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/fad0d29c-f57e-40c5-955c-9612b626d005#theater-init"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/e6024c9d-c060-4756-8157-a9bf2f3025ca#theater-init"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "17:30",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69583"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "rocky-sono-io",
-      "title": "Rocky Sono Io",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240185/standard_b1914447-7ea4-4f40-a033-008e36835b16.jpg",
-      "durationMinutes": 127,
-      "genres": [
-        "Drammatico",
-        "Storia",
-        "Biografia"
-      ],
-      "synopsis": "Il film racconta l'incredibile storia vera di Sylvester Stallone, interpretato da Anthony Ippolito, un attore sconosciuto con una convinzione incrollabile: non era destinato soltanto a scrivere Rocky, doveva essere lui Rocky Balboa.Di fronte a una porta chiusa dopo l'altra, Stallone decide di rischiare tutto e scommettere su se stesso, insistendo per interpr",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "the-space",
-          "type": "promo",
-          "badge": "Menù / Gadget al bar",
-          "validity": "Al bar dal Lun 7 Dic fino a esaurimento scorte",
-          "dates": [],
-          "description": "Fermati e scegli il menù Rocky con il figural bucket.",
-          "url": "https://www.thespacecinema.it/notizie-concorsi/menu-rocky-50esimo-anniversario"
-        }
-      ],
-      "showtimesByDate": {
-        "2026-12-31": {
-          "arca": [
-            {
-              "time": "17:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/41df4271-c6f3-4f29-8afd-de6767a2b946#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46971"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46972"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "19:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69378"
-            }
-          ]
-        },
-        "2027-01-01": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/ea624e53-e8c3-436c-83bb-9f157bd08149#theater-init"
-            },
-            {
-              "time": "18:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/a2d7315f-010f-47ba-a155-0df4ecb1201e#theater-init"
-            },
-            {
-              "time": "21:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/ecdf7447-33e7-45e1-9c7e-28719ccac318#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46973"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46974"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69384"
-            }
-          ]
-        },
-        "2027-01-02": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/f48bd303-cb98-4e13-ad2f-4a69f85944dd#theater-init"
-            },
-            {
-              "time": "18:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/4d6c4593-01f3-4016-ba8d-0f318580ffb1#theater-init"
-            },
-            {
-              "time": "21:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/1ae599d8-ae2d-47ed-a0c8-1c8e92c7cd82#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46975"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46976"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69383"
-            }
-          ]
-        },
-        "2027-01-03": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/62dfdd07-2931-4f18-8687-4847e388a3b3#theater-init"
-            },
-            {
-              "time": "18:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/4283d9bd-91d5-42f4-bd48-243dae511792#theater-init"
-            },
-            {
-              "time": "21:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/65205e26-53af-4138-ab33-43faac733463#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46977"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46978"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69382"
-            }
-          ]
-        },
-        "2027-01-04": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/f2f42fa8-32cc-4a50-bafc-7c409a4656f5#theater-init"
-            },
-            {
-              "time": "18:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/74c415c3-e849-4db1-87f1-d6451c789a46#theater-init"
-            },
-            {
-              "time": "21:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/22d05695-bc4a-44b2-b2ff-d51b0b324633#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "19:20",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46979"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/rocky-sono-io/acquista/5664/3219/46980"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69381"
-            }
-          ]
-        },
-        "2027-01-05": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/4d958fed-899b-4368-93ea-0b82e229bea4#theater-init"
-            },
-            {
-              "time": "18:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/7fe59455-95b8-4b3b-bfc1-0a477636e504#theater-init"
-            },
-            {
-              "time": "21:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/6aaadab0-2537-40e7-b81a-e21d1bba2683#theater-init"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69380"
-            }
-          ]
-        },
-        "2027-01-06": {
-          "arca": [
-            {
-              "time": "18:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/553010d9-d7f9-42ec-95f5-31e0f88acc75#theater-init"
-            },
-            {
-              "time": "21:15",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/14cf1620-9865-49d5-922b-0f8c35b92348#theater-init"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "21:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69379"
             }
           ]
         }
