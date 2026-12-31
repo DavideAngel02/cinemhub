@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:41:01.043Z",
+  "generatedAt": "2026-12-31T21:31:18.527Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -41,6 +41,16 @@
       "date": "2027-01-07",
       "label": "Gio 7 Gen",
       "shortLabel": "Gio 7 Gen"
+    },
+    {
+      "date": "2027-01-08",
+      "label": "Ven 8 Gen",
+      "shortLabel": "Ven 8 Gen"
+    },
+    {
+      "date": "2027-01-09",
+      "label": "Sab 9 Gen",
+      "shortLabel": "Sab 9 Gen"
     }
   ],
   "cinemas": [
@@ -94,44 +104,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-31": {
-          "arca": [
-            {
-              "time": "15:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/2edaec8c-bf8c-4296-95b3-96d1b64c465b#theater-init"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/081ee55b-7ff3-4c4b-a909-c2161def7b2b#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "14:10",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3229/47209"
-            },
-            {
-              "time": "16:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3229/47210"
-            },
-            {
-              "time": "18:40",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3229/47476"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "16:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69582"
-            }
-          ]
-        },
         "2027-01-01": {
           "arca": [
             {
@@ -371,6 +343,16 @@
           ],
           "the-space": [
             {
+              "time": "11:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/70141"
+            },
+            {
+              "time": "15:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/70110"
+            },
+            {
               "time": "17:30",
               "format": "2D",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69584"
@@ -409,10 +391,79 @@
           ],
           "the-space": [
             {
+              "time": "11:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/70160"
+            },
+            {
               "time": "17:30",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69583"
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/70161"
+            }
+          ]
+        },
+        "2026-12-31": {
+          "arca": [
+            {
+              "time": "15:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/2edaec8c-bf8c-4296-95b3-96d1b64c465b#theater-init"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240156/081ee55b-7ff3-4c4b-a909-c2161def7b2b#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "14:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3229/47209"
+            },
+            {
+              "time": "16:50",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3229/47210"
+            },
+            {
+              "time": "18:40",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3229/47476"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "16:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/69582"
+            }
+          ]
+        },
+        "2027-01-07": {
+          "the-space": [
+            {
+              "time": "16:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/70211"
+            }
+          ]
+        },
+        "2027-01-08": {
+          "the-space": [
+            {
+              "time": "16:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/70208"
+            }
+          ]
+        },
+        "2027-01-09": {
+          "the-space": [
+            {
+              "time": "16:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003675/70205"
             }
           ]
         }
@@ -432,92 +483,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-31": {
-          "arca": [
-            {
-              "time": "16:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/f7275b84-5c48-4bdf-8622-14744d59ce28#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:00",
-              "format": "iSense",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/47454"
-            },
-            {
-              "time": "10:10",
-              "format": "2D",
-              "tags": [
-                "V.O."
-              ],
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2952/47459"
-            },
-            {
-              "time": "10:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47473"
-            },
-            {
-              "time": "11:20",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47469"
-            },
-            {
-              "time": "13:30",
-              "format": "iSense",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/47455"
-            },
-            {
-              "time": "14:40",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47474"
-            },
-            {
-              "time": "17:20",
-              "format": "iSense",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/47456"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47470"
-            },
-            {
-              "time": "21:20",
-              "format": "iSense",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/47457"
-            },
-            {
-              "time": "21:40",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47475"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:45",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70018"
-            },
-            {
-              "time": "14:10",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69977"
-            },
-            {
-              "time": "15:10",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69538"
-            },
-            {
-              "time": "18:40",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69539"
-            }
-          ]
-        },
         "2027-01-01": {
           "arca": [
             {
@@ -919,6 +884,16 @@
           ],
           "the-space": [
             {
+              "time": "11:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70124"
+            },
+            {
+              "time": "14:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70125"
+            },
+            {
               "time": "18:00",
               "format": "2D",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69542"
@@ -972,6 +947,146 @@
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47674"
             }
+          ],
+          "the-space": [
+            {
+              "time": "17:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70158"
+            },
+            {
+              "time": "20:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70159"
+            }
+          ]
+        },
+        "2026-12-31": {
+          "arca": [
+            {
+              "time": "16:30",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/229034/f7275b84-5c48-4bdf-8622-14744d59ce28#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "10:00",
+              "format": "iSense",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/47454"
+            },
+            {
+              "time": "10:10",
+              "format": "2D",
+              "tags": [
+                "V.O."
+              ],
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2952/47459"
+            },
+            {
+              "time": "10:50",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47473"
+            },
+            {
+              "time": "11:20",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47469"
+            },
+            {
+              "time": "13:30",
+              "format": "iSense",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/47455"
+            },
+            {
+              "time": "14:40",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47474"
+            },
+            {
+              "time": "17:20",
+              "format": "iSense",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/47456"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47470"
+            },
+            {
+              "time": "21:20",
+              "format": "iSense",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2944/47457"
+            },
+            {
+              "time": "21:40",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2954/47475"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:45",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70018"
+            },
+            {
+              "time": "14:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69977"
+            },
+            {
+              "time": "15:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69538"
+            },
+            {
+              "time": "18:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/69539"
+            }
+          ]
+        },
+        "2027-01-07": {
+          "the-space": [
+            {
+              "time": "17:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70286"
+            },
+            {
+              "time": "21:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70287"
+            }
+          ]
+        },
+        "2027-01-08": {
+          "the-space": [
+            {
+              "time": "17:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70284"
+            },
+            {
+              "time": "21:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70285"
+            }
+          ]
+        },
+        "2027-01-09": {
+          "the-space": [
+            {
+              "time": "17:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70282"
+            },
+            {
+              "time": "21:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003467/70283"
+            }
           ]
         }
       }
@@ -988,114 +1103,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-31": {
-          "arca": [
-            {
-              "time": "16:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237215/fd993422-3268-40fe-b743-08b5d670d3d2#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:40",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47466"
-            },
-            {
-              "time": "15:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47471"
-            },
-            {
-              "time": "16:30",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47019"
-            },
-            {
-              "time": "17:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47451"
-            },
-            {
-              "time": "19:20",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47464"
-            },
-            {
-              "time": "20:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46784"
-            },
-            {
-              "time": "20:20",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47452"
-            },
-            {
-              "time": "21:40",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47472"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47463"
-            },
-            {
-              "time": "22:40",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46785"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:35",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70026"
-            },
-            {
-              "time": "12:05",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70067"
-            },
-            {
-              "time": "13:00",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69949"
-            },
-            {
-              "time": "14:10",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69908"
-            },
-            {
-              "time": "15:35",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69950"
-            },
-            {
-              "time": "16:45",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69909"
-            },
-            {
-              "time": "17:35",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69978"
-            },
-            {
-              "time": "18:15",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69951"
-            },
-            {
-              "time": "19:20",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69910"
-            }
-          ]
-        },
         "2027-01-01": {
           "arca": [
             {
@@ -1130,6 +1137,11 @@
             }
           ],
           "uci-megalo": [
+            {
+              "time": "14:00",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47689"
+            },
             {
               "time": "15:00",
               "format": "2D",
@@ -1715,9 +1727,44 @@
           ],
           "the-space": [
             {
+              "time": "11:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70127"
+            },
+            {
+              "time": "12:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70116"
+            },
+            {
+              "time": "13:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70126"
+            },
+            {
+              "time": "14:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70128"
+            },
+            {
+              "time": "15:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70117"
+            },
+            {
               "time": "16:00",
               "format": "2D",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69896"
+            },
+            {
+              "time": "16:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70143"
+            },
+            {
+              "time": "17:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70129"
             },
             {
               "time": "18:40",
@@ -1725,9 +1772,29 @@
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69897"
             },
             {
+              "time": "19:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70130"
+            },
+            {
+              "time": "20:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70119"
+            },
+            {
               "time": "21:20",
               "format": "2D",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69898"
+            },
+            {
+              "time": "22:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70131"
+            },
+            {
+              "time": "23:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70120"
             }
           ]
         },
@@ -1780,6 +1847,193 @@
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47646"
             }
+          ],
+          "the-space": [
+            {
+              "time": "11:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70148"
+            },
+            {
+              "time": "16:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70149"
+            },
+            {
+              "time": "18:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70150"
+            },
+            {
+              "time": "21:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70151"
+            }
+          ]
+        },
+        "2026-12-31": {
+          "arca": [
+            {
+              "time": "16:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237215/fd993422-3268-40fe-b743-08b5d670d3d2#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "10:40",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47466"
+            },
+            {
+              "time": "15:00",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47471"
+            },
+            {
+              "time": "16:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47019"
+            },
+            {
+              "time": "17:50",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47451"
+            },
+            {
+              "time": "19:20",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47464"
+            },
+            {
+              "time": "20:00",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46784"
+            },
+            {
+              "time": "20:20",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47452"
+            },
+            {
+              "time": "21:40",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47472"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/47463"
+            },
+            {
+              "time": "22:40",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3200/46785"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:35",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70026"
+            },
+            {
+              "time": "12:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70067"
+            },
+            {
+              "time": "13:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69949"
+            },
+            {
+              "time": "14:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69908"
+            },
+            {
+              "time": "15:35",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69950"
+            },
+            {
+              "time": "16:45",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69909"
+            },
+            {
+              "time": "17:35",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69978"
+            },
+            {
+              "time": "18:15",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69951"
+            },
+            {
+              "time": "19:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/69910"
+            }
+          ]
+        },
+        "2027-01-07": {
+          "the-space": [
+            {
+              "time": "16:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70248"
+            },
+            {
+              "time": "18:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70249"
+            },
+            {
+              "time": "21:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70250"
+            }
+          ]
+        },
+        "2027-01-08": {
+          "the-space": [
+            {
+              "time": "16:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70245"
+            },
+            {
+              "time": "18:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70246"
+            },
+            {
+              "time": "21:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70247"
+            }
+          ]
+        },
+        "2027-01-09": {
+          "the-space": [
+            {
+              "time": "16:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70242"
+            },
+            {
+              "time": "18:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70243"
+            },
+            {
+              "time": "21:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003799/70244"
+            }
           ]
         }
       }
@@ -1808,44 +2062,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-31": {
-          "arca": [
-            {
-              "time": "16:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/180983/dc527764-6387-4470-b61f-d3f034db0ee5#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "10:20",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47203"
-            },
-            {
-              "time": "14:30",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47450"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:05",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/70053"
-            },
-            {
-              "time": "14:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/70054"
-            },
-            {
-              "time": "18:00",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69926"
-            }
-          ]
-        },
         "2027-01-01": {
           "arca": [
             {
@@ -2010,9 +2226,52 @@
           ],
           "the-space": [
             {
+              "time": "12:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/70135"
+            },
+            {
               "time": "22:10",
               "format": "2D",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69928"
+            }
+          ]
+        },
+        "2026-12-31": {
+          "arca": [
+            {
+              "time": "16:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/180983/dc527764-6387-4470-b61f-d3f034db0ee5#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "10:20",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47203"
+            },
+            {
+              "time": "14:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47450"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/70053"
+            },
+            {
+              "time": "14:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/70054"
+            },
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/69926"
             }
           ]
         },
@@ -2022,6 +2281,40 @@
               "time": "10:20",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/2859/47657"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "22:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/70146"
+            }
+          ]
+        },
+        "2027-01-07": {
+          "the-space": [
+            {
+              "time": "21:50",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/70195"
+            }
+          ]
+        },
+        "2027-01-08": {
+          "the-space": [
+            {
+              "time": "21:50",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/70192"
+            }
+          ]
+        },
+        "2027-01-09": {
+          "the-space": [
+            {
+              "time": "21:50",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003598/70189"
             }
           ]
         }
@@ -2042,40 +2335,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-31": {
-          "arca": [
-            {
-              "time": "15:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/e11b4bdf-0784-4630-8d25-0a39adf24379#theater-init"
-            },
-            {
-              "time": "17:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/29880be8-e21e-421a-8ec9-16f9948ea790#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "11:10",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47453"
-            },
-            {
-              "time": "13:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47458"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:35",
-              "format": "2D",
-              "price": "5,00€",
-              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
-            }
-          ]
-        },
         "2027-01-01": {
           "arca": [
             {
@@ -2175,6 +2434,40 @@
             }
           ]
         },
+        "2026-12-31": {
+          "arca": [
+            {
+              "time": "15:20",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/e11b4bdf-0784-4630-8d25-0a39adf24379#theater-init"
+            },
+            {
+              "time": "17:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/220883/29880be8-e21e-421a-8ec9-16f9948ea790#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "11:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47453"
+            },
+            {
+              "time": "13:50",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3118/47458"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:35",
+              "format": "2D",
+              "price": "5,00€",
+              "bookingUrl": "https://www.thespacecinema.it/cinema/montesilvano/al-cinema"
+            }
+          ]
+        },
         "2027-01-05": {
           "uci-megalo": [
             {
@@ -2229,69 +2522,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-31": {
-          "arca": [
-            {
-              "time": "15:45",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237248/971d83d9-a5b1-481e-81cb-b7d890c4f7a3#theater-init"
-            },
-            {
-              "time": "17:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237248/bacc43ad-3ad1-4741-9168-296bbd6901ed#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "14:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/46571"
-            },
-            {
-              "time": "17:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/46572"
-            },
-            {
-              "time": "19:10",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47206"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47207"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:15",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69976"
-            },
-            {
-              "time": "14:45",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70068"
-            },
-            {
-              "time": "15:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69914"
-            },
-            {
-              "time": "17:45",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70069"
-            },
-            {
-              "time": "18:30",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69915"
-            }
-          ]
-        },
         "2027-01-01": {
           "arca": [
             {
@@ -2651,6 +2881,16 @@
           ],
           "the-space": [
             {
+              "time": "12:25",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70132"
+            },
+            {
+              "time": "15:45",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70113"
+            },
+            {
               "time": "17:50",
               "format": "2D",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69916"
@@ -2659,6 +2899,11 @@
               "time": "20:00",
               "format": "2D",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69938"
+            },
+            {
+              "time": "21:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70115"
             }
           ]
         },
@@ -2696,6 +2941,128 @@
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47661"
             }
+          ],
+          "the-space": [
+            {
+              "time": "11:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70154"
+            },
+            {
+              "time": "15:35",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70155"
+            },
+            {
+              "time": "18:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70156"
+            }
+          ]
+        },
+        "2026-12-31": {
+          "arca": [
+            {
+              "time": "15:45",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237248/971d83d9-a5b1-481e-81cb-b7d890c4f7a3#theater-init"
+            },
+            {
+              "time": "17:20",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237248/bacc43ad-3ad1-4741-9168-296bbd6901ed#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "14:00",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/46571"
+            },
+            {
+              "time": "17:00",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/46572"
+            },
+            {
+              "time": "19:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47206"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3187/47207"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:15",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69976"
+            },
+            {
+              "time": "14:45",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70068"
+            },
+            {
+              "time": "15:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69914"
+            },
+            {
+              "time": "17:45",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70069"
+            },
+            {
+              "time": "18:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/69915"
+            }
+          ]
+        },
+        "2027-01-07": {
+          "the-space": [
+            {
+              "time": "16:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70273"
+            },
+            {
+              "time": "19:35",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70274"
+            }
+          ]
+        },
+        "2027-01-08": {
+          "the-space": [
+            {
+              "time": "16:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70269"
+            },
+            {
+              "time": "19:35",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70270"
+            }
+          ]
+        },
+        "2027-01-09": {
+          "the-space": [
+            {
+              "time": "16:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70266"
+            },
+            {
+              "time": "19:35",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003605/70267"
+            }
           ]
         }
       }
@@ -2712,39 +3079,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-31": {
-          "arca": [
-            {
-              "time": "16:50",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/6ecc9b39-3a99-41d1-b879-9dc07027f262#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "13:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3212/47467"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:55",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69961"
-            },
-            {
-              "time": "15:10",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69962"
-            },
-            {
-              "time": "18:20",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69893"
-            }
-          ]
-        },
         "2027-01-01": {
           "arca": [
             {
@@ -2917,6 +3251,11 @@
           ],
           "the-space": [
             {
+              "time": "12:35",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/70112"
+            },
+            {
               "time": "19:00",
               "format": "2D",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69927"
@@ -2939,6 +3278,73 @@
               "time": "21:00",
               "format": "2D",
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/3f04a9ba-18ec-4dd3-a249-2b4910e07249#theater-init"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "18:50",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/70145"
+            }
+          ]
+        },
+        "2026-12-31": {
+          "arca": [
+            {
+              "time": "16:50",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/233354/6ecc9b39-3a99-41d1-b879-9dc07027f262#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "13:00",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3212/47467"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:55",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69961"
+            },
+            {
+              "time": "15:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69962"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/69893"
+            }
+          ]
+        },
+        "2027-01-07": {
+          "the-space": [
+            {
+              "time": "16:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/70193"
+            }
+          ]
+        },
+        "2027-01-08": {
+          "the-space": [
+            {
+              "time": "16:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/70190"
+            }
+          ]
+        },
+        "2027-01-09": {
+          "the-space": [
+            {
+              "time": "16:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003592/70187"
             }
           ]
         }
@@ -2967,49 +3373,6 @@
         }
       ],
       "showtimesByDate": {
-        "2026-12-31": {
-          "arca": [
-            {
-              "time": "17:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/41df4271-c6f3-4f29-8afd-de6767a2b946#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "16:10",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3219/47468"
-            },
-            {
-              "time": "19:20",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3219/46971"
-            },
-            {
-              "time": "22:30",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3219/46972"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "14:40",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70086"
-            },
-            {
-              "time": "17:45",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70087"
-            },
-            {
-              "time": "19:00",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69378"
-            }
-          ]
-        },
         "2027-01-01": {
           "arca": [
             {
@@ -3309,6 +3672,21 @@
           ],
           "the-space": [
             {
+              "time": "12:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70121"
+            },
+            {
+              "time": "15:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70122"
+            },
+            {
+              "time": "18:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70114"
+            },
+            {
               "time": "21:00",
               "format": "2D",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69380"
@@ -3352,9 +3730,99 @@
           ],
           "the-space": [
             {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70147"
+            },
+            {
               "time": "21:00",
               "format": "2D",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69379"
+            }
+          ]
+        },
+        "2026-12-31": {
+          "arca": [
+            {
+              "time": "17:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240185/41df4271-c6f3-4f29-8afd-de6767a2b946#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "16:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3219/47468"
+            },
+            {
+              "time": "19:20",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3219/46971"
+            },
+            {
+              "time": "22:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3219/46972"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "14:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70086"
+            },
+            {
+              "time": "17:45",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70087"
+            },
+            {
+              "time": "19:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/69378"
+            }
+          ]
+        },
+        "2027-01-07": {
+          "the-space": [
+            {
+              "time": "19:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70212"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70213"
+            }
+          ]
+        },
+        "2027-01-08": {
+          "the-space": [
+            {
+              "time": "19:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70209"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70210"
+            }
+          ]
+        },
+        "2027-01-09": {
+          "the-space": [
+            {
+              "time": "19:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70206"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003960/70207"
             }
           ]
         }
@@ -3372,64 +3840,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-31": {
-          "arca": [
-            {
-              "time": "17:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237250/c2f2aff2-b389-4b44-b738-8e72e10be35b#theater-init"
-            }
-          ],
-          "uci-megalo": [
-            {
-              "time": "14:20",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47460"
-            },
-            {
-              "time": "16:50",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47461"
-            },
-            {
-              "time": "19:30",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47462"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47465"
-            },
-            {
-              "time": "22:45",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47688"
-            }
-          ],
-          "the-space": [
-            {
-              "time": "11:35",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69996"
-            },
-            {
-              "time": "14:05",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69997"
-            },
-            {
-              "time": "16:35",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69998"
-            },
-            {
-              "time": "19:10",
-              "format": "2D",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69895"
-            }
-          ]
-        },
         "2027-01-01": {
           "arca": [
             {
@@ -3463,6 +3873,11 @@
               "time": "14:20",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47503"
+            },
+            {
+              "time": "16:00",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47477"
             },
             {
               "time": "16:50",
@@ -3814,9 +4229,29 @@
           ],
           "the-space": [
             {
+              "time": "12:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/70109"
+            },
+            {
+              "time": "15:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/70133"
+            },
+            {
+              "time": "18:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/70123"
+            },
+            {
               "time": "20:50",
               "format": "2D",
               "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69917"
+            },
+            {
+              "time": "23:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/70134"
             }
           ]
         },
@@ -3848,6 +4283,98 @@
               "time": "22:00",
               "format": "2D",
               "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47684"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "21:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/70157"
+            }
+          ]
+        },
+        "2026-12-31": {
+          "arca": [
+            {
+              "time": "17:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/237250/c2f2aff2-b389-4b44-b738-8e72e10be35b#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "14:20",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47460"
+            },
+            {
+              "time": "16:50",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47461"
+            },
+            {
+              "time": "19:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47462"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47465"
+            },
+            {
+              "time": "22:45",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3215/47688"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:35",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69996"
+            },
+            {
+              "time": "14:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69997"
+            },
+            {
+              "time": "16:35",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69998"
+            },
+            {
+              "time": "19:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/69895"
+            }
+          ]
+        },
+        "2027-01-07": {
+          "the-space": [
+            {
+              "time": "22:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/70275"
+            }
+          ]
+        },
+        "2027-01-08": {
+          "the-space": [
+            {
+              "time": "22:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/70271"
+            }
+          ]
+        },
+        "2027-01-09": {
+          "the-space": [
+            {
+              "time": "22:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003800/70268"
             }
           ]
         }
@@ -4010,20 +4537,6 @@
       "isEvent": false,
       "events": [],
       "showtimesByDate": {
-        "2026-12-31": {
-          "arca": [
-            {
-              "time": "15:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/1452db66-6c9f-4c99-a040-496993eb15c2#theater-init"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/75550f84-9c82-408e-97d4-f6d8413f66c5#theater-init"
-            }
-          ]
-        },
         "2027-01-01": {
           "arca": [
             {
@@ -4135,6 +4648,20 @@
               "time": "20:20",
               "format": "2D",
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/0ef245c1-a26c-4dfd-be13-226bba53341e#theater-init"
+            }
+          ]
+        },
+        "2026-12-31": {
+          "arca": [
+            {
+              "time": "15:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/1452db66-6c9f-4c99-a040-496993eb15c2#theater-init"
+            },
+            {
+              "time": "17:30",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/75550f84-9c82-408e-97d4-f6d8413f66c5#theater-init"
             }
           ]
         }
