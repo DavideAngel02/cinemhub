@@ -12,7 +12,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png'],
       manifest: {
-        name: 'CinemHub — Cinema in Abruzzo',
+        name: 'CinemHub',
         short_name: 'CinemHub',
         description:
           'Programmazione unificata di Multiplex Arca Spoltore, UCI Cinemas Megalò Chieti e The Space Montesilvano.',
