@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:04:38.487Z",
+  "generatedAt": "2027-01-01T13:08:14.475Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -118,11 +118,6 @@
             }
           ],
           "uci-megalo": [
-            {
-              "time": "14:10",
-              "format": "2D",
-              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3229/47171"
-            },
             {
               "time": "16:50",
               "format": "2D",
@@ -3574,6 +3569,699 @@
       }
     },
     {
+      "id": "werwulf",
+      "title": "Werwulf",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240317/standard_2bf5e967-a922-4c46-8ed4-513a5e99c053.jpg",
+      "durationMinutes": 120,
+      "genres": [
+        "Drammatico",
+        "Horror"
+      ],
+      "synopsis": "Vivi la storia più profonda e tenebrosa che Robert Eggers abbia mai narrato. Focus Features presenta WERWULF, un agghiacciante racconto di devozione e dannazione dal sapore satanico.",
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "arca",
+          "type": "evento",
+          "badge": "V.M. 14",
+          "validity": "Ven 1 Gen, Sab 2 Gen, Dom 3 Gen, Lun 4 Gen, Mar 5 Gen, Mer 6 Gen (Multiplex Arca)",
+          "dates": [
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06"
+          ],
+          "description": "Werwulf — V.M. 14",
+          "url": "https://arca.multicinema.18tickets.it/film/240317?ref_date=2027-01-01"
+        },
+        {
+          "cinemaId": "the-space",
+          "type": "promo",
+          "badge": "Menù / Gadget al bar",
+          "validity": "Al bar dal Ven 1 Gen fino a esaurimento scorte",
+          "dates": [],
+          "description": "Da venerdì 1 gennaio anche il bar si prepara alla notte: il Werwulf Bucket ti aspetta.",
+          "url": "https://www.thespacecinema.it/notizie-concorsi/menu-werwulf"
+        }
+      ],
+      "showtimesByDate": {
+        "2027-01-01": {
+          "arca": [
+            {
+              "time": "15:30",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/ab3400dc-1494-4b2e-ad29-4ca928e91264#theater-init"
+            },
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/ef473974-8c30-4542-ab68-06c17f4ebd94#theater-init"
+            },
+            {
+              "time": "21:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/ed80f205-47b1-403c-8e09-b96b41ae2920#theater-init"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/10a5f9cc-a8ac-4c32-9bd7-909b41ef0d4e#theater-init"
+            },
+            {
+              "time": "23:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/0b1f8d04-6085-4dff-a7b1-779ba0034bdc#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "18:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3168/47478"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3168/47506"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "14:35",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/69959"
+            },
+            {
+              "time": "16:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70065"
+            },
+            {
+              "time": "19:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/69947"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/68932"
+            }
+          ]
+        },
+        "2027-01-02": {
+          "arca": [
+            {
+              "time": "15:30",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/a7f7c3df-86ca-4352-b85a-7d6b66895d47#theater-init"
+            },
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/47f2df44-4b74-4fe8-aaeb-f75428d3b483#theater-init"
+            },
+            {
+              "time": "21:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/379ddb8d-1386-4d8f-98f3-bc1947ae56ef#theater-init"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/84a1f5b0-923a-4f69-a366-6b230a5386ec#theater-init"
+            },
+            {
+              "time": "23:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/24e7710c-5141-4166-a599-e9d58885dc3b#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "18:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3168/47487"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3168/47533"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "12:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70078"
+            },
+            {
+              "time": "13:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70095"
+            },
+            {
+              "time": "16:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70063"
+            },
+            {
+              "time": "17:45",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70080"
+            },
+            {
+              "time": "19:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/69946"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/68931"
+            }
+          ]
+        },
+        "2027-01-03": {
+          "arca": [
+            {
+              "time": "15:30",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/fa674a89-e4eb-483c-84bd-8653f27d7b14#theater-init"
+            },
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/ef594042-6fd8-4be6-9e11-8b968262d991#theater-init"
+            },
+            {
+              "time": "21:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/60fd6a74-5600-40d9-b343-2293843d8d57#theater-init"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/a67405df-2259-48cb-851e-e7a9eef5b26a#theater-init"
+            },
+            {
+              "time": "23:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/bddddfd2-3ac5-4b52-b70d-e4bdb479bc5c#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "18:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3168/47539"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3168/47637"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "11:35",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70074"
+            },
+            {
+              "time": "13:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70092"
+            },
+            {
+              "time": "16:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70058"
+            },
+            {
+              "time": "17:45",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70076"
+            },
+            {
+              "time": "19:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/69945"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/68930"
+            }
+          ]
+        },
+        "2027-01-04": {
+          "arca": [
+            {
+              "time": "15:30",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/9ed4def2-2d65-4bb3-83a1-d3cc169df927#theater-init"
+            },
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/8d85da43-1172-41db-90a0-1eed678a09d4#theater-init"
+            },
+            {
+              "time": "21:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/0aa7ebfd-8df7-465a-abd6-2581fde1d936#theater-init"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/fb6390f5-c789-4ca8-a888-ab2dc8c66d4e#theater-init"
+            },
+            {
+              "time": "23:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/28c0588c-166b-479d-ab98-106cedb0c117#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "18:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3168/47544"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3168/47619"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "12:15",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70070"
+            },
+            {
+              "time": "13:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70089"
+            },
+            {
+              "time": "15:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70056"
+            },
+            {
+              "time": "18:20",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70072"
+            },
+            {
+              "time": "19:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/69944"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/68929"
+            }
+          ]
+        },
+        "2027-01-05": {
+          "arca": [
+            {
+              "time": "15:30",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/f783d310-7979-4f5a-b678-bffa772406d7#theater-init"
+            },
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/6615684a-062d-44e5-aacf-bf9630e00210#theater-init"
+            },
+            {
+              "time": "21:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/cfd967f2-f0c7-45ad-ab03-d2988888353b#theater-init"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/3e4e5636-31ac-4f66-99ac-2eb2924103e1#theater-init"
+            },
+            {
+              "time": "23:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/f4efdb77-a2a0-4da6-a59e-916bcf5c2c5d#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "18:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3168/47548"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3168/47624"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "12:15",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70137"
+            },
+            {
+              "time": "13:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70142"
+            },
+            {
+              "time": "15:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70138"
+            },
+            {
+              "time": "16:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70136"
+            },
+            {
+              "time": "19:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/69943"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/68928"
+            },
+            {
+              "time": "23:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70111"
+            }
+          ]
+        },
+        "2027-01-06": {
+          "arca": [
+            {
+              "time": "15:30",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/ca27b922-f052-4e3f-9077-7c1fc35fc15b#theater-init"
+            },
+            {
+              "time": "18:00",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/e19e95ae-802c-4a38-ae25-1b811b0826b9#theater-init"
+            },
+            {
+              "time": "21:10",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/93edb621-f361-44cf-bba0-bd9f08722e1a#theater-init"
+            },
+            {
+              "time": "22:40",
+              "format": "2D",
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/6dcfb67c-6aa4-4d1b-8c04-8295481ce3bb#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "15:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3168/47639"
+            },
+            {
+              "time": "22:10",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3168/47679"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "19:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70167"
+            },
+            {
+              "time": "22:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/68927"
+            }
+          ]
+        },
+        "2027-01-07": {
+          "the-space": [
+            {
+              "time": "18:50",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70312"
+            },
+            {
+              "time": "21:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70313"
+            }
+          ]
+        },
+        "2027-01-08": {
+          "the-space": [
+            {
+              "time": "18:50",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70310"
+            },
+            {
+              "time": "21:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70311"
+            }
+          ]
+        },
+        "2027-01-09": {
+          "the-space": [
+            {
+              "time": "18:50",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70308"
+            },
+            {
+              "time": "21:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70309"
+            }
+          ]
+        },
+        "2027-01-10": {
+          "the-space": [
+            {
+              "time": "18:50",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70306"
+            },
+            {
+              "time": "21:40",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/70307"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cambiare-l-acqua-ai-fiori",
+      "title": "Cambiare L'Acqua Ai Fiori",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240350/standard_88016794-9a1c-4377-82ff-fa8db6a6b55d.jpg",
+      "durationMinutes": 132,
+      "genres": [
+        "Drammatico",
+        "Commedia"
+      ],
+      "synopsis": "Dopo il successo alla Festa del Cinema di Roma, arriva in sala dal 5 gennaio Cambiare l'acqua ai fiori, l'attesissimo adattamento cinematografico dell'omonimo fenomeno letterario mondiale. Diretto dal visionario Jean-Pierre Jeunet, celebre regista de Il favoloso mondo di Amélie, il film vede protagonista Leïla Bekhti affiancata da un cast d'eccezione che inc",
+      "isEvent": true,
+      "events": [
+        {
+          "cinemaId": "arca",
+          "type": "evento",
+          "badge": "Anteprima",
+          "validity": "Mar 5 Gen, Mer 6 Gen (Multiplex Arca)",
+          "dates": [
+            "2027-01-05",
+            "2027-01-06"
+          ],
+          "description": "Cambiare L'Acqua Ai Fiori — Anteprima",
+          "url": "https://arca.multicinema.18tickets.it/film/240350?ref_date=2027-01-05"
+        }
+      ],
+      "showtimesByDate": {
+        "2027-01-05": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "tags": [
+                "Anteprima"
+              ],
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240350/7a82c708-ace3-468b-94ad-7d954f4807c2#theater-init"
+            },
+            {
+              "time": "20:40",
+              "format": "2D",
+              "tags": [
+                "Anteprima"
+              ],
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240350/b5aecd9b-70a3-4738-89d7-d0b8aeb193a2#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "18:20",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3248/47613"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3248/47547"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "18:05",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/70139"
+            },
+            {
+              "time": "21:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/70140"
+            }
+          ]
+        },
+        "2027-01-06": {
+          "arca": [
+            {
+              "time": "17:40",
+              "format": "2D",
+              "tags": [
+                "Anteprima"
+              ],
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240350/6657303f-1b6c-41df-a2ee-22fd2553f649#theater-init"
+            },
+            {
+              "time": "20:40",
+              "format": "2D",
+              "tags": [
+                "Anteprima"
+              ],
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240350/e5d866f4-4efb-4da0-8a92-e40b36eb81fe#theater-init"
+            }
+          ],
+          "uci-megalo": [
+            {
+              "time": "13:00",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3248/47667"
+            },
+            {
+              "time": "21:30",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3248/47641"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "16:00",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/70164"
+            },
+            {
+              "time": "20:10",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/70162"
+            }
+          ]
+        },
+        "2027-01-01": {
+          "uci-megalo": [
+            {
+              "time": "18:20",
+              "format": "2D",
+              "bookingUrl": "https://secure.webtic.it/angwt/webtic.aspx?lid=5664&kid=51&tpl=blue#/shoppingmode/it/25/5664/3248/47519"
+            }
+          ],
+          "the-space": [
+            {
+              "time": "18:30",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/69894"
+            }
+          ]
+        },
+        "2027-01-07": {
+          "the-space": [
+            {
+              "time": "17:45",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/70299"
+            },
+            {
+              "time": "20:50",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/70300"
+            }
+          ]
+        },
+        "2027-01-08": {
+          "the-space": [
+            {
+              "time": "17:45",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/70296"
+            },
+            {
+              "time": "20:50",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/70297"
+            }
+          ]
+        },
+        "2027-01-09": {
+          "the-space": [
+            {
+              "time": "17:45",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/70294"
+            },
+            {
+              "time": "20:50",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/70295"
+            }
+          ]
+        },
+        "2027-01-10": {
+          "the-space": [
+            {
+              "time": "17:45",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/70292"
+            },
+            {
+              "time": "20:50",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/70293"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "nella-gioia-e-nel-dolore",
       "title": "Nella Gioia E Nel Dolore",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/233354/standard_a4f3c72d-d56c-406c-b1e8-b5afe3a026e5.jpg",
@@ -3977,367 +4665,207 @@
       }
     },
     {
-      "id": "werwulf",
-      "title": "Werwulf",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240317/standard_2bf5e967-a922-4c46-8ed4-513a5e99c053.jpg",
-      "durationMinutes": 120,
+      "id": "the-debut-la-grande-occasione",
+      "title": "The Debut - La Grande Occasione",
+      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240256/standard_f3dd6dcd-bb12-407c-b5ce-6df8cf266164.jpg",
+      "durationMinutes": 105,
       "genres": [
-        "Horror"
+        "Commedia",
+        "Musicale"
       ],
-      "synopsis": "Vivi la storia più profonda e tenebrosa che Robert Eggers abbia mai narrato. Focus Features presenta WERWULF, un agghiacciante racconto di devozione e dannazione dal sapore satanico.",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "arca",
-          "type": "evento",
-          "badge": "V.M. 14",
-          "validity": "Ven 1 Gen, Sab 2 Gen, Dom 3 Gen, Lun 4 Gen, Mar 5 Gen, Mer 6 Gen (Multiplex Arca)",
-          "dates": [
-            "2027-01-01",
-            "2027-01-02",
-            "2027-01-03",
-            "2027-01-04",
-            "2027-01-05",
-            "2027-01-06"
-          ],
-          "description": "Werwulf — V.M. 14",
-          "url": "https://arca.multicinema.18tickets.it/film/240317?ref_date=2027-01-01"
-        },
-        {
-          "cinemaId": "the-space",
-          "type": "promo",
-          "badge": "Menù / Gadget al bar",
-          "validity": "Al bar dal Ven 1 Gen fino a esaurimento scorte",
-          "dates": [],
-          "description": "Da venerdì 1 gennaio anche il bar si prepara alla notte: il Werwulf Bucket ti aspetta.",
-          "url": "https://www.thespacecinema.it/notizie-concorsi/menu-werwulf"
-        }
-      ],
+      "synopsis": "",
+      "isEvent": false,
+      "events": [],
       "showtimesByDate": {
         "2027-01-01": {
           "arca": [
             {
-              "time": "15:30",
+              "time": "15:10",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/ab3400dc-1494-4b2e-ad29-4ca928e91264#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/4d11a55e-8479-49b6-8bdd-97957d4beb7c#theater-init"
             },
             {
-              "time": "18:00",
+              "time": "17:30",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/ef473974-8c30-4542-ab68-06c17f4ebd94#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/df32bfa5-64dc-4f70-b367-4a52e8faae3d#theater-init"
             },
             {
-              "time": "21:10",
+              "time": "20:20",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/ed80f205-47b1-403c-8e09-b96b41ae2920#theater-init"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/10a5f9cc-a8ac-4c32-9bd7-909b41ef0d4e#theater-init"
-            },
-            {
-              "time": "23:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/0b1f8d04-6085-4dff-a7b1-779ba0034bdc#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/610663a2-b458-498b-b91a-d3b55670cabc#theater-init"
             }
           ],
           "the-space": [
             {
-              "time": "19:10",
+              "time": "17:40",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/69947"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/68932"
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003962/69993"
             }
           ]
         },
         "2027-01-02": {
           "arca": [
             {
-              "time": "15:30",
+              "time": "15:10",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/a7f7c3df-86ca-4352-b85a-7d6b66895d47#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/38e7954b-d97b-43ae-a8a1-458849177e77#theater-init"
             },
             {
-              "time": "18:00",
+              "time": "17:30",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/47f2df44-4b74-4fe8-aaeb-f75428d3b483#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/46afd00a-44cb-4a0b-92dc-a6b4b720c8d8#theater-init"
             },
             {
-              "time": "21:10",
+              "time": "20:20",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/379ddb8d-1386-4d8f-98f3-bc1947ae56ef#theater-init"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/84a1f5b0-923a-4f69-a366-6b230a5386ec#theater-init"
-            },
-            {
-              "time": "23:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/24e7710c-5141-4166-a599-e9d58885dc3b#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/e7270bc7-fca7-4cbc-8450-0bcc92ef3a25#theater-init"
             }
           ],
           "the-space": [
             {
-              "time": "19:10",
+              "time": "17:40",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/69946"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/68931"
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003962/69989"
             }
           ]
         },
         "2027-01-03": {
           "arca": [
             {
-              "time": "15:30",
+              "time": "15:10",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/fa674a89-e4eb-483c-84bd-8653f27d7b14#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/7d233374-9219-4fc5-917c-87194b8fb254#theater-init"
             },
             {
-              "time": "18:00",
+              "time": "17:30",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/ef594042-6fd8-4be6-9e11-8b968262d991#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/52d81f20-002b-4629-ade9-0415105e11f0#theater-init"
             },
             {
-              "time": "21:10",
+              "time": "20:20",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/60fd6a74-5600-40d9-b343-2293843d8d57#theater-init"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/a67405df-2259-48cb-851e-e7a9eef5b26a#theater-init"
-            },
-            {
-              "time": "23:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/bddddfd2-3ac5-4b52-b70d-e4bdb479bc5c#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/b1c3b39f-b38a-4f15-84ca-35255439cade#theater-init"
             }
           ],
           "the-space": [
             {
-              "time": "19:10",
+              "time": "17:40",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/69945"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/68930"
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003962/69985"
             }
           ]
         },
         "2027-01-04": {
           "arca": [
             {
-              "time": "15:30",
+              "time": "15:10",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/9ed4def2-2d65-4bb3-83a1-d3cc169df927#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/5edb0512-9927-4ec2-b287-29aede6d4b14#theater-init"
             },
             {
-              "time": "18:00",
+              "time": "17:30",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/8d85da43-1172-41db-90a0-1eed678a09d4#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/7dfa5140-291a-4d71-8a4f-3fa28ec925e6#theater-init"
             },
             {
-              "time": "21:10",
+              "time": "20:20",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/0aa7ebfd-8df7-465a-abd6-2581fde1d936#theater-init"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/fb6390f5-c789-4ca8-a888-ab2dc8c66d4e#theater-init"
-            },
-            {
-              "time": "23:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/28c0588c-166b-479d-ab98-106cedb0c117#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/88e92a9f-92a6-4f35-9506-018e659bbe7e#theater-init"
             }
           ],
           "the-space": [
             {
-              "time": "19:10",
+              "time": "17:40",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/69944"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/68929"
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003962/69981"
             }
           ]
         },
         "2027-01-05": {
           "arca": [
             {
-              "time": "15:30",
+              "time": "15:10",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/f783d310-7979-4f5a-b678-bffa772406d7#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/537f0f06-cb22-458b-84e6-2f4eefb30e23#theater-init"
             },
             {
-              "time": "18:00",
+              "time": "17:30",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/6615684a-062d-44e5-aacf-bf9630e00210#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/c1bce39e-bf56-4df0-8e8c-1ff945a2d555#theater-init"
             },
             {
-              "time": "21:10",
+              "time": "20:20",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/cfd967f2-f0c7-45ad-ab03-d2988888353b#theater-init"
-            },
-            {
-              "time": "22:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/3e4e5636-31ac-4f66-99ac-2eb2924103e1#theater-init"
-            },
-            {
-              "time": "23:00",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/f4efdb77-a2a0-4da6-a59e-916bcf5c2c5d#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/a2e73899-d4ce-4c63-b9e5-b8c7ad4cdf31#theater-init"
             }
           ],
           "the-space": [
             {
-              "time": "19:10",
+              "time": "17:40",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/69943"
-            },
-            {
-              "time": "22:00",
-              "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/68928"
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003962/70118"
             }
           ]
         },
         "2027-01-06": {
           "arca": [
             {
-              "time": "15:30",
+              "time": "15:10",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/ca27b922-f052-4e3f-9077-7c1fc35fc15b#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/c4b9ce86-f20d-494d-b67a-0e90138b09ec#theater-init"
             },
             {
-              "time": "18:00",
+              "time": "17:30",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/e19e95ae-802c-4a38-ae25-1b811b0826b9#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/210b96f4-c70d-4f69-ab15-a804f26543be#theater-init"
             },
             {
-              "time": "21:10",
+              "time": "20:20",
               "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/93edb621-f361-44cf-bba0-bd9f08722e1a#theater-init"
-            },
-            {
-              "time": "22:40",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240317/6dcfb67c-6aa4-4d1b-8c04-8295481ce3bb#theater-init"
+              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/0ef245c1-a26c-4dfd-be13-226bba53341e#theater-init"
             }
           ],
           "the-space": [
             {
-              "time": "22:00",
+              "time": "19:05",
               "format": "2D",
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003674/68927"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "cambiare-l-acqua-ai-fiori",
-      "title": "Cambiare L'Acqua Ai Fiori",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240350/standard_88016794-9a1c-4377-82ff-fa8db6a6b55d.jpg",
-      "durationMinutes": 132,
-      "genres": [
-        "Drammatico"
-      ],
-      "synopsis": "Dopo il successo alla Festa del Cinema di Roma, arriva in sala dal 5 gennaio Cambiare l'acqua ai fiori, l'attesissimo adattamento cinematografico dell'omonimo fenomeno letterario mondiale. Diretto dal visionario Jean-Pierre Jeunet, celebre regista de Il favoloso mondo di Amélie, il film vede protagonista Leïla Bekhti affiancata da un cast d'eccezione che inc",
-      "isEvent": true,
-      "events": [
-        {
-          "cinemaId": "arca",
-          "type": "evento",
-          "badge": "Anteprima",
-          "validity": "Mar 5 Gen, Mer 6 Gen (Multiplex Arca)",
-          "dates": [
-            "2027-01-05",
-            "2027-01-06"
-          ],
-          "description": "Cambiare L'Acqua Ai Fiori — Anteprima",
-          "url": "https://arca.multicinema.18tickets.it/film/240350?ref_date=2027-01-05"
-        }
-      ],
-      "showtimesByDate": {
-        "2027-01-05": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240350/7a82c708-ace3-468b-94ad-7d954f4807c2#theater-init"
-            },
-            {
-              "time": "20:40",
-              "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240350/b5aecd9b-70a3-4738-89d7-d0b8aeb193a2#theater-init"
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003962/70165"
             }
           ]
         },
-        "2027-01-06": {
-          "arca": [
-            {
-              "time": "17:40",
-              "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240350/6657303f-1b6c-41df-a2ee-22fd2553f649#theater-init"
-            },
-            {
-              "time": "20:40",
-              "format": "2D",
-              "tags": [
-                "Anteprima"
-              ],
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240350/e5d866f4-4efb-4da0-8a92-e40b36eb81fe#theater-init"
-            }
-          ]
-        },
-        "2027-01-01": {
+        "2027-01-07": {
           "the-space": [
             {
-              "time": "18:30",
+              "time": "19:15",
               "format": "2D",
-              "tags": [
-                "ANTEPRIMA"
-              ],
-              "price": "5,99 €",
-              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003963/69894"
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003962/70194"
+            }
+          ]
+        },
+        "2027-01-08": {
+          "the-space": [
+            {
+              "time": "19:15",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003962/70191"
+            }
+          ]
+        },
+        "2027-01-09": {
+          "the-space": [
+            {
+              "time": "19:15",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003962/70188"
+            }
+          ]
+        },
+        "2027-01-10": {
+          "the-space": [
+            {
+              "time": "19:15",
+              "format": "2D",
+              "bookingUrl": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1026/HO00003962/70185"
             }
           ]
         }
@@ -4500,132 +5028,6 @@
               "time": "14:50",
               "format": "2D",
               "bookingUrl": "https://arca.multicinema.18tickets.it/film/224977/ee607444-b2ae-4a1d-801e-1e810c6c0da5#theater-init"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "the-debut-la-grande-occasione",
-      "title": "The Debut - La Grande Occasione",
-      "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240256/standard_f3dd6dcd-bb12-407c-b5ce-6df8cf266164.jpg",
-      "durationMinutes": null,
-      "genres": [],
-      "synopsis": "",
-      "isEvent": false,
-      "events": [],
-      "showtimesByDate": {
-        "2027-01-01": {
-          "arca": [
-            {
-              "time": "15:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/4d11a55e-8479-49b6-8bdd-97957d4beb7c#theater-init"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/df32bfa5-64dc-4f70-b367-4a52e8faae3d#theater-init"
-            },
-            {
-              "time": "20:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/610663a2-b458-498b-b91a-d3b55670cabc#theater-init"
-            }
-          ]
-        },
-        "2027-01-02": {
-          "arca": [
-            {
-              "time": "15:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/38e7954b-d97b-43ae-a8a1-458849177e77#theater-init"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/46afd00a-44cb-4a0b-92dc-a6b4b720c8d8#theater-init"
-            },
-            {
-              "time": "20:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/e7270bc7-fca7-4cbc-8450-0bcc92ef3a25#theater-init"
-            }
-          ]
-        },
-        "2027-01-03": {
-          "arca": [
-            {
-              "time": "15:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/7d233374-9219-4fc5-917c-87194b8fb254#theater-init"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/52d81f20-002b-4629-ade9-0415105e11f0#theater-init"
-            },
-            {
-              "time": "20:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/b1c3b39f-b38a-4f15-84ca-35255439cade#theater-init"
-            }
-          ]
-        },
-        "2027-01-04": {
-          "arca": [
-            {
-              "time": "15:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/5edb0512-9927-4ec2-b287-29aede6d4b14#theater-init"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/7dfa5140-291a-4d71-8a4f-3fa28ec925e6#theater-init"
-            },
-            {
-              "time": "20:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/88e92a9f-92a6-4f35-9506-018e659bbe7e#theater-init"
-            }
-          ]
-        },
-        "2027-01-05": {
-          "arca": [
-            {
-              "time": "15:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/537f0f06-cb22-458b-84e6-2f4eefb30e23#theater-init"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/c1bce39e-bf56-4df0-8e8c-1ff945a2d555#theater-init"
-            },
-            {
-              "time": "20:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/a2e73899-d4ce-4c63-b9e5-b8c7ad4cdf31#theater-init"
-            }
-          ]
-        },
-        "2027-01-06": {
-          "arca": [
-            {
-              "time": "15:10",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/c4b9ce86-f20d-494d-b67a-0e90138b09ec#theater-init"
-            },
-            {
-              "time": "17:30",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/210b96f4-c70d-4f69-ab15-a804f26543be#theater-init"
-            },
-            {
-              "time": "20:20",
-              "format": "2D",
-              "bookingUrl": "https://arca.multicinema.18tickets.it/film/240256/0ef245c1-a26c-4dfd-be13-226bba53341e#theater-init"
             }
           ]
         }
