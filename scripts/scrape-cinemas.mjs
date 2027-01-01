@@ -165,6 +165,35 @@ function expandDateRange(startISO, endISO) {
   return out;
 }
 
+function parseItalianDateDDMMYYYY(str) {
+  const m = String(str || '').match(/(\d{2})\/(\d{2})\/(\d{4})/);
+  if (!m) return null;
+  return `${m[3]}-${m[2]}-${m[1]}`;
+}
+
+function applyUciJsonLd(entry, html) {
+  const ldMatch = String(html || '').match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i);
+  if (!ldMatch) return;
+  try {
+    const ld = JSON.parse(ldMatch[1]);
+    const dur = parseIsoDuration(ld.duration);
+    if (dur) entry.durationMinutes = dur;
+    if (!entry.genres.length && Array.isArray(ld.genre)) {
+      entry.genres = ld.genre.map(capitalizeGenre).filter(Boolean);
+    }
+    if (!entry.poster && ld.image) entry.poster = ld.image;
+    if (
+      !entry.releaseDate &&
+      typeof ld.datePublished === 'string' &&
+      /^\d{4}-\d{2}-\d{2}$/.test(ld.datePublished)
+    ) {
+      entry.releaseDate = ld.datePublished;
+    }
+  } catch {
+    // ignore invalid JSON-LD
+  }
+}
+
 function parseIsoDuration(iso) {
   if (!iso || typeof iso !== 'string') return null;
   const m = iso.match(/PT(?:(\d+)H)?(?:(\d+)M)?/i);
@@ -872,16 +901,7 @@ async function scrapeUciMegaloFetch(allowedDates) {
   await mapConcurrent([...filmsBySlug.values()], 5, async (entry) => {
     try {
       const html = await fetchText(`https://ucicinemas.it/film/${entry.slug}`);
-      const ldMatch = html.match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i);
-      if (ldMatch) {
-        const ld = JSON.parse(ldMatch[1]);
-        const dur = parseIsoDuration(ld.duration);
-        if (dur) entry.durationMinutes = dur;
-        if (!entry.genres.length && Array.isArray(ld.genre)) {
-          entry.genres = ld.genre.map(capitalizeGenre).filter(Boolean);
-        }
-        if (!entry.poster && ld.image) entry.poster = ld.image;
-      }
+      applyUciJsonLd(entry, html);
     } catch {
       // ignore
     }
@@ -995,21 +1015,7 @@ async function scrapeUciMegaloBrowser(allowedDates) {
       }, slugs);
 
       for (const entry of filmsBySlug.values()) {
-        const fHtml = filmHtmls[entry.slug] || '';
-        const ldMatch = fHtml.match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i);
-        if (ldMatch) {
-          try {
-            const ld = JSON.parse(ldMatch[1]);
-            const dur = parseIsoDuration(ld.duration);
-            if (dur) entry.durationMinutes = dur;
-            if (!entry.genres.length && Array.isArray(ld.genre)) {
-              entry.genres = ld.genre.map(capitalizeGenre).filter(Boolean);
-            }
-            if (!entry.poster && ld.image) entry.poster = ld.image;
-          } catch {
-            // ignore
-          }
-        }
+        applyUciJsonLd(entry, filmHtmls[entry.slug]);
 
         if (caEventSlugs.has(entry.slug) || /\bC\.A\.$/i.test(entry.rawTitle)) {
           entry.events.push({
@@ -1394,12 +1400,19 @@ function buildTheSpaceEntriesFromJson(filmsJson, newsPromos, dateSet) {
       }
     }
 
+    const todayISO = [...dateSet].sort()[0] || getRomeTodayISO();
+    const minPlausibleRelease = addDaysISO(todayISO, -240);
+    const rawRelease = typeof f.releaseDate === 'string' ? f.releaseDate.slice(0, 10) : '';
+    const releaseDate =
+      /^\d{4}-\d{2}-\d{2}$/.test(rawRelease) && rawRelease >= minPlausibleRelease ? rawRelease : null;
+
     results.push({
       cinemaId: 'the-space',
       rawTitle: f.filmTitle,
       poster: f.posterImageSrc || '',
       url: f.filmUrl || OFFICIAL_CINEMA_URLS['the-space'],
       durationMinutes: f.runningTime && !f.isDurationUnknown ? Number(f.runningTime) : null,
+      releaseDate,
       genres: (f.genres || []).map(capitalizeGenre).filter(Boolean),
       synopsis: (f.synopsisShort || '').replace(/\s+/g, ' ').trim().slice(0, 360),
       events,
@@ -1622,6 +1635,9 @@ async function scrapeComingSoonFallback(cinemaId, allowedDates) {
       : [];
     const durMatch = $el.find('.meta .p:contains("Durata") span').text().match(/(\d{2,3})/);
     const durationMinutes = durMatch ? Number(durMatch[1]) : null;
+    const releaseDate = parseItalianDateDDMMYYYY(
+      $el.find('.meta .p:contains("Uscita")').text()
+    );
     const ticketHref = $el.find('a[href*="/ticket/"]').attr('href') || '';
 
     const todayTimes = [];
@@ -1646,6 +1662,7 @@ async function scrapeComingSoonFallback(cinemaId, allowedDates) {
       poster,
       genres,
       durationMinutes,
+      releaseDate,
       ticketHref,
       todayTimes,
     });
@@ -1720,6 +1737,7 @@ async function scrapeComingSoonFallback(cinemaId, allowedDates) {
         poster: card.poster,
         url: officialUrl,
         durationMinutes: card.durationMinutes,
+        releaseDate: card.releaseDate || null,
         genres: card.genres,
         synopsis: '',
         events: [],
@@ -1849,6 +1867,7 @@ function extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, opts 
       poster: film.poster || '',
       url: OFFICIAL_CINEMA_URLS[cinemaId] || '',
       durationMinutes: film.durationMinutes || null,
+      releaseDate: film.releaseDate || null,
       genres: [...(film.genres || [])],
       synopsis: film.synopsis || '',
       events: cinemaEvents,
@@ -1939,6 +1958,9 @@ function mergeFallbackWithPrevious(fallbackEntries, prevData, cinemaId, allowedD
     if (!match.poster && prevEntry.poster) match.poster = prevEntry.poster;
     if (!match.durationMinutes && prevEntry.durationMinutes) {
       match.durationMinutes = prevEntry.durationMinutes;
+    }
+    if (!match.releaseDate && prevEntry.releaseDate) {
+      match.releaseDate = prevEntry.releaseDate;
     }
     if ((!match.genres || match.genres.length === 0) && prevEntry.genres?.length) {
       match.genres = [...prevEntry.genres];
@@ -2037,6 +2059,7 @@ function mergeCinemaData(cinemaEntries, allowedDates) {
           title: displayTitle,
           poster: item.poster || '',
           durationMinutes: item.durationMinutes || null,
+          releaseDate: item.releaseDate || null,
           genres: [...item.genres],
           synopsis: item.synopsis || '',
           isEvent: false,
@@ -2052,6 +2075,7 @@ function mergeCinemaData(cinemaEntries, allowedDates) {
       film.title = preferBetterTitle(film.title, displayTitle);
       if (!film.poster && item.poster) film.poster = item.poster;
       if (!film.durationMinutes && item.durationMinutes) film.durationMinutes = item.durationMinutes;
+      if (!film.releaseDate && item.releaseDate) film.releaseDate = item.releaseDate;
       if (!film.synopsis && item.synopsis) film.synopsis = item.synopsis;
       for (const g of item.genres) {
         if (!film.genres.some((eg) => eg.toLowerCase() === g.toLowerCase())) {
@@ -2200,6 +2224,54 @@ async function scrapeCinemaWithFallbacks(cinemaId, primaryFn, allowedDates, prev
   return { cinemaId, entries, source };
 }
 
+async function enrichFilmDatesFromComingSoonAndHistory(films, prevData, todayISO) {
+  // Fetch Italian theatrical release dates ("Uscita al cinema") from ComingSoon pages
+  // when missing (e.g. Arca-only films) or correcting CMS year typos (e.g. 2026 vs 2027)
+  const csByKey = [];
+  try {
+    const htmls = await Promise.all(
+      Object.values(COMINGSOON_URLS).map((u) => fetchText(u).catch(() => ''))
+    );
+    for (const html of htmls) {
+      if (!html) continue;
+      const $ = cheerio.load(html);
+      $('.header-scheda').each((_, el) => {
+        const $el = $(el);
+        const rawTitle = $el.find('.tit_olo').first().text().replace(/\s+/g, ' ').trim();
+        const rel = parseItalianDateDDMMYYYY($el.find('.meta .p:contains("Uscita")').text());
+        if (rawTitle && rel) {
+          csByKey.push(ensureTitleKeys({ rawTitle, releaseDate: rel }, rawTitle));
+        }
+      });
+    }
+  } catch {
+    // optional enrichment
+  }
+
+  const prevIndexed = (prevData?.films || []).map((pf) => ensureTitleKeys({ ...pf }, pf.title));
+
+  for (const film of films) {
+    const prevFilm = findMatchingFilm(prevIndexed, film.title);
+    if (!film.releaseDate && prevFilm?.releaseDate) {
+      film.releaseDate = prevFilm.releaseDate;
+    }
+
+    const csMatch = findMatchingFilm(csByKey, film.title);
+    if (csMatch?.releaseDate) {
+      // ComingSoon reports the official Italian release date accurately
+      if (!film.releaseDate || csMatch.releaseDate > film.releaseDate) {
+        film.releaseDate = csMatch.releaseDate;
+      }
+    }
+
+    const earliestShow = Object.keys(film.showtimesByDate || {}).sort()[0] || todayISO;
+    const minPlausible = addDaysISO(todayISO, -240);
+    const fallbackSeen =
+      film.releaseDate && film.releaseDate >= minPlausible ? film.releaseDate : earliestShow;
+    film.firstSeenDate = prevFilm?.firstSeenDate || fallbackSeen;
+  }
+}
+
 async function main() {
   const todayISO = getRomeTodayISO();
   const currentRomeTime = getRomeTimeHHMM();
@@ -2232,6 +2304,8 @@ async function main() {
     console.error('ERRORE: Nessun film estratto da nessun cinema. Salvataggio annullato.');
     process.exit(1);
   }
+
+  await enrichFilmDatesFromComingSoonAndHistory(films, prevData, todayISO);
 
   for (const c of CINEMAS) {
     const count = films.filter((f) =>

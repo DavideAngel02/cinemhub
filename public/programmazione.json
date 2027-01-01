@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:56:02.844Z",
+  "generatedAt": "2027-01-01T16:02:03.119Z",
   "timezone": "Europe/Rome",
   "dates": [
     {
@@ -85,6 +85,7 @@
       "title": "Angry Birds 3 - Terremoto In Famiglia",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240156/standard_593d21f0-1698-4329-b316-f0519d623893.jpg",
       "durationMinutes": 98,
+      "releaseDate": "2027-01-01",
       "genres": [
         "Animazione",
         "Avventura",
@@ -492,13 +493,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2027-01-01"
     },
     {
       "id": "avengers-doomsday",
       "title": "Avengers: Doomsday",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/229034/standard_0a1c6813-47c7-4f3c-9188-43e145418ccd.jpg",
       "durationMinutes": 150,
+      "releaseDate": "2026-12-16",
       "genres": [
         "Avventura",
         "Fantascienza",
@@ -1099,13 +1102,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2026-12-16"
     },
     {
       "id": "bentornati-al-sud",
       "title": "Bentornati Al Sud",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237215/standard_61551619-868e-4bd4-8a4b-8e9d052b7f2e.jpg",
       "durationMinutes": 104,
+      "releaseDate": "2026-12-25",
       "genres": [
         "Commedia"
       ],
@@ -1473,7 +1478,7 @@
               "time": "21:40",
               "format": "2D",
               "price": "Da 7,90 €",
-              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/47630"
+              "bookingUrl": "https://ucicinemas.it/movies/bentornati-al-sud/acquista/5664/3200/47540"
             },
             {
               "time": "22:40",
@@ -2056,13 +2061,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2026-12-25"
     },
     {
       "id": "dune-parte-tre",
       "title": "Dune – Parte Tre",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/180983/standard_368999ec-0f41-470c-a63f-7792796c0f6e.jpg",
       "durationMinutes": 140,
+      "releaseDate": "2026-12-16",
       "genres": [
         "Avventura",
         "Fantascienza",
@@ -2332,13 +2339,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2026-12-16"
     },
     {
       "id": "jumanji-open-world",
       "title": "Jumanji: Open World",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237248/standard_bab4ef43-5f9a-4a2e-99ff-582f24b945f5.jpg",
       "durationMinutes": 121,
+      "releaseDate": "2026-12-25",
       "genres": [
         "Avventura",
         "Commedia",
@@ -2900,13 +2909,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2026-12-25"
     },
     {
       "id": "rocky-sono-io",
       "title": "Rocky Sono Io",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240185/standard_b1914447-7ea4-4f40-a033-008e36835b16.jpg",
       "durationMinutes": 128,
+      "releaseDate": "2026-12-31",
       "genres": [
         "Storia",
         "Drammatico",
@@ -3402,13 +3413,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2026-12-31"
     },
     {
       "id": "salute",
       "title": "Salute!",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237250/standard_43aaf4a4-f91d-4e00-9d08-6bea5d638acc.jpg",
       "durationMinutes": 97,
+      "releaseDate": "2026-12-25",
       "genres": [
         "Commedia"
       ],
@@ -3557,6 +3570,12 @@
               "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47532"
             },
             {
+              "time": "21:10",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47486"
+            },
+            {
               "time": "22:00",
               "format": "2D",
               "price": "Da 7,90 €",
@@ -3660,6 +3679,12 @@
               "format": "2D",
               "price": "Da 7,90 €",
               "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47636"
+            },
+            {
+              "time": "20:40",
+              "format": "2D",
+              "price": "Da 7,90 €",
+              "bookingUrl": "https://ucicinemas.it/movies/salute/acquista/5664/3215/47630"
             },
             {
               "time": "22:00",
@@ -3957,13 +3982,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2026-12-25"
     },
     {
       "id": "werwulf",
       "title": "Werwulf",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240317/standard_2bf5e967-a922-4c46-8ed4-513a5e99c053.jpg",
       "durationMinutes": 120,
+      "releaseDate": "2027-01-01",
       "genres": [
         "Horror"
       ],
@@ -4545,13 +4572,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2027-01-01"
     },
     {
       "id": "cambiare-l-acqua-ai-fiori",
       "title": "Cambiare L'Acqua Ai Fiori",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240350/standard_88016794-9a1c-4377-82ff-fa8db6a6b55d.jpg",
-      "durationMinutes": 132,
+      "durationMinutes": 137,
+      "releaseDate": "2027-01-05",
       "genres": [
         "Drammatico"
       ],
@@ -4753,13 +4782,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2027-01-05"
     },
     {
       "id": "nella-gioia-e-nel-dolore",
       "title": "Nella Gioia E Nel Dolore",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/233354/standard_a4f3c72d-d56c-406c-b1e8-b5afe3a026e5.jpg",
       "durationMinutes": 136,
+      "releaseDate": "2026-12-17",
       "genres": [
         "Drammatico"
       ],
@@ -4855,7 +4886,7 @@
           ],
           "uci-megalo": [
             {
-              "time": "12:50",
+              "time": "13:00",
               "format": "2D",
               "price": "Da 7,90 €",
               "bookingUrl": "https://ucicinemas.it/movies/nella-gioia-e-nel-dolore/acquista/5664/3212/47627"
@@ -5031,13 +5062,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2026-12-17"
     },
     {
       "id": "the-debut-la-grande-occasione",
       "title": "The Debut - La Grande Occasione",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240256/standard_f3dd6dcd-bb12-407c-b5ce-6df8cf266164.jpg",
       "durationMinutes": 105,
+      "releaseDate": "2027-01-01",
       "genres": [
         "Commedia",
         "Drammatico",
@@ -5272,13 +5305,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2027-01-01"
     },
     {
       "id": "hexe-il-regno-delle-streghe",
       "title": "Hexe: Il Regno Delle Streghe",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/220883/standard_675192b6-d90e-4294-9774-63c636bcb269.jpg",
       "durationMinutes": 93,
+      "releaseDate": "2026-11-26",
       "genres": [
         "Animazione",
         "Avventura",
@@ -5420,13 +5455,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2026-11-26"
     },
     {
       "id": "il-re-dei-re-la-piu-grande-storia-mai-raccontata",
       "title": "Il Re Dei Re. La Più Grande Storia Mai Raccontata",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/237249/standard_5cbe28fc-320c-4977-8424-bdcbe09d13d8.jpg",
       "durationMinutes": 104,
+      "releaseDate": "2026-12-03",
       "genres": [
         "Animazione",
         "Avventura",
@@ -5482,13 +5519,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2026-12-03"
     },
     {
       "id": "scrooge-e-gli-spiriti-del-natale",
       "title": "Scrooge E Gli Spiriti Del Natale",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/212135/standard_3322d42b-762d-4c21-814a-5e5c4dec5cf7.jpg",
       "durationMinutes": null,
+      "releaseDate": "2026-11-12",
       "genres": [],
       "synopsis": "",
       "isEvent": false,
@@ -5530,13 +5569,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2026-11-12"
     },
     {
       "id": "succedera-questa-notte",
       "title": "Succederà Questa Notte",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/224977/standard_ee52b6e5-af5b-45a8-8f1c-344813287b23.jpg",
       "durationMinutes": 103,
+      "releaseDate": "2026-12-03",
       "genres": [
         "Commedia",
         "Drammatico",
@@ -5591,13 +5632,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2026-12-03"
     },
     {
       "id": "asterix-e-il-regno-di-nubia",
       "title": "Asterix E Il Regno Di Nubia",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240716/standard_e5e1eb3a-4d4b-420f-a119-41f654af9d43.jpg",
       "durationMinutes": 86,
+      "releaseDate": "2026-01-13",
       "genres": [
         "Animazione",
         "Avventura",
@@ -5678,13 +5721,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2027-01-06"
     },
     {
       "id": "vietato-ai-minorati",
       "title": "Vietato Ai Minorati",
       "poster": "https://cdn.18tickets.net/ariston/uploads/film/playbill/240714/standard_460b576a-9905-49a1-b26f-6dd44eef0f0b.jpg",
       "durationMinutes": 84,
+      "releaseDate": "2027-01-06",
       "genres": [
         "Commedia"
       ],
@@ -6098,13 +6143,15 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2027-01-06"
     },
     {
       "id": "wildwood-i-segreti-del-bosco-proibito",
       "title": "Wildwood: I Segreti Del Bosco Proibito",
       "poster": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/10/wildwood---i-segreti-del-bosco-proibito/locandina_wildwood.jpg?rev=fec7df0438a941b5bbf5eeececdf5710",
       "durationMinutes": 132,
+      "releaseDate": "2026-10-22",
       "genres": [
         "Animazione"
       ],
@@ -6145,7 +6192,8 @@
             }
           ]
         }
-      }
+      },
+      "firstSeenDate": "2026-10-22"
     }
   ]
 }

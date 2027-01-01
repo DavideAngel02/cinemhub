@@ -38,6 +38,7 @@ export default function FilmCard({
   cinemaOrder,
   isFocusedFilm = false,
   isSingleFilmSelected = false,
+  isNew = false,
   isWatched = false,
   onToggleWatch,
   isToday,
@@ -167,9 +168,23 @@ export default function FilmCard({
           ? 'border-amber-400/35 shadow-[0_0_24px_-12px_rgba(251,191,36,0.35)]'
           : isWatched
             ? 'border-rose-400/35 shadow-[0_0_24px_-12px_rgba(244,63,94,0.35)]'
-            : 'border-white/10'
+            : isNew
+              ? 'border-emerald-400/35 shadow-[0_0_24px_-12px_rgba(16,185,129,0.3)]'
+              : 'border-white/10'
       }`}
     >
+      {/* New This Week Banner */}
+      {isNew && (
+        <div className="flex items-center justify-between gap-2 border-b border-emerald-400/20 bg-gradient-to-r from-emerald-500/15 via-teal-500/10 to-transparent px-3.5 py-1.5">
+          <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-300">
+            <Sparkles className="h-3.5 w-3.5 shrink-0" />
+            <span>Novità della settimana</span>
+          </div>
+          <span className="rounded-full border border-emerald-400/30 bg-emerald-500/15 px-2 py-0.5 text-[10px] font-semibold text-emerald-200">
+            Appena uscito
+          </span>
+        </div>
+      )}
       {/* Special Event / Promo Mini-List (no truncation) */}
       {hasEvents && (
         <div className="border-b border-amber-400/20 bg-gradient-to-r from-amber-500/15 via-fuchsia-500/10 to-transparent px-3.5 py-2.5">

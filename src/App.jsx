@@ -85,6 +85,20 @@ function filmPlaysInCinemaOnDate(film, date, selectedCinema) {
   return (daySlots[selectedCinema]?.length || 0) > 0;
 }
 
+function getCinemaWeekStartISO(isoDate) {
+  const [y, m, d] = isoDate.split('-').map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+  const daysSinceThursday = (dt.getUTCDay() + 7 - 4) % 7;
+  return addDaysISO(isoDate, -daysSinceThursday);
+}
+
+function isFilmNewThisWeek(film, romeToday) {
+  if (!film || !romeToday) return false;
+  const refDate = film.releaseDate || film.firstSeenDate;
+  if (!refDate) return false;
+  return refDate >= getCinemaWeekStartISO(romeToday);
+}
+
 export default function App() {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -346,13 +360,15 @@ export default function App() {
       return true;
     });
 
-    if (isWatchlistTab || watchlistSet.size === 0) return matching;
-
-    // Boost watched films ("da tener d'occhio") to the top while preserving relative order
+    // Sort priority: 1) Preferiti / Da tener d'occhio, 2) Novità della settimana, 3) Altri
     return [...matching].sort((a, b) => {
       const aFav = watchlistSet.has(a.id) ? 1 : 0;
       const bFav = watchlistSet.has(b.id) ? 1 : 0;
-      return bFav - aFav;
+      if (bFav !== aFav) return bFav - aFav;
+
+      const aNew = isFilmNewThisWeek(a, romeToday) ? 1 : 0;
+      const bNew = isFilmNewThisWeek(b, romeToday) ? 1 : 0;
+      return bNew - aNew;
     });
   }, [
     data,
@@ -364,6 +380,7 @@ export default function App() {
     selectedFilm,
     activeTab,
     watchlistSet,
+    romeToday,
   ]);
 
   const selectedDateMeta = useMemo(
@@ -825,6 +842,7 @@ export default function App() {
                       Boolean(selectedFilm && film.id === selectedFilm.id)
                     }
                     isSingleFilmSelected={Boolean(selectedFilm && film.id === selectedFilm.id)}
+                    isNew={isFilmNewThisWeek(film, romeToday)}
                     isWatched={watchlistSet.has(film.id)}
                     onToggleWatch={() => toggleWatchlist(film.id)}
                     isToday={selectedDate === romeToday}
