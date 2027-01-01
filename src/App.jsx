@@ -420,12 +420,7 @@ export default function App() {
             )}
           </div>
           <div>
-            <div className="flex items-center gap-2">
-              <h1 className="text-lg font-extrabold tracking-tight text-white">CinemHub</h1>
-              <span className="rounded-full border border-sky-300/20 bg-sky-400/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-sky-200">
-                Abruzzo
-              </span>
-            </div>
+            <h1 className="text-lg font-extrabold tracking-tight text-white">CinemHub</h1>
             {data?.generatedAt && (
               <p className="text-[11px] text-slate-400">
                 Aggiornato: {formatUpdatedAt(data.generatedAt)}
