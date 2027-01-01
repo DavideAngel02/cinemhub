@@ -6,6 +6,7 @@ import {
   Clock,
   ExternalLink,
   Film,
+  Heart,
   Sparkles,
 } from 'lucide-react';
 import { getCinemaStyle } from '../cinemaTheme';
@@ -36,6 +37,9 @@ export default function FilmCard({
   selectedCinema,
   cinemaOrder,
   isFocusedFilm = false,
+  isSingleFilmSelected = false,
+  isWatched = false,
+  onToggleWatch,
   isToday,
   romeToday,
   currentRomeTime,
@@ -161,7 +165,9 @@ export default function FilmCard({
       className={`group relative overflow-hidden rounded-2xl border bg-[#12151f]/95 transition-colors ${
         hasEvents
           ? 'border-amber-400/35 shadow-[0_0_24px_-12px_rgba(251,191,36,0.35)]'
-          : 'border-white/10'
+          : isWatched
+            ? 'border-rose-400/35 shadow-[0_0_24px_-12px_rgba(244,63,94,0.35)]'
+            : 'border-white/10'
       }`}
     >
       {/* Special Event / Promo Mini-List (no truncation) */}
@@ -259,13 +265,35 @@ export default function FilmCard({
 
           <div className="flex min-w-0 flex-1 flex-col justify-between">
             <div>
-              <button
-                type="button"
-                onClick={() => onSelectFilm?.(film.id)}
-                className="text-left text-base font-bold leading-snug tracking-tight text-white transition hover:text-sky-300 sm:text-lg"
-              >
-                {film.title}
-              </button>
+              <div className="flex items-start justify-between gap-2">
+                <button
+                  type="button"
+                  onClick={() => onSelectFilm?.(film.id)}
+                  className="text-left text-base font-bold leading-snug tracking-tight text-white transition hover:text-sky-300 sm:text-lg"
+                >
+                  {film.title}
+                </button>
+
+                {onToggleWatch && (
+                  <button
+                    type="button"
+                    onClick={onToggleWatch}
+                    aria-label={
+                      isWatched
+                        ? `Rimuovi ${film.title} da Da tener d'occhio`
+                        : `Aggiungi ${film.title} a Da tener d'occhio`
+                    }
+                    title={isWatched ? "Rimuovi da Da tener d'occhio" : "Tieni d'occhio questo film"}
+                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border transition active:scale-95 ${
+                      isWatched
+                        ? 'border-rose-400/45 bg-rose-500/20 text-rose-300 hover:bg-rose-500/30'
+                        : 'border-white/10 bg-white/[0.04] text-slate-400 hover:border-rose-400/40 hover:text-rose-200'
+                    }`}
+                  >
+                    <Heart className={`h-4 w-4 ${isWatched ? 'fill-rose-400 text-rose-400' : ''}`} />
+                  </button>
+                )}
+              </div>
 
               <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400">
                 {durationLabel && (
@@ -273,6 +301,11 @@ export default function FilmCard({
                     <Clock className="h-3.5 w-3.5 text-slate-400" />
                     {durationLabel}
                     <span className="text-slate-500">({film.durationMinutes}&apos;)</span>
+                  </span>
+                )}
+                {isWatched && (
+                  <span className="inline-flex items-center gap-1 rounded-md border border-rose-400/30 bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-200">
+                    Da tener d&apos;occhio
                   </span>
                 )}
               </div>
@@ -310,18 +343,18 @@ export default function FilmCard({
                 </button>
               )}
 
-              {onSelectFilm && (
+              {onSelectFilm && (!isFocusedFilm || isSingleFilmSelected) && (
                 <button
                   type="button"
                   onClick={() => onSelectFilm(film.id)}
                   className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-semibold transition ${
-                    isFocusedFilm
+                    isSingleFilmSelected
                       ? 'border-sky-400/40 bg-sky-500/20 text-sky-200 hover:bg-sky-500/30'
                       : 'border-white/10 bg-white/[0.04] text-slate-300 hover:border-sky-400/40 hover:text-sky-200'
                   }`}
                 >
                   <CalendarDays className="h-3 w-3" />
-                  {isFocusedFilm ? 'Mostra tutti i film' : 'Tutti i giorni e orari'}
+                  {isSingleFilmSelected ? 'Mostra tutti i film' : 'Tutti i giorni e orari'}
                 </button>
               )}
             </div>

@@ -3,6 +3,7 @@ import {
   Calendar,
   Clapperboard,
   Download,
+  Heart,
   RefreshCw,
   RotateCcw,
   Search,
@@ -94,6 +95,28 @@ export default function App() {
   const [selectedCinema, setSelectedCinema] = useState('all');
   const [onlyEvents, setOnlyEvents] = useState(false);
   const [selectedFilmId, setSelectedFilmId] = useState(null);
+  const [activeTab, setActiveTab] = useState('all'); // 'all' | 'watchlist'
+  const [watchlistIds, setWatchlistIds] = useState(() => {
+    try {
+      const raw = localStorage.getItem('cinemhub_watchlist');
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  });
+
+  function toggleWatchlist(filmId) {
+    setWatchlistIds((prev) => {
+      const next = prev.includes(filmId) ? prev.filter((id) => id !== filmId) : [...prev, filmId];
+      try {
+        localStorage.setItem('cinemhub_watchlist', JSON.stringify(next));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  }
 
   const [installPrompt, setInstallPrompt] = useState(null);
   const [snowEnabled, setSnowEnabled] = useState(() => {
@@ -216,6 +239,17 @@ export default function App() {
     [data]
   );
 
+  const watchlistSet = useMemo(() => new Set(watchlistIds), [watchlistIds]);
+
+  const activeWatchlistCount = useMemo(() => {
+    if (!data?.films) return watchlistIds.length;
+    return data.films.filter(
+      (f) =>
+        watchlistSet.has(f.id) &&
+        activeDates.some((d) => filmPlaysInCinemaOnDate(f, d.date, 'all'))
+    ).length;
+  }, [data, activeDates, watchlistSet, watchlistIds.length]);
+
   const selectedFilm = useMemo(
     () =>
       selectedFilmId && data?.films
@@ -230,6 +264,7 @@ export default function App() {
     if (!q || !data?.films || selectedFilm) return [];
     return data.films
       .filter((film) => {
+        if (activeTab === 'watchlist' && !watchlistSet.has(film.id)) return false;
         const playsAnyDay = activeDates.some((d) =>
           filmPlaysInCinemaOnDate(film, d.date, selectedCinema)
         );
@@ -242,7 +277,7 @@ export default function App() {
         return titleMatch || genreMatch || eventMatch;
       })
       .slice(0, 5);
-  }, [data, activeDates, selectedCinema, searchQuery, selectedFilm]);
+  }, [data, activeDates, selectedCinema, searchQuery, selectedFilm, activeTab, watchlistSet]);
 
   function handleSelectFilm(filmId) {
     setSelectedFilmId((prev) => {
@@ -255,9 +290,11 @@ export default function App() {
   // Count events available for the current day (or all days) & cinema filter
   const eventCountForView = useMemo(() => {
     if (!data?.films || !selectedDate) return 0;
-    const effectiveAllDays = Boolean(selectedFilm) || selectedDate === 'all';
+    const effectiveAllDays =
+      Boolean(selectedFilm) || activeTab === 'watchlist' || selectedDate === 'all';
     return data.films.filter((film) => {
       if (selectedFilm && film.id !== selectedFilm.id) return false;
+      if (activeTab === 'watchlist' && !watchlistSet.has(film.id)) return false;
       const plays = effectiveAllDays
         ? activeDates.some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
         : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema);
@@ -268,25 +305,28 @@ export default function App() {
         return true;
       });
     }).length;
-  }, [data, activeDates, selectedDate, selectedCinema, selectedFilm]);
+  }, [data, activeDates, selectedDate, selectedCinema, selectedFilm, activeTab, watchlistSet]);
 
   const filteredFilms = useMemo(() => {
     if (!data?.films || !selectedDate) return [];
     if (selectedFilm) return [selectedFilm];
 
+    const isWatchlistTab = activeTab === 'watchlist';
+    const effectiveAllDays = isWatchlistTab || selectedDate === 'all';
     const q = searchQuery.trim().toLowerCase();
 
-    return data.films.filter((film) => {
-      const plays =
-        selectedDate === 'all'
-          ? activeDates.some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
-          : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema);
+    const matching = data.films.filter((film) => {
+      if (isWatchlistTab && !watchlistSet.has(film.id)) return false;
+
+      const plays = effectiveAllDays
+        ? activeDates.some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
+        : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema);
       if (!plays) return false;
 
       if (onlyEvents) {
         const hasMatchingEvent = (film.events || []).some((ev) => {
           if (selectedCinema !== 'all' && ev.cinemaId !== selectedCinema) return false;
-          if (selectedDate !== 'all' && ev.dates?.length && !ev.dates.includes(selectedDate)) {
+          if (!effectiveAllDays && ev.dates?.length && !ev.dates.includes(selectedDate)) {
             return false;
           }
           return true;
@@ -305,7 +345,26 @@ export default function App() {
 
       return true;
     });
-  }, [data, activeDates, selectedDate, selectedCinema, onlyEvents, searchQuery, selectedFilm]);
+
+    if (isWatchlistTab || watchlistSet.size === 0) return matching;
+
+    // Boost watched films ("da tener d'occhio") to the top while preserving relative order
+    return [...matching].sort((a, b) => {
+      const aFav = watchlistSet.has(a.id) ? 1 : 0;
+      const bFav = watchlistSet.has(b.id) ? 1 : 0;
+      return bFav - aFav;
+    });
+  }, [
+    data,
+    activeDates,
+    selectedDate,
+    selectedCinema,
+    onlyEvents,
+    searchQuery,
+    selectedFilm,
+    activeTab,
+    watchlistSet,
+  ]);
 
   const selectedDateMeta = useMemo(
     () => (selectedDate === 'all' ? null : activeDates.find((d) => d.date === selectedDate)),
@@ -395,13 +454,61 @@ export default function App() {
 
       {/* Sticky Search & Filter Bar */}
       <div className="sticky top-0 z-30 border-b border-white/[0.08] bg-[#090b10]/90 backdrop-blur-xl">
-        <div className="mx-auto max-w-3xl space-y-2.5 px-4 pt-3.5 pb-3">
-          {/* Quick Title Search */}
+        <div className="mx-auto max-w-3xl space-y-2.5 px-4 pt-3 pb-3">
+          {/* Segmented Tabs: Programmazione vs Da tener d'occhio */}
+          <div className="grid grid-cols-2 gap-1.5 rounded-xl border border-white/10 bg-[#131724] p-1">
+            <button
+              type="button"
+              onClick={() => setActiveTab('all')}
+              className={`inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-bold transition ${
+                activeTab === 'all'
+                  ? 'bg-white text-slate-950 shadow-sm'
+                  : 'text-slate-300 hover:text-white'
+              }`}
+            >
+              <Clapperboard className="h-3.5 w-3.5" />
+              <span>Programmazione</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setSelectedFilmId(null);
+                setActiveTab('watchlist');
+              }}
+              className={`inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-bold transition ${
+                activeTab === 'watchlist'
+                  ? 'bg-rose-500 text-white shadow-sm'
+                  : 'text-slate-300 hover:text-white'
+              }`}
+            >
+              <Heart
+                className={`h-3.5 w-3.5 ${
+                  activeTab === 'watchlist' ? 'fill-white text-white' : 'text-rose-400'
+                }`}
+              />
+              <span>Da tener d&apos;occhio</span>
+              {activeWatchlistCount > 0 && (
+                <span
+                  className={`rounded-full px-1.5 py-0.2 text-[10px] font-bold ${
+                    activeTab === 'watchlist'
+                      ? 'bg-black/25 text-white'
+                      : 'bg-rose-500/20 text-rose-300'
+                  }`}
+                >
+                  {activeWatchlistCount}
+                </span>
+              )}
+            </button>
+          </div>
+
+          {/* Quick Title Search (type="text" avoids duplicate native browser clear button on mobile) */}
           <div className="relative">
             {snowEnabled && <StickyBarSnowCap />}
             <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
-              type="search"
+              type="text"
+              inputMode="search"
+              enterKeyHint="search"
               value={searchQuery}
               onChange={(e) => {
                 setSearchQuery(e.target.value);
@@ -471,9 +578,12 @@ export default function App() {
             <div className="no-scrollbar -mx-4 flex items-center gap-1.5 overflow-x-auto px-4">
               <button
                 type="button"
-                onClick={() => setSelectedDate('all')}
+                onClick={() => {
+                  if (activeTab === 'watchlist') setActiveTab('all');
+                  setSelectedDate('all');
+                }}
                 className={`shrink-0 rounded-xl border px-3 py-1.5 text-left transition ${
-                  selectedFilm || selectedDate === 'all'
+                  selectedFilm || activeTab === 'watchlist' || selectedDate === 'all'
                     ? 'border-white/80 bg-white text-slate-950 shadow-sm'
                     : 'border-white/10 bg-[#131724] text-slate-300 hover:border-white/25 hover:text-white'
                 }`}
@@ -481,7 +591,9 @@ export default function App() {
                 <div className="text-xs font-bold leading-tight">Tutti i giorni</div>
                 <div
                   className={`text-[10px] leading-tight ${
-                    selectedFilm || selectedDate === 'all' ? 'text-slate-600' : 'text-slate-500'
+                    selectedFilm || activeTab === 'watchlist' || selectedDate === 'all'
+                      ? 'text-slate-600'
+                      : 'text-slate-500'
                   }`}
                 >
                   Prossimi {activeDates.length} gg
@@ -489,7 +601,7 @@ export default function App() {
               </button>
 
               {activeDates.map((d) => {
-                const active = !selectedFilm && d.date === selectedDate;
+                const active = !selectedFilm && activeTab !== 'watchlist' && d.date === selectedDate;
                 const isTodayOrTomorrow = d.label === 'Oggi' || d.label === 'Domani';
                 return (
                   <button
@@ -497,6 +609,7 @@ export default function App() {
                     type="button"
                     onClick={() => {
                       setSelectedFilmId(null);
+                      setActiveTab('all');
                       setSelectedDate(d.date);
                     }}
                     className={`shrink-0 rounded-xl border px-3 py-1.5 text-left transition ${
@@ -615,6 +728,14 @@ export default function App() {
                       <strong className="font-semibold text-slate-200">{selectedFilm.title}</strong>{' '}
                       • Tutti i prossimi {activeDates.length || ''} giorni
                     </>
+                  ) : activeTab === 'watchlist' ? (
+                    <>
+                      <strong className="font-semibold text-rose-300">
+                        {filteredFilms.length}
+                      </strong>{' '}
+                      {filteredFilms.length === 1 ? 'film tenuto' : 'film tenuti'} d&apos;occhio •
+                      Tutti i prossimi {activeDates.length || ''} giorni
+                    </>
                   ) : (
                     <>
                       <strong className="font-semibold text-slate-200">
@@ -650,21 +771,43 @@ export default function App() {
 
             {filteredFilms.length === 0 ? (
               <div className="rounded-2xl border border-white/10 bg-[#12151f] px-5 py-10 text-center">
-                <p className="text-sm font-semibold text-slate-200">
-                  Nessuno spettacolo trovato con questi filtri.
-                </p>
-                <p className="mt-1 text-xs text-slate-400">
-                  Prova a cambiare giorno, cinema o disattivare &quot;Solo Eventi/Promo&quot;.
-                </p>
-                {hasActiveFilters && (
-                  <button
-                    type="button"
-                    onClick={resetFilters}
-                    className="mt-4 inline-flex items-center gap-1.5 rounded-xl border border-white/15 bg-white/10 px-4 py-2 text-xs font-semibold text-white hover:bg-white/15"
-                  >
-                    <RotateCcw className="h-3.5 w-3.5" />
-                    Mostra tutti i film
-                  </button>
+                {activeTab === 'watchlist' && activeWatchlistCount === 0 ? (
+                  <>
+                    <Heart className="mx-auto mb-2.5 h-7 w-7 text-rose-400/80" />
+                    <p className="text-sm font-semibold text-slate-200">
+                      Nessun film da tener d&apos;occhio salvato.
+                    </p>
+                    <p className="mt-1 text-xs text-slate-400">
+                      Tocca l&apos;icona cuore su qualsiasi film per seguirlo qui e portarlo sempre
+                      in cima tra i giorni.
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => setActiveTab('all')}
+                      className="mt-4 inline-flex items-center gap-1.5 rounded-xl border border-white/15 bg-white/10 px-4 py-2 text-xs font-semibold text-white hover:bg-white/15"
+                    >
+                      Sfoglia la programmazione
+                    </button>
+                  </>
+                ) : (
+                  <>
+                    <p className="text-sm font-semibold text-slate-200">
+                      Nessuno spettacolo trovato con questi filtri.
+                    </p>
+                    <p className="mt-1 text-xs text-slate-400">
+                      Prova a cambiare giorno, cinema o disattivare &quot;Solo Eventi/Promo&quot;.
+                    </p>
+                    {hasActiveFilters && (
+                      <button
+                        type="button"
+                        onClick={resetFilters}
+                        className="mt-4 inline-flex items-center gap-1.5 rounded-xl border border-white/15 bg-white/10 px-4 py-2 text-xs font-semibold text-white hover:bg-white/15"
+                      >
+                        <RotateCcw className="h-3.5 w-3.5" />
+                        Mostra tutti i film
+                      </button>
+                    )}
+                  </>
                 )}
               </div>
             ) : (
@@ -677,7 +820,13 @@ export default function App() {
                     selectedDate={selectedDate}
                     selectedCinema={selectedCinema}
                     cinemaOrder={cinemaOrder}
-                    isFocusedFilm={Boolean(selectedFilm && film.id === selectedFilm.id)}
+                    isFocusedFilm={
+                      activeTab === 'watchlist' ||
+                      Boolean(selectedFilm && film.id === selectedFilm.id)
+                    }
+                    isSingleFilmSelected={Boolean(selectedFilm && film.id === selectedFilm.id)}
+                    isWatched={watchlistSet.has(film.id)}
+                    onToggleWatch={() => toggleWatchlist(film.id)}
                     isToday={selectedDate === romeToday}
                     romeToday={romeToday}
                     currentRomeTime={romeTime}
