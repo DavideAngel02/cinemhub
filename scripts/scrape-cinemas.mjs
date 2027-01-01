@@ -1270,13 +1270,19 @@ function buildTheSpaceEntriesFromJson(filmsJson, newsPromos, dateSet) {
         const formats = attrs
           .filter((a) => a.attributeType === 'Session' && a.name)
           .map((a) => a.name.trim());
-        const lang = attrs.find((a) => a.attributeType === 'Language')?.name || '';
+        const isOriginalLang = attrs.some(
+          (a) =>
+            (a.attributeType === 'Language' || a.attributeType === 'Session_Language') &&
+            /lingua originale|\bo\.?v\.?\b|\bv\.?o\.?\b/i.test(
+              `${a.name || ''} ${a.shortName || ''} ${a.value || ''}`
+            )
+        );
         const specials = attrs
           .filter((a) => a.attributeType === 'Session_Special' && a.name)
           .map((a) => a.name.trim());
 
         const tags = [];
-        if (/lingua originale/i.test(lang)) tags.push('V.O.');
+        if (isOriginalLang) tags.push('Lingua orig.');
         if (s.isMidnightSession) {
           tags.push('Mezzanotte');
           midnightDates.add(sessionDate);
@@ -1585,7 +1591,7 @@ const MYMOVIES_CONFIG = {
 function parseComingSoonFormatLabel(rawLabel) {
   const s = (rawLabel || '').trim();
   const tags = [];
-  if (/\bO\.?V\.?\b|lingua originale/i.test(s)) tags.push('V.O.');
+  if (/\bO\.?V\.?\b|\bV\.?O\.?\b|lingua originale/i.test(s)) tags.push('Lingua orig.');
   let format = '2D';
   if (/isens|isense/i.test(s)) format = 'iSense';
   else if (/\bimax\b/i.test(s)) format = 'IMAX';
@@ -1674,11 +1680,15 @@ async function scrapeComingSoonFallback(cinemaId, allowedDates) {
                 const time = $b.text().trim();
                 if (!/^\d{2}:\d{2}$/.test(time)) return;
                 let dataUrl = ($b.attr('data-url') || '').replace(/[?&]SC_CMP=[^&]+/, '');
-                // Keep direct The Space / Webtic UCI URLs, otherwise official cinema page
-                const bookingUrl =
-                  dataUrl && /thespacecinema\.it|ucicinemas\.it|webtic\.it|18tickets\.it/i.test(dataUrl)
-                    ? dataUrl
+                // Never redirect UCI Megalò to Webtic; always use official UCI / The Space / 18tickets URLs
+                const fallbackOfficialUrl =
+                  cinemaId === 'uci-megalo'
+                    ? `https://ucicinemas.it/cinema/uci-cinemas-megalo?day=${isoDate}`
                     : officialUrl;
+                const bookingUrl =
+                  dataUrl && /thespacecinema\.it|ucicinemas\.it|18tickets\.it/i.test(dataUrl)
+                    ? dataUrl
+                    : fallbackOfficialUrl;
 
                 if (!showtimesByDate[isoDate]) showtimesByDate[isoDate] = [];
                 if (!showtimesByDate[isoDate].some((x) => x.time === time && x.format === format)) {
@@ -1811,15 +1821,23 @@ function extractPreviousEntriesForCinema(prevData, cinemaId, allowedDates, opts 
       if (minDate && d < minDate) continue;
       const slots = byCinema?.[cinemaId];
       if (!Array.isArray(slots) || slots.length === 0) continue;
+      const sanitizedSlots =
+        cinemaId === 'uci-megalo'
+          ? slots.map((s) =>
+              /webtic\.it/i.test(s.bookingUrl || '')
+                ? { ...s, bookingUrl: `https://ucicinemas.it/cinema/uci-cinemas-megalo?day=${d}` }
+                : s
+            )
+          : slots;
 
       if (onlyTodayBeforeTime && todayISO) {
         if (d !== todayISO) continue;
-        const pastSlots = slots.filter(
+        const pastSlots = sanitizedSlots.filter(
           (s) => s.time >= '05:00' && s.time < onlyTodayBeforeTime
         );
         if (pastSlots.length > 0) showtimesByDate[d] = pastSlots;
       } else {
-        showtimesByDate[d] = slots;
+        showtimesByDate[d] = sanitizedSlots;
       }
     }
     if (Object.keys(showtimesByDate).length === 0) continue;
@@ -1939,9 +1957,49 @@ function mergeFallbackWithPrevious(fallbackEntries, prevData, cinemaId, allowedD
     }
 
     for (const [date, slots] of Object.entries(prevEntry.showtimesByDate || {})) {
-      if (!match.showtimesByDate[date]?.length && slots?.length) {
+      if (!slots?.length) continue;
+      if (!match.showtimesByDate[date]?.length) {
         match.showtimesByDate[date] = slots;
         restoredForFilm = true;
+        continue;
+      }
+
+      // Preserve slot-level language/special tags (e.g. Lingua orig.) and official checkout links
+      // that aggregator fallbacks like ComingSoon strip out
+      const fallbackSlots = match.showtimesByDate[date];
+      for (let i = 0; i < fallbackSlots.length; i++) {
+        const fbSlot = fallbackSlots[i];
+        const prevSlot = slots.find((p) => p.time === fbSlot.time);
+        if (!prevSlot) continue;
+
+        const mergedTags = [...(fbSlot.tags || [])];
+        for (const t of prevSlot.tags || []) {
+          const norm = t === 'V.O.' ? 'Lingua orig.' : t;
+          if (!mergedTags.includes(norm)) {
+            mergedTags.push(norm);
+            restoredForFilm = true;
+          }
+        }
+        const richerFormat =
+          fbSlot.format === '2D' && prevSlot.format && prevSlot.format !== '2D'
+            ? prevSlot.format
+            : fbSlot.format;
+        const isGenericUciUrl =
+          cinemaId === 'uci-megalo' &&
+          (!fbSlot.bookingUrl ||
+            fbSlot.bookingUrl.includes('?day=') ||
+            fbSlot.bookingUrl === OFFICIAL_CINEMA_URLS['uci-megalo']);
+        const betterUrl =
+          isGenericUciUrl && prevSlot.bookingUrl && /ucicinemas\.it\/movies\//i.test(prevSlot.bookingUrl)
+            ? prevSlot.bookingUrl
+            : fbSlot.bookingUrl;
+
+        fallbackSlots[i] = {
+          ...fbSlot,
+          format: richerFormat,
+          ...(mergedTags.length ? { tags: mergedTags } : {}),
+          bookingUrl: betterUrl,
+        };
       }
     }
     if (restoredForFilm) restored++;

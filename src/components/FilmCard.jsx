@@ -35,43 +35,126 @@ export default function FilmCard({
   selectedDate,
   selectedCinema,
   cinemaOrder,
+  isFocusedFilm = false,
   isToday,
+  romeToday,
   currentRomeTime,
   onSelectDate,
+  onSelectFilm,
+  onResetCinema,
 }) {
   const [imgError, setImgError] = useState(false);
   const [showSynopsis, setShowSynopsis] = useState(false);
 
-  const isAllDays = selectedDate === 'all';
+  const isAllDays = !isFocusedFilm && selectedDate === 'all';
 
-  // Available days when in "Tutti i giorni" mode
-  const availableDays = isAllDays
-    ? (allDates || []).filter((d) => {
-        const daySlots = film.showtimesByDate?.[d.date] || {};
-        return cinemaOrder.some((cid) => {
-          if (selectedCinema !== 'all' && cid !== selectedCinema) return false;
-          return Array.isArray(daySlots[cid]) && daySlots[cid].length > 0;
-        });
-      })
-    : [];
+  function getVisibleCinemasForDate(dateStr) {
+    const daySlots = film.showtimesByDate?.[dateStr] || {};
+    return cinemaOrder.filter((cid) => {
+      if (selectedCinema !== 'all' && cid !== selectedCinema) return false;
+      return Array.isArray(daySlots[cid]) && daySlots[cid].length > 0;
+    });
+  }
+
+  // Available days when in "Tutti i giorni" or focused single-film mode
+  const availableDays =
+    isAllDays || isFocusedFilm
+      ? (allDates || []).filter((d) => getVisibleCinemasForDate(d.date).length > 0)
+      : [];
 
   // Showtimes for specific day mode
-  const dayShowtimes = !isAllDays ? film.showtimesByDate?.[selectedDate] || {} : {};
-  const visibleCinemaIds = !isAllDays
-    ? cinemaOrder.filter((cid) => {
-        if (selectedCinema !== 'all' && cid !== selectedCinema) return false;
-        return Array.isArray(dayShowtimes[cid]) && dayShowtimes[cid].length > 0;
-      })
-    : [];
+  const dayShowtimes = !isAllDays && !isFocusedFilm ? film.showtimesByDate?.[selectedDate] || {} : {};
+  const visibleCinemaIds = !isAllDays && !isFocusedFilm ? getVisibleCinemasForDate(selectedDate) : [];
 
   if (isAllDays && availableDays.length === 0) return null;
-  if (!isAllDays && visibleCinemaIds.length === 0) return null;
+  if (!isAllDays && !isFocusedFilm && visibleCinemaIds.length === 0) return null;
 
   const visibleEvents = (film.events || []).filter(
     (ev) => selectedCinema === 'all' || ev.cinemaId === selectedCinema
   );
   const hasEvents = visibleEvents.length > 0;
   const durationLabel = formatDuration(film.durationMinutes);
+
+  function renderCinemaRows(slotsByCinema, cinemaIds, isDayToday) {
+    return (
+      <div className="space-y-2">
+        {cinemaIds.map((cid) => {
+          const st = getCinemaStyle(cid);
+          const slots = slotsByCinema[cid] || [];
+
+          return (
+            <div
+              key={cid}
+              className={`rounded-xl border border-white/[0.07] border-l-[3px] ${st.rowBorderClass} ${st.rowBgClass} px-3 py-2.5`}
+            >
+              <div className="mb-2 flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${st.dotClass}`} />
+                  <span className={`text-xs font-bold tracking-wide ${st.textClass}`}>
+                    {st.shortLabel}
+                  </span>
+                  <span className="text-[11px] text-slate-400">• {st.cityLabel}</span>
+                </div>
+                <span className="text-[11px] font-medium text-slate-500">
+                  {slots.length} {slots.length === 1 ? 'spettacolo' : 'spettacoli'}
+                </span>
+              </div>
+
+              <div className="flex flex-wrap gap-2">
+                {slots.map((slot, i) => {
+                  const past = isPastToday(slot.time, isDayToday, currentRomeTime);
+                  const specialTags = [
+                    slot.format && slot.format !== '2D' ? slot.format : null,
+                    ...(slot.tags || []),
+                  ].filter(Boolean);
+
+                  return (
+                    <a
+                      key={`${slot.time}-${slot.format || '2D'}-${i}`}
+                      href={slot.bookingUrl || '#'}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title={
+                        past
+                          ? 'Orario già trascorso — apri sito cinema'
+                          : `Acquista o prenota alle ${slot.time}`
+                      }
+                      className={`inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-sm font-semibold tabular-nums transition ${st.timeBtnClass} ${
+                        past ? 'opacity-45' : ''
+                      }`}
+                    >
+                      <span>{slot.time}</span>
+                      {specialTags.map((tag) => {
+                        const isOriginalLang = /lingua orig|v\.?o\.?/i.test(tag);
+                        return (
+                          <span
+                            key={tag}
+                            className={`rounded px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide ${
+                              isOriginalLang
+                                ? 'border border-amber-300/40 bg-amber-400/20 text-amber-200'
+                                : 'bg-black/35 text-white/90'
+                            }`}
+                          >
+                            {tag}
+                          </span>
+                        );
+                      })}
+                      {slot.price && !specialTags.length && (
+                        <span className="text-[10px] font-normal text-white/60">
+                          {slot.price.replace('Da ', '')}
+                        </span>
+                      )}
+                      <ExternalLink className="h-3 w-3 opacity-45" />
+                    </a>
+                  );
+                })}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    );
+  }
 
   return (
     <article
@@ -114,7 +197,7 @@ export default function FilmCard({
                         <span className="rounded-md border border-amber-300/30 bg-amber-400/15 px-2 py-0.5 text-[11px] font-bold text-amber-200">
                           {ev.badge}
                         </span>
-                        {!isAllDays && !activeForSelectedDay && (
+                        {!isAllDays && !isFocusedFilm && !activeForSelectedDay && (
                           <span className="rounded bg-white/10 px-1.5 py-0.5 text-[10px] font-medium text-slate-300">
                             Altra data
                           </span>
@@ -147,7 +230,16 @@ export default function FilmCard({
       <div className="p-3.5 sm:p-4">
         {/* Top Row: Poster + Metadata */}
         <div className="flex gap-3.5">
-          <div className="relative h-[118px] w-[80px] shrink-0 overflow-hidden rounded-xl border border-white/10 bg-slate-900 sm:h-[136px] sm:w-[92px]">
+          <button
+            type="button"
+            onClick={() => onSelectFilm?.(film.id)}
+            aria-label={
+              isFocusedFilm
+                ? `Esci dal filtro per ${film.title}`
+                : `Filtra tutti gli orari di ${film.title}`
+            }
+            className="relative h-[118px] w-[80px] shrink-0 overflow-hidden rounded-xl border border-white/10 bg-slate-900 text-left transition hover:border-sky-400/50 sm:h-[136px] sm:w-[92px]"
+          >
             {film.poster && !imgError ? (
               <img
                 src={film.poster}
@@ -163,13 +255,17 @@ export default function FilmCard({
                 <span className="text-[10px] leading-tight">No locandina</span>
               </div>
             )}
-          </div>
+          </button>
 
           <div className="flex min-w-0 flex-1 flex-col justify-between">
             <div>
-              <h2 className="text-base font-bold leading-snug tracking-tight text-white sm:text-lg">
+              <button
+                type="button"
+                onClick={() => onSelectFilm?.(film.id)}
+                className="text-left text-base font-bold leading-snug tracking-tight text-white transition hover:text-sky-300 sm:text-lg"
+              >
                 {film.title}
-              </h2>
+              </button>
 
               <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400">
                 {durationLabel && (
@@ -195,8 +291,8 @@ export default function FilmCard({
               )}
             </div>
 
-            {film.synopsis && (
-              <div className="mt-2">
+            <div className="mt-2 flex flex-wrap items-center gap-2">
+              {film.synopsis && (
                 <button
                   type="button"
                   onClick={() => setShowSynopsis((v) => !v)}
@@ -212,8 +308,23 @@ export default function FilmCard({
                     </>
                   )}
                 </button>
-              </div>
-            )}
+              )}
+
+              {onSelectFilm && (
+                <button
+                  type="button"
+                  onClick={() => onSelectFilm(film.id)}
+                  className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-semibold transition ${
+                    isFocusedFilm
+                      ? 'border-sky-400/40 bg-sky-500/20 text-sky-200 hover:bg-sky-500/30'
+                      : 'border-white/10 bg-white/[0.04] text-slate-300 hover:border-sky-400/40 hover:text-sky-200'
+                  }`}
+                >
+                  <CalendarDays className="h-3 w-3" />
+                  {isFocusedFilm ? 'Mostra tutti i film' : 'Tutti i giorni e orari'}
+                </button>
+              )}
+            </div>
           </div>
         </div>
 
@@ -224,8 +335,60 @@ export default function FilmCard({
           </p>
         )}
 
-        {/* Bottom section: either clickable Day Pills ("Tutti i giorni") or Showtimes by Cinema */}
-        {isAllDays ? (
+        {/* Bottom section: focused multi-day full schedule, "Tutti i giorni" pills, or single-day showtimes */}
+        {isFocusedFilm ? (
+          <div className="mt-4 space-y-4">
+            {availableDays.length === 0 ? (
+              <div className="rounded-xl border border-white/10 bg-black/25 px-4 py-5 text-center">
+                <p className="text-xs font-medium text-slate-300">
+                  Nessuna proiezione disponibile per il cinema selezionato nei prossimi giorni.
+                </p>
+                {onResetCinema && selectedCinema !== 'all' && (
+                  <button
+                    type="button"
+                    onClick={onResetCinema}
+                    className="mt-2.5 inline-flex items-center gap-1.5 rounded-lg border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white hover:bg-white/15"
+                  >
+                    Mostra tutti i cinema
+                  </button>
+                )}
+              </div>
+            ) : (
+              availableDays.map((d) => {
+                const slotsForDay = film.showtimesByDate?.[d.date] || {};
+                const cinemaIdsForDay = getVisibleCinemasForDate(d.date);
+                const isTodayOrTomorrow = d.label === 'Oggi' || d.label === 'Domani';
+
+                return (
+                  <section
+                    key={d.date}
+                    className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-3"
+                  >
+                    <div className="mb-2.5 flex items-center justify-between gap-2">
+                      <div className="flex items-center gap-2">
+                        <CalendarDays className="h-3.5 w-3.5 text-sky-300" />
+                        <span className="text-xs font-bold text-white">{d.label}</span>
+                        {isTodayOrTomorrow && (
+                          <span className="text-[11px] text-slate-400">({d.shortLabel})</span>
+                        )}
+                      </div>
+                      <span className="flex items-center gap-1">
+                        {cinemaIdsForDay.map((cid) => (
+                          <span
+                            key={cid}
+                            className={`h-2 w-2 rounded-full ${getCinemaStyle(cid).dotClass}`}
+                          />
+                        ))}
+                      </span>
+                    </div>
+
+                    {renderCinemaRows(slotsForDay, cinemaIdsForDay, d.date === romeToday)}
+                  </section>
+                );
+              })
+            )}
+          </div>
+        ) : isAllDays ? (
           <div className="mt-3.5 rounded-xl border border-white/[0.07] bg-white/[0.02] p-3">
             <div className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold text-slate-400">
               <CalendarDays className="h-3.5 w-3.5 text-slate-400" />
@@ -233,11 +396,7 @@ export default function FilmCard({
             </div>
             <div className="flex flex-wrap gap-2">
               {availableDays.map((d) => {
-                const daySlots = film.showtimesByDate?.[d.date] || {};
-                const activeCinemasForDay = cinemaOrder.filter((cid) => {
-                  if (selectedCinema !== 'all' && cid !== selectedCinema) return false;
-                  return Array.isArray(daySlots[cid]) && daySlots[cid].length > 0;
-                });
+                const activeCinemasForDay = getVisibleCinemasForDate(d.date);
                 const pillLabel =
                   d.label === 'Oggi' || d.label === 'Domani'
                     ? d.label
@@ -269,72 +428,7 @@ export default function FilmCard({
             </div>
           </div>
         ) : (
-          <div className="mt-3.5 space-y-2">
-            {visibleCinemaIds.map((cid) => {
-              const st = getCinemaStyle(cid);
-              const slots = dayShowtimes[cid] || [];
-
-              return (
-                <div
-                  key={cid}
-                  className={`rounded-xl border border-white/[0.07] border-l-[3px] ${st.rowBorderClass} ${st.rowBgClass} px-3 py-2.5`}
-                >
-                  <div className="mb-2 flex items-center justify-between gap-2">
-                    <div className="flex items-center gap-2">
-                      <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${st.dotClass}`} />
-                      <span className={`text-xs font-bold tracking-wide ${st.textClass}`}>
-                        {st.shortLabel}
-                      </span>
-                      <span className="text-[11px] text-slate-400">• {st.cityLabel}</span>
-                    </div>
-                    <span className="text-[11px] font-medium text-slate-500">
-                      {slots.length} {slots.length === 1 ? 'spettacolo' : 'spettacoli'}
-                    </span>
-                  </div>
-
-                  <div className="flex flex-wrap gap-2">
-                    {slots.map((slot, i) => {
-                      const past = isPastToday(slot.time, isToday, currentRomeTime);
-                      const specialTags = [
-                        slot.format && slot.format !== '2D' ? slot.format : null,
-                        ...(slot.tags || []),
-                      ].filter(Boolean);
-
-                      return (
-                        <a
-                          key={`${slot.time}-${slot.format || '2D'}-${i}`}
-                          href={slot.bookingUrl || '#'}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          title={
-                            past
-                              ? 'Orario già trascorso — apri sito cinema'
-                              : `Acquista o prenota alle ${slot.time}`
-                          }
-                          className={`inline-flex min-h-[38px] items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-sm font-semibold tabular-nums transition ${st.timeBtnClass} ${
-                            past ? 'opacity-45' : ''
-                          }`}
-                        >
-                          <span>{slot.time}</span>
-                          {specialTags.length > 0 && (
-                            <span className="rounded bg-black/35 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white/90">
-                              {specialTags.join(' · ')}
-                            </span>
-                          )}
-                          {slot.price && !specialTags.length && (
-                            <span className="text-[10px] font-normal text-white/60">
-                              {slot.price.replace('Da ', '')}
-                            </span>
-                          )}
-                          <ExternalLink className="h-3 w-3 opacity-45" />
-                        </a>
-                      );
-                    })}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
+          <div className="mt-3.5">{renderCinemaRows(dayShowtimes, visibleCinemaIds, isToday)}</div>
         )}
       </div>
     </article>

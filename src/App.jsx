@@ -93,6 +93,7 @@ export default function App() {
   const [selectedDate, setSelectedDate] = useState('');
   const [selectedCinema, setSelectedCinema] = useState('all');
   const [onlyEvents, setOnlyEvents] = useState(false);
+  const [selectedFilmId, setSelectedFilmId] = useState(null);
 
   const [installPrompt, setInstallPrompt] = useState(null);
   const [snowEnabled, setSnowEnabled] = useState(() => {
@@ -215,25 +216,64 @@ export default function App() {
     [data]
   );
 
+  const selectedFilm = useMemo(
+    () =>
+      selectedFilmId && data?.films
+        ? data.films.find((f) => f.id === selectedFilmId) || null
+        : null,
+    [data, selectedFilmId]
+  );
+
+  // Quick matches when typing in search (across all upcoming days & selected cinema)
+  const searchQuickMatches = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    if (!q || !data?.films || selectedFilm) return [];
+    return data.films
+      .filter((film) => {
+        const playsAnyDay = activeDates.some((d) =>
+          filmPlaysInCinemaOnDate(film, d.date, selectedCinema)
+        );
+        if (!playsAnyDay) return false;
+        const titleMatch = film.title.toLowerCase().includes(q);
+        const genreMatch = (film.genres || []).some((g) => g.toLowerCase().includes(q));
+        const eventMatch = (film.events || []).some((e) =>
+          `${e.badge} ${e.validity || ''} ${e.description || ''}`.toLowerCase().includes(q)
+        );
+        return titleMatch || genreMatch || eventMatch;
+      })
+      .slice(0, 5);
+  }, [data, activeDates, selectedCinema, searchQuery, selectedFilm]);
+
+  function handleSelectFilm(filmId) {
+    setSelectedFilmId((prev) => {
+      const next = prev === filmId ? null : filmId;
+      if (next) setSearchQuery('');
+      return next;
+    });
+  }
+
   // Count events available for the current day (or all days) & cinema filter
   const eventCountForView = useMemo(() => {
     if (!data?.films || !selectedDate) return 0;
+    const effectiveAllDays = Boolean(selectedFilm) || selectedDate === 'all';
     return data.films.filter((film) => {
-      const plays =
-        selectedDate === 'all'
-          ? activeDates.some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
-          : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema);
+      if (selectedFilm && film.id !== selectedFilm.id) return false;
+      const plays = effectiveAllDays
+        ? activeDates.some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
+        : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema);
       if (!plays) return false;
       return (film.events || []).some((ev) => {
         if (selectedCinema !== 'all' && ev.cinemaId !== selectedCinema) return false;
-        if (selectedDate !== 'all' && ev.dates?.length && !ev.dates.includes(selectedDate)) return false;
+        if (!effectiveAllDays && ev.dates?.length && !ev.dates.includes(selectedDate)) return false;
         return true;
       });
     }).length;
-  }, [data, activeDates, selectedDate, selectedCinema]);
+  }, [data, activeDates, selectedDate, selectedCinema, selectedFilm]);
 
   const filteredFilms = useMemo(() => {
     if (!data?.films || !selectedDate) return [];
+    if (selectedFilm) return [selectedFilm];
+
     const q = searchQuery.trim().toLowerCase();
 
     return data.films.filter((film) => {
@@ -265,16 +305,18 @@ export default function App() {
 
       return true;
     });
-  }, [data, selectedDate, selectedCinema, onlyEvents, searchQuery]);
+  }, [data, activeDates, selectedDate, selectedCinema, onlyEvents, searchQuery, selectedFilm]);
 
   const selectedDateMeta = useMemo(
     () => (selectedDate === 'all' ? null : activeDates.find((d) => d.date === selectedDate)),
     [activeDates, selectedDate]
   );
 
-  const hasActiveFilters = searchQuery.trim() !== '' || selectedCinema !== 'all' || onlyEvents;
+  const hasActiveFilters =
+    Boolean(selectedFilm) || searchQuery.trim() !== '' || selectedCinema !== 'all' || onlyEvents;
 
   function resetFilters() {
+    setSelectedFilmId(null);
     setSearchQuery('');
     setSelectedCinema('all');
     setOnlyEvents(false);
@@ -361,8 +403,17 @@ export default function App() {
             <input
               type="search"
               value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Cerca film, genere, gadget o evento..."
+              onChange={(e) => {
+                setSearchQuery(e.target.value);
+                if (selectedFilmId) setSelectedFilmId(null);
+              }}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' && searchQuickMatches.length > 0) {
+                  e.preventDefault();
+                  handleSelectFilm(searchQuickMatches[0].id);
+                }
+              }}
+              placeholder="Cerca film (es. Werwulf), genere o evento..."
               className="h-11 w-full rounded-xl border border-white/10 bg-[#131724] pr-10 pl-10 text-sm text-white placeholder:text-slate-500 focus:border-blue-400/60 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
             />
             {searchQuery && (
@@ -377,6 +428,44 @@ export default function App() {
             )}
           </div>
 
+          {/* Quick-Select Film Chips when searching or Active Selected Film Banner */}
+          {selectedFilm ? (
+            <div className="flex items-center justify-between gap-2 rounded-xl border border-sky-400/35 bg-sky-500/15 px-3 py-2">
+              <div className="min-w-0 flex-1">
+                <div className="text-[10px] font-bold uppercase tracking-wider text-sky-300">
+                  Filtro film • tutti i giorni
+                </div>
+                <div className="truncate text-sm font-bold text-white">{selectedFilm.title}</div>
+              </div>
+              <button
+                type="button"
+                onClick={() => setSelectedFilmId(null)}
+                className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-white/15 bg-black/30 px-2.5 py-1.5 text-xs font-semibold text-slate-100 transition hover:bg-white/15"
+              >
+                <X className="h-3.5 w-3.5" />
+                Tutti i film
+              </button>
+            </div>
+          ) : (
+            searchQuickMatches.length > 0 && (
+              <div className="no-scrollbar -mx-4 flex items-center gap-1.5 overflow-x-auto px-4">
+                <span className="shrink-0 text-[11px] font-medium text-slate-400">
+                  Orari tutti i giorni:
+                </span>
+                {searchQuickMatches.map((m) => (
+                  <button
+                    key={m.id}
+                    type="button"
+                    onClick={() => handleSelectFilm(m.id)}
+                    className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-sky-400/35 bg-sky-500/15 px-2.5 py-1 text-xs font-semibold text-sky-100 transition hover:bg-sky-500/25"
+                  >
+                    <span className="max-w-[180px] truncate">{m.title}</span>
+                  </button>
+                ))}
+              </div>
+            )
+          )}
+
           {/* Day Selector: "Tutti i giorni" first, then Oggi, Domani, ... */}
           {activeDates.length > 0 && (
             <div className="no-scrollbar -mx-4 flex items-center gap-1.5 overflow-x-auto px-4">
@@ -384,7 +473,7 @@ export default function App() {
                 type="button"
                 onClick={() => setSelectedDate('all')}
                 className={`shrink-0 rounded-xl border px-3 py-1.5 text-left transition ${
-                  selectedDate === 'all'
+                  selectedFilm || selectedDate === 'all'
                     ? 'border-white/80 bg-white text-slate-950 shadow-sm'
                     : 'border-white/10 bg-[#131724] text-slate-300 hover:border-white/25 hover:text-white'
                 }`}
@@ -392,7 +481,7 @@ export default function App() {
                 <div className="text-xs font-bold leading-tight">Tutti i giorni</div>
                 <div
                   className={`text-[10px] leading-tight ${
-                    selectedDate === 'all' ? 'text-slate-600' : 'text-slate-500'
+                    selectedFilm || selectedDate === 'all' ? 'text-slate-600' : 'text-slate-500'
                   }`}
                 >
                   Prossimi {activeDates.length} gg
@@ -400,13 +489,16 @@ export default function App() {
               </button>
 
               {activeDates.map((d) => {
-                const active = d.date === selectedDate;
+                const active = !selectedFilm && d.date === selectedDate;
                 const isTodayOrTomorrow = d.label === 'Oggi' || d.label === 'Domani';
                 return (
                   <button
                     key={d.date}
                     type="button"
-                    onClick={() => setSelectedDate(d.date)}
+                    onClick={() => {
+                      setSelectedFilmId(null);
+                      setSelectedDate(d.date);
+                    }}
                     className={`shrink-0 rounded-xl border px-3 py-1.5 text-left transition ${
                       active
                         ? 'border-white/80 bg-white text-slate-950 shadow-sm'
@@ -517,17 +609,30 @@ export default function App() {
               <div className="flex items-center gap-1.5">
                 <Calendar className="h-3.5 w-3.5 text-slate-500" />
                 <span>
-                  <strong className="font-semibold text-slate-200">{filteredFilms.length}</strong>{' '}
-                  film{' '}
-                  {selectedDate === 'all'
-                    ? `• Tutti i prossimi ${activeDates.length || ''} giorni`
-                    : selectedDateMeta
-                      ? `• ${
-                          selectedDateMeta.label === 'Oggi' || selectedDateMeta.label === 'Domani'
-                            ? `${selectedDateMeta.label} (${selectedDateMeta.shortLabel})`
-                            : selectedDateMeta.shortLabel
-                        }`
-                      : ''}
+                  {selectedFilm ? (
+                    <>
+                      Orari di{' '}
+                      <strong className="font-semibold text-slate-200">{selectedFilm.title}</strong>{' '}
+                      • Tutti i prossimi {activeDates.length || ''} giorni
+                    </>
+                  ) : (
+                    <>
+                      <strong className="font-semibold text-slate-200">
+                        {filteredFilms.length}
+                      </strong>{' '}
+                      film{' '}
+                      {selectedDate === 'all'
+                        ? `• Tutti i prossimi ${activeDates.length || ''} giorni`
+                        : selectedDateMeta
+                          ? `• ${
+                              selectedDateMeta.label === 'Oggi' ||
+                              selectedDateMeta.label === 'Domani'
+                                ? `${selectedDateMeta.label} (${selectedDateMeta.shortLabel})`
+                                : selectedDateMeta.shortLabel
+                            }`
+                          : ''}
+                    </>
+                  )}
                 </span>
               </div>
 
@@ -572,9 +677,13 @@ export default function App() {
                     selectedDate={selectedDate}
                     selectedCinema={selectedCinema}
                     cinemaOrder={cinemaOrder}
+                    isFocusedFilm={Boolean(selectedFilm && film.id === selectedFilm.id)}
                     isToday={selectedDate === romeToday}
+                    romeToday={romeToday}
                     currentRomeTime={romeTime}
                     onSelectDate={(dateStr) => setSelectedDate(dateStr)}
+                    onSelectFilm={handleSelectFilm}
+                    onResetCinema={() => setSelectedCinema('all')}
                   />
                 ))}
               </div>
