@@ -4,6 +4,7 @@ import {
   Clapperboard,
   Download,
   Heart,
+  MapPin,
   RefreshCw,
   RotateCcw,
   Search,
@@ -17,7 +18,7 @@ import {
   SnowfallOverlay,
   StickyBarSnowCap,
 } from './components/ChristmasSnow';
-import { getCinemaStyle } from './cinemaTheme';
+import { getCinemaStyle, ZONES } from './cinemaTheme';
 
 function getRomeTodayAndTime() {
   const now = new Date();
@@ -77,10 +78,47 @@ function formatUpdatedAt(iso) {
   }
 }
 
-function filmPlaysInCinemaOnDate(film, date, selectedCinema) {
+function getInitialZoneState() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const zParam = (params.get('zona') || '').trim().toLowerCase();
+    let fromUrl = null;
+    if (zParam === 'aquila' || zParam === 'laquila') fromUrl = 'aquila';
+    else if (zParam === 'costa' || zParam === 'pescara' || zParam === 'chieti') fromUrl = 'costa';
+    else if (zParam === 'all' || zParam === 'tutti') fromUrl = 'all';
+
+    if (fromUrl) {
+      localStorage.setItem('cinemhub_zone', fromUrl);
+      const enableBar = fromUrl !== 'costa';
+      localStorage.setItem('cinemhub_zone_bar', enableBar ? '1' : '0');
+      params.delete('zona');
+      const cleanQuery = params.toString();
+      const nextUrl = `${window.location.pathname}${cleanQuery ? `?${cleanQuery}` : ''}${window.location.hash}`;
+      window.history.replaceState({}, '', nextUrl);
+      return { zone: fromUrl, showBar: enableBar };
+    }
+
+    const saved = localStorage.getItem('cinemhub_zone');
+    const savedBar = localStorage.getItem('cinemhub_zone_bar') === '1';
+    if (saved === 'aquila' || saved === 'costa' || saved === 'all') {
+      return { zone: saved, showBar: saved !== 'costa' || savedBar };
+    }
+  } catch {
+    // ignore
+  }
+  return { zone: 'costa', showBar: false };
+}
+
+function filmPlaysInCinemaOnDate(film, date, selectedCinema, allowedCinemaIds) {
   const daySlots = film.showtimesByDate?.[date] || {};
   if (selectedCinema === 'all') {
+    if (Array.isArray(allowedCinemaIds)) {
+      return allowedCinemaIds.some((cid) => (daySlots[cid]?.length || 0) > 0);
+    }
     return Object.values(daySlots).some((arr) => arr?.length > 0);
+  }
+  if (Array.isArray(allowedCinemaIds) && !allowedCinemaIds.includes(selectedCinema)) {
+    return false;
   }
   return (daySlots[selectedCinema]?.length || 0) > 0;
 }
@@ -106,6 +144,9 @@ export default function App() {
 
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedDate, setSelectedDate] = useState('');
+  const [initialZoneState] = useState(() => getInitialZoneState());
+  const [selectedZone, setSelectedZone] = useState(initialZoneState.zone);
+  const [showZoneBar, setShowZoneBar] = useState(initialZoneState.showBar);
   const [selectedCinema, setSelectedCinema] = useState('all');
   const [onlyEvents, setOnlyEvents] = useState(false);
   const [selectedFilmId, setSelectedFilmId] = useState(null);
@@ -248,10 +289,29 @@ export default function App() {
     setInstallPrompt(null);
   }
 
+  function handleSelectZone(zoneId) {
+    setSelectedZone(zoneId);
+    setSelectedCinema('all');
+    try {
+      localStorage.setItem('cinemhub_zone', zoneId);
+    } catch {
+      // ignore
+    }
+  }
+
   const cinemaOrder = useMemo(
-    () => (data?.cinemas?.length ? data.cinemas.map((c) => c.id) : ['arca', 'uci-megalo', 'the-space']),
+    () =>
+      data?.cinemas?.length
+        ? data.cinemas.map((c) => c.id)
+        : ['arca', 'uci-megalo', 'the-space', 'movieplex-aquila'],
     [data]
   );
+
+  const visibleZoneCinemas = useMemo(() => {
+    const zoneDef = ZONES.find((z) => z.id === selectedZone);
+    if (!zoneDef?.cinemaIds) return cinemaOrder;
+    return cinemaOrder.filter((cid) => zoneDef.cinemaIds.includes(cid));
+  }, [cinemaOrder, selectedZone]);
 
   const watchlistSet = useMemo(() => new Set(watchlistIds), [watchlistIds]);
 
@@ -260,9 +320,9 @@ export default function App() {
     return data.films.filter(
       (f) =>
         watchlistSet.has(f.id) &&
-        activeDates.some((d) => filmPlaysInCinemaOnDate(f, d.date, 'all'))
+        activeDates.some((d) => filmPlaysInCinemaOnDate(f, d.date, 'all', visibleZoneCinemas))
     ).length;
-  }, [data, activeDates, watchlistSet, watchlistIds.length]);
+  }, [data, activeDates, watchlistSet, watchlistIds.length, visibleZoneCinemas]);
 
   const selectedFilm = useMemo(
     () =>
@@ -280,7 +340,7 @@ export default function App() {
       .filter((film) => {
         if (activeTab === 'watchlist' && !watchlistSet.has(film.id)) return false;
         const playsAnyDay = activeDates.some((d) =>
-          filmPlaysInCinemaOnDate(film, d.date, selectedCinema)
+          filmPlaysInCinemaOnDate(film, d.date, selectedCinema, visibleZoneCinemas)
         );
         if (!playsAnyDay) return false;
         const titleMatch = film.title.toLowerCase().includes(q);
@@ -291,7 +351,16 @@ export default function App() {
         return titleMatch || genreMatch || eventMatch;
       })
       .slice(0, 5);
-  }, [data, activeDates, selectedCinema, searchQuery, selectedFilm, activeTab, watchlistSet]);
+  }, [
+    data,
+    activeDates,
+    selectedCinema,
+    visibleZoneCinemas,
+    searchQuery,
+    selectedFilm,
+    activeTab,
+    watchlistSet,
+  ]);
 
   function handleSelectFilm(filmId) {
     setSelectedFilmId((prev) => {
@@ -310,16 +379,31 @@ export default function App() {
       if (selectedFilm && film.id !== selectedFilm.id) return false;
       if (activeTab === 'watchlist' && !watchlistSet.has(film.id)) return false;
       const plays = effectiveAllDays
-        ? activeDates.some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
-        : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema);
+        ? activeDates.some((d) =>
+            filmPlaysInCinemaOnDate(film, d.date, selectedCinema, visibleZoneCinemas)
+          )
+        : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema, visibleZoneCinemas);
       if (!plays) return false;
       return (film.events || []).some((ev) => {
-        if (selectedCinema !== 'all' && ev.cinemaId !== selectedCinema) return false;
+        if (selectedCinema === 'all') {
+          if (!visibleZoneCinemas.includes(ev.cinemaId)) return false;
+        } else if (ev.cinemaId !== selectedCinema) {
+          return false;
+        }
         if (!effectiveAllDays && ev.dates?.length && !ev.dates.includes(selectedDate)) return false;
         return true;
       });
     }).length;
-  }, [data, activeDates, selectedDate, selectedCinema, selectedFilm, activeTab, watchlistSet]);
+  }, [
+    data,
+    activeDates,
+    selectedDate,
+    selectedCinema,
+    visibleZoneCinemas,
+    selectedFilm,
+    activeTab,
+    watchlistSet,
+  ]);
 
   const filteredFilms = useMemo(() => {
     if (!data?.films || !selectedDate) return [];
@@ -333,13 +417,19 @@ export default function App() {
       if (isWatchlistTab && !watchlistSet.has(film.id)) return false;
 
       const plays = effectiveAllDays
-        ? activeDates.some((d) => filmPlaysInCinemaOnDate(film, d.date, selectedCinema))
-        : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema);
+        ? activeDates.some((d) =>
+            filmPlaysInCinemaOnDate(film, d.date, selectedCinema, visibleZoneCinemas)
+          )
+        : filmPlaysInCinemaOnDate(film, selectedDate, selectedCinema, visibleZoneCinemas);
       if (!plays) return false;
 
       if (onlyEvents) {
         const hasMatchingEvent = (film.events || []).some((ev) => {
-          if (selectedCinema !== 'all' && ev.cinemaId !== selectedCinema) return false;
+          if (selectedCinema === 'all') {
+            if (!visibleZoneCinemas.includes(ev.cinemaId)) return false;
+          } else if (ev.cinemaId !== selectedCinema) {
+            return false;
+          }
           if (!effectiveAllDays && ev.dates?.length && !ev.dates.includes(selectedDate)) {
             return false;
           }
@@ -375,6 +465,7 @@ export default function App() {
     activeDates,
     selectedDate,
     selectedCinema,
+    visibleZoneCinemas,
     onlyEvents,
     searchQuery,
     selectedFilm,
@@ -442,6 +533,32 @@ export default function App() {
           )}
           <button
             type="button"
+            onClick={() => {
+              setShowZoneBar((prev) => {
+                const next = !prev;
+                try {
+                  localStorage.setItem('cinemhub_zone_bar', next ? '1' : '0');
+                } catch {
+                  // ignore
+                }
+                if (!next && selectedZone !== 'costa') {
+                  handleSelectZone('costa');
+                }
+                return next;
+              });
+            }}
+            aria-label="Scegli zona cinema (PE/CH o L'Aquila)"
+            title="Scegli zona cinema (PE/CH o L'Aquila)"
+            className={`flex h-9 w-9 items-center justify-center rounded-xl border transition ${
+              showZoneBar || selectedZone !== 'costa'
+                ? 'border-red-400/40 bg-red-500/15 text-red-200 hover:bg-red-500/25'
+                : 'border-white/10 bg-white/[0.04] text-slate-400 hover:bg-white/10 hover:text-white'
+            }`}
+          >
+            <MapPin className="h-4 w-4" />
+          </button>
+          <button
+            type="button"
             onClick={toggleSnow}
             aria-label={snowEnabled ? 'Disattiva neve natalizia' : 'Attiva neve natalizia'}
             title={snowEnabled ? 'Disattiva neve natalizia' : 'Attiva neve natalizia'}
@@ -463,6 +580,33 @@ export default function App() {
           </button>
         </div>
       </header>
+
+      {/* Compact Zone Bar (visible when unlocked via ?zona=tutti or MapPin toggle) */}
+      {(showZoneBar || selectedZone !== 'costa') && (
+        <div className="relative z-20 mx-auto flex max-w-3xl items-center justify-between gap-2 px-4 pb-2">
+          <span className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-400">
+            <MapPin className="h-3 w-3 text-slate-500" />
+            Zona cinema:
+          </span>
+          <div className="flex items-center gap-1 rounded-lg border border-white/10 bg-[#131724] p-0.5">
+            {ZONES.map((z) => {
+              const active = selectedZone === z.id;
+              return (
+                <button
+                  key={z.id}
+                  type="button"
+                  onClick={() => handleSelectZone(z.id)}
+                  className={`rounded-md px-2.5 py-1 text-[11px] font-bold transition ${
+                    active ? 'bg-white/15 text-white' : 'text-slate-400 hover:text-slate-200'
+                  }`}
+                >
+                  {z.label}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
 
       {/* Sticky Search & Filter Bar */}
       <div className="sticky top-0 z-30 border-b border-white/[0.08] bg-[#090b10]/90 backdrop-blur-xl">
@@ -648,19 +792,21 @@ export default function App() {
 
           {/* Cinema Filter Pills + Events Toggle */}
           <div className="no-scrollbar -mx-4 flex items-center gap-2 overflow-x-auto px-4 pt-0.5">
-            <button
-              type="button"
-              onClick={() => setSelectedCinema('all')}
-              className={`shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
-                selectedCinema === 'all'
-                  ? 'border-white/50 bg-white/15 text-white'
-                  : 'border-white/10 bg-[#131724] text-slate-400 hover:text-slate-200'
-              }`}
-            >
-              Tutti i cinema
-            </button>
+            {visibleZoneCinemas.length > 1 && (
+              <button
+                type="button"
+                onClick={() => setSelectedCinema('all')}
+                className={`shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
+                  selectedCinema === 'all'
+                    ? 'border-white/50 bg-white/15 text-white'
+                    : 'border-white/10 bg-[#131724] text-slate-400 hover:text-slate-200'
+                }`}
+              >
+                Tutti i cinema
+              </button>
+            )}
 
-            {cinemaOrder.map((cid) => {
+            {visibleZoneCinemas.map((cid) => {
               const st = getCinemaStyle(cid);
               const active = selectedCinema === cid;
               return (
@@ -831,7 +977,7 @@ export default function App() {
                     allDates={activeDates}
                     selectedDate={selectedDate}
                     selectedCinema={selectedCinema}
-                    cinemaOrder={cinemaOrder}
+                    cinemaOrder={visibleZoneCinemas}
                     isFocusedFilm={
                       activeTab === 'watchlist' ||
                       Boolean(selectedFilm && film.id === selectedFilm.id)

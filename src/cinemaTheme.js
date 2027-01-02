@@ -44,7 +44,40 @@ export const CINEMA_STYLES = {
     timeBtnClass:
       'bg-yellow-400/12 hover:bg-yellow-400/25 active:bg-yellow-400/30 text-yellow-100 border-yellow-400/35',
   },
+  'movieplex-aquila': {
+    id: 'movieplex-aquila',
+    shortLabel: 'Movieplex',
+    cityLabel: "L'Aquila",
+    colorName: 'Rosso',
+    dotClass: 'bg-red-400',
+    textClass: 'text-red-300',
+    badgeClass: 'bg-red-500/15 text-red-200 border-red-500/40',
+    filterActiveClass:
+      'bg-red-500/20 text-red-100 border-red-400 shadow-[0_0_16px_-4px_rgba(239,68,68,0.55)]',
+    rowBorderClass: 'border-l-red-500',
+    rowBgClass: 'bg-red-500/[0.05]',
+    timeBtnClass:
+      'bg-red-500/12 hover:bg-red-500/25 active:bg-red-500/30 text-red-100 border-red-500/35',
+  },
 };
+
+export const ZONES = [
+  {
+    id: 'costa',
+    label: 'PE / CH',
+    cinemaIds: ['arca', 'uci-megalo', 'the-space'],
+  },
+  {
+    id: 'aquila',
+    label: "L'Aquila",
+    cinemaIds: ['movieplex-aquila'],
+  },
+  {
+    id: 'all',
+    label: 'Tutti',
+    cinemaIds: null,
+  },
+];
 
 export function getCinemaStyle(cinemaId) {
   return (

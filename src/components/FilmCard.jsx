@@ -74,8 +74,10 @@ export default function FilmCard({
   if (isAllDays && availableDays.length === 0) return null;
   if (!isAllDays && !isFocusedFilm && visibleCinemaIds.length === 0) return null;
 
-  const visibleEvents = (film.events || []).filter(
-    (ev) => selectedCinema === 'all' || ev.cinemaId === selectedCinema
+  const visibleEvents = (film.events || []).filter((ev) =>
+    selectedCinema === 'all'
+      ? cinemaOrder.includes(ev.cinemaId)
+      : ev.cinemaId === selectedCinema
   );
   const hasEvents = visibleEvents.length > 0;
   const durationLabel = formatDuration(film.durationMinutes);

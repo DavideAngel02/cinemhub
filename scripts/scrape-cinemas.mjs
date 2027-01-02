@@ -31,6 +31,14 @@ const CINEMAS = [
     color: 'orange',
     url: 'https://www.thespacecinema.it/cinema/montesilvano/al-cinema',
   },
+  {
+    id: 'movieplex-aquila',
+    name: "Movieplex L'Aquila",
+    shortName: 'Movieplex',
+    city: "L'Aquila",
+    color: 'red',
+    url: 'https://movieplexlaquila.movieplex.it/',
+  },
 ];
 
 const OFFICIAL_CINEMA_URLS = Object.fromEntries(CINEMAS.map((c) => [c.id, c.url]));
@@ -408,26 +416,27 @@ function unescapeRailsJsHtml(jsStr) {
 }
 
 // ============================================================================
-// 1. MULTIPLEX ARCA (SPOLTORE) - PRIMARY: arca.multicinema.18tickets.it
+// 1. CINEMA 18TICKETS (Multiplex Arca Spoltore & Movieplex L'Aquila)
 // ============================================================================
 
-async function scrapeArca18Tickets(allowedDates) {
-  console.log('Scraping Multiplex Arca (arca.multicinema.18tickets.it)...');
+async function scrape18TicketsCinema(cfg, allowedDates) {
+  const { cinemaId, label, baseUrl, extraEventUrl = null } = cfg;
+  console.log(`Scraping ${label} (${baseUrl.replace(/^https?:\/\//, '')})...`);
   const dateSet = new Set(allowedDates);
 
   // One single request returns all films across all upcoming dates ("+ Tutte Le Date")
-  const jsResp = await fetchText('https://arca.multicinema.18tickets.it/film/fetch_films', {
+  const jsResp = await fetchText(`${baseUrl}/film/fetch_films`, {
     headers: {
       Accept: 'text/javascript, application/javascript, */*; q=0.01',
       'X-Requested-With': 'XMLHttpRequest',
-      Referer: 'https://arca.multicinema.18tickets.it/',
+      Referer: `${baseUrl}/`,
     },
   });
 
   const listMatch =
     jsResp.match(/\$\("#movie-list"\)\.html\('([\s\S]*?)'\);\s*\$\("#technology-filters"\)/) ||
     jsResp.match(/\$\("#movie-list"\)\.html\('([\s\S]*?)'\);/);
-  if (!listMatch) throw new Error('Impossibile trovare #movie-list su 18tickets');
+  if (!listMatch) throw new Error(`Impossibile trovare #movie-list su ${baseUrl}`);
 
   const html = unescapeRailsJsHtml(listMatch[1]);
   const $ = cheerio.load(html);
@@ -442,7 +451,7 @@ async function scrapeArca18Tickets(allowedDates) {
     if (!rawTitle || !filmIdMatch) return;
 
     const filmId = filmIdMatch[1];
-    const baseFilmUrl = `https://arca.multicinema.18tickets.it/film/${filmId}`;
+    const baseFilmUrl = `${baseUrl}/film/${filmId}`;
     const poster = $card.find('.movie__images img').first().attr('src') || '';
 
     const labels = $card
@@ -459,7 +468,7 @@ async function scrapeArca18Tickets(allowedDates) {
 
     if (!filmsById.has(filmId)) {
       filmsById.set(filmId, {
-        cinemaId: 'arca',
+        cinemaId,
         filmId,
         rawTitle,
         poster,
@@ -495,7 +504,7 @@ async function scrapeArca18Tickets(allowedDates) {
         const rawProjHref = $a.attr('href') || `${baseFilmUrl}?ref_date=${dateStr}`;
         const bookingUrl = rawProjHref.startsWith('http')
           ? rawProjHref
-          : `https://arca.multicinema.18tickets.it${rawProjHref}`;
+          : `${baseUrl}${rawProjHref}`;
 
         const tags = [];
         if (isAnteprima) tags.push('Anteprima');
@@ -525,7 +534,7 @@ async function scrapeArca18Tickets(allowedDates) {
       }
 
       for (const lbl of labels) {
-        if (/^(?:3D ARCA|2D)$/i.test(lbl)) continue;
+        if (/^(?:3D ARCA|2D|RECLINER)$/i.test(lbl)) continue;
         if (!entry._eventDatesByType.has(lbl)) entry._eventDatesByType.set(lbl, new Set());
         entry._eventDatesByType.get(lbl).add(dateStr);
       }
@@ -568,13 +577,13 @@ async function scrapeArca18Tickets(allowedDates) {
       else if (/infinity vision/i.test(lbl)) badge = 'Infinity Vision';
 
       entry.events.push({
-        cinemaId: 'arca',
+        cinemaId,
         type: 'evento',
         badge,
         validity:
           dates.length === 1
-            ? `${formatShortItDate(dates[0])} (Multiplex Arca)`
-            : `${dates.map(formatShortItDate).join(', ')} (Multiplex Arca)`,
+            ? `${formatShortItDate(dates[0])} (${label})`
+            : `${dates.map(formatShortItDate).join(', ')} (${label})`,
         dates,
         description: `${cleanDisplayTitle(entry.rawTitle)} — ${badge}`,
         url: `${entry.url}?ref_date=${dates[0] || allowedDates[0]}`,
@@ -584,28 +593,53 @@ async function scrapeArca18Tickets(allowedDates) {
     delete entry._eventDatesByType;
   }
 
-  // Optional promo price enrichment from multicinema.it/Eventi
-  try {
-    const evHtml = await fetchText('https://multicinema.it/Eventi?cinema=arca');
-    const $ev = cheerio.load(evHtml);
-    $ev('.grid_9 .item_small').each((_, el) => {
-      const rawTitle = $ev(el).find('h3 a').first().text().replace(/\s+/g, ' ').trim();
-      const promoText = $ev(el).find('.bt_acquista').text().replace(/\s+/g, ' ').trim();
-      const priceMatch = promoText.match(/INGRESSO:\s*([^-\n]+?)(?:\s*-->|$)/i);
-      if (!rawTitle || !priceMatch) return;
+  // Optional promo price enrichment (e.g. multicinema.it/Eventi for Arca)
+  if (extraEventUrl) {
+    try {
+      const evHtml = await fetchText(extraEventUrl);
+      const $ev = cheerio.load(evHtml);
+      $ev('.grid_9 .item_small').each((_, el) => {
+        const rawTitle = $ev(el).find('h3 a').first().text().replace(/\s+/g, ' ').trim();
+        const promoText = $ev(el).find('.bt_acquista').text().replace(/\s+/g, ' ').trim();
+        const priceMatch = promoText.match(/INGRESSO:\s*([^-\n]+?)(?:\s*-->|$)/i);
+        if (!rawTitle || !priceMatch) return;
 
-      const key = normalizeTitleKey(rawTitle);
-      for (const entry of filmsById.values()) {
-        if (normalizeTitleKey(entry.rawTitle) === key && entry.events.length > 0) {
-          entry.events[0].validity += ` • Ingresso ${priceMatch[1].trim()}`;
+        const key = normalizeTitleKey(rawTitle);
+        for (const entry of filmsById.values()) {
+          if (normalizeTitleKey(entry.rawTitle) === key && entry.events.length > 0) {
+            entry.events[0].validity += ` • Ingresso ${priceMatch[1].trim()}`;
+          }
         }
-      }
-    });
-  } catch {
-    // optional supplemental promo detail
+      });
+    } catch {
+      // optional supplemental promo detail
+    }
   }
 
   return [...filmsById.values()].filter((e) => Object.keys(e.showtimesByDate).length > 0);
+}
+
+function scrapeArca18Tickets(allowedDates) {
+  return scrape18TicketsCinema(
+    {
+      cinemaId: 'arca',
+      label: 'Multiplex Arca',
+      baseUrl: 'https://arca.multicinema.18tickets.it',
+      extraEventUrl: 'https://multicinema.it/Eventi?cinema=arca',
+    },
+    allowedDates
+  );
+}
+
+function scrapeMovieplexAquila18Tickets(allowedDates) {
+  return scrape18TicketsCinema(
+    {
+      cinemaId: 'movieplex-aquila',
+      label: "Movieplex L'Aquila",
+      baseUrl: 'https://movieplexlaquila.movieplex.it',
+    },
+    allowedDates
+  );
 }
 
 // ============================================================================
@@ -1588,6 +1622,7 @@ const COMINGSOON_URLS = {
   arca: 'https://www.comingsoon.it/cinema/pescara/multiplex-arca-spoltore/4757/',
   'uci-megalo': 'https://www.comingsoon.it/cinema/chieti/uci-megalo/4739/',
   'the-space': 'https://www.comingsoon.it/cinema/pescara/the-space-cinema-montesilvano/8/',
+  'movieplex-aquila': 'https://www.comingsoon.it/cinema/l-aquila/movieplex/4624/',
 };
 
 const MYMOVIES_CONFIG = {
@@ -1703,7 +1738,7 @@ async function scrapeComingSoonFallback(cinemaId, allowedDates) {
                     ? `https://ucicinemas.it/cinema/uci-cinemas-megalo?day=${isoDate}`
                     : officialUrl;
                 const bookingUrl =
-                  dataUrl && /thespacecinema\.it|ucicinemas\.it|18tickets\.it/i.test(dataUrl)
+                  dataUrl && /thespacecinema\.it|ucicinemas\.it|18tickets\.it|movieplex\.it/i.test(dataUrl)
                     ? dataUrl
                     : fallbackOfficialUrl;
 
@@ -2285,6 +2320,13 @@ async function main() {
     scrapeCinemaWithFallbacks(
       'the-space',
       scrapeTheSpaceMontesilvano,
+      allowedDates,
+      prevData,
+      currentRomeTime
+    ),
+    scrapeCinemaWithFallbacks(
+      'movieplex-aquila',
+      scrapeMovieplexAquila18Tickets,
       allowedDates,
       prevData,
       currentRomeTime
